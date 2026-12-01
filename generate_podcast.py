@@ -18,7 +18,12 @@ from kokoro import KPipeline
 BASE_URL = "https://alfduck77.github.io/GeminiPod"
 PODCAST_TITLE = "Gemini Daily Briefing"
 PODCAST_DESC = "Daily 15-minute briefing covering Yorkville weather, business, nonpartisan politics, NFL, MLB, and college football."
-MODEL_ID = "gemini-3.8-flash"
+MODEL_CANDIDATES = [
+    "gemini-3.5-flash-lite",
+    "gemini-3.6-flash",
+    "gemini-3.8-flash",
+    "gemini-3.1-flash-lite",
+]
 
 TZ = ZoneInfo("America/Chicago")
 EPISODES_DIR = Path("docs/episodes")
@@ -167,11 +172,19 @@ WEATHER DATA:
 NEWS SOURCES:
 {news_bundle}
 """
-    response = client.models.generate_content(model=MODEL_ID, contents=prompt)
-    text = (response.text or "").strip()
-    if not text:
-        raise RuntimeError("Gemini returned an empty script.")
-    return text
+  last_error = None
+    for model_id in MODEL_CANDIDATES:
+        try:
+            print(f"Trying model: {model_id}")
+            response = client.models.generate_content(model=model_id, contents=prompt)
+            text = (response.text or "").strip()
+            if text:
+                return text
+        except Exception as exc:
+            print(f"Model {model_id} failed: {exc}")
+            last_error = exc
+
+    raise RuntimeError(f"All models failed. Last error: {last_error}")
 
 
 def render_audio(script_text: str, slug: str) -> Path:
