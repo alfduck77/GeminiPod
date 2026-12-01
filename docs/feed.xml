@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Gemini Daily Briefing</title>
+    <link>https://alfduck77.github.io/GeminiPod</link>
+    <description>Daily 15-minute briefing covering Yorkville weather, business, nonpartisan politics, NFL, MLB, and college football.</description>
+    <language>en-us</language>
+    <itunes:block>yes</itunes:block>
+    <item>
+      <title>Gemini Daily Briefing - 2026-12-01</title>
+      <guid isPermaLink="false">https://alfduck77.github.io/GeminiPod/episodes/2026-12-01.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 22:39:56 +0000</pubDate>
+      <enclosure url="https://alfduck77.github.io/GeminiPod/episodes/2026-12-01.mp3" length="8164268" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
