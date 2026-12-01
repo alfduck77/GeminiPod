@@ -260,4 +260,34 @@ def rebuild_feed() -> None:
   <channel>
     <title>{escape(PODCAST_TITLE)}</title>
     <link>{BASE_URL}</link>
-    <description>{escape(PODCAST
+    <description>{escape(PODCAST_DESC)}</description>
+    <language>en-us</language>
+    <itunes:block>yes</itunes:block>
+{os.linesep.join(items)}
+  </channel>
+</rss>
+"""
+    FEED_PATH.parent.mkdir(parents=True, exist_ok=True)
+    FEED_PATH.write_text(rss, encoding="utf-8")
+
+
+def main() -> None:
+    now = datetime.datetime.now(TZ)
+    slug = now.strftime("%Y-%m-%d")
+    today_str = now.strftime("%A, %B %d, %Y")
+
+    weather = fetch_yorkville_weather()
+    news_bundle = collect_news()
+    script_text = generate_script(weather, news_bundle, today_str)
+
+    SCRIPTS_DIR.mkdir(parents=True, exist_ok=True)
+    (SCRIPTS_DIR / f"{slug}.txt").write_text(script_text, encoding="utf-8")
+
+    render_audio(script_text, slug)
+    prune_old_episodes()
+    rebuild_feed()
+    print(f"Published episode {slug}")
+
+
+if __name__ == "__main__":
+    main()
