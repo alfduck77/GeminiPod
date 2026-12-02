@@ -1,0 +1,31 @@
+name: GeminiPod Publication Watchdog
+
+on:
+  schedule:
+    - cron: "15 13 * * *"
+      timezone: "America/Chicago"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-publication:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check today's public episode without using Gemini
+        run: |
+          if python podcast_health.py public --attempts 3 --delay 20; then
+            echo "Today's episode is accessible through the public RSS feed." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::error::Today's episode is missing or unavailable after all scheduled recovery attempts"
+            echo "Today's episode is missing or unavailable. Review Build Gemini Daily Briefing in Actions." >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi

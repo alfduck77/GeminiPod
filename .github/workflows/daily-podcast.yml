@@ -2,37 +2,121 @@ name: Build Gemini Daily Briefing
 
 on:
   schedule:
-    - cron: "45 16 * * *"
+    - cron: "45 10 * * *"
+      timezone: "America/Chicago"
+    - cron: "15 11 * * *"
+      timezone: "America/Chicago"
+    - cron: "15 12 * * *"
+      timezone: "America/Chicago"
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Regenerate even if today's episode already exists"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/daily-podcast.yml"
+      - ".github/workflows/podcast-watchdog.yml"
+      - "generate_podcast.py"
+      - "podcast_health.py"
+      - "test_podcast_health.py"
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  publish:
+  test:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Compile and test reliability checks (no API calls)
+        run: |
+          python -m py_compile generate_podcast.py podcast_health.py test_podcast_health.py
+          python -m unittest -v test_podcast_health
+
+  publish:
+    if: github.event_name != 'push' && github.ref == 'refs/heads/main'
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    concurrency:
+      group: geminipod-publish-main
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check whether today's episode already exists
+        id: preflight
+        env:
+          FORCE: ${{ inputs.force || false }}
+        run: |
+          export PODCAST_DATE="$(TZ=America/Chicago date +%F)"
+          echo "PODCAST_DATE=$PODCAST_DATE" >> "$GITHUB_ENV"
+          echo "Run trigger: $GITHUB_EVENT_NAME; Central date: $PODCAST_DATE"
+          args=()
+          if [[ "$FORCE" == "true" ]]; then args+=(--force); fi
+          python podcast_health.py preflight --date "$PODCAST_DATE" "${args[@]}"
 
       - name: Install system and Python dependencies
+        if: steps.preflight.outputs.needed == 'true'
         run: |
-          sudo apt-get update
-          sudo apt-get install -y espeak-ng ffmpeg
-          pip install --no-cache-dir google-genai feedparser requests beautifulsoup4 "kokoro>=0.9.4" soundfile numpy
+          for attempt in 1 2 3; do
+            if sudo apt-get update && sudo apt-get install -y espeak-ng ffmpeg && pip install --no-cache-dir google-genai feedparser requests beautifulsoup4 "kokoro>=0.9.4" soundfile numpy; then
+              exit 0
+            fi
+            echo "::warning::Dependency installation attempt $attempt failed"
+            if [[ "$attempt" == 3 ]]; then exit 1; fi
+            sleep $((attempt * 15))
+          done
 
-      - name: Generate script, audio, and RSS feed
+      - name: Generate and validate script, audio and RSS
+        if: steps.preflight.outputs.needed == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PYTHONUNBUFFERED: "1"
         run: python generate_podcast.py
 
-      - name: Commit and push episode
+      - name: Commit and push validated episode
+        if: steps.preflight.outputs.needed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add docs/ scripts/
-          git diff --cached --quiet || git commit -m "Publish Gemini Daily Briefing"
-          git push
+          git diff --cached --quiet || git commit -m "Publish Gemini Daily Briefing $PODCAST_DATE"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            echo "::warning::Push attempt $attempt failed"
+            if [[ "$attempt" == 3 ]]; then exit 1; fi
+            sleep $((attempt * 10))
+            git pull --rebase origin main
+          done
+
+      - name: Verify published feed and audio on GitHub Pages
+        run: python podcast_health.py public --date "$PODCAST_DATE" --attempts 5 --delay 15
+
+      - name: Record run summary
+        if: always()
+        env:
+          NEEDED: ${{ steps.preflight.outputs.needed }}
+          RESULT: ${{ job.status }}
+        run: |
+          {
+            echo "## GeminiPod publication"
+            echo "- Date: ${PODCAST_DATE:-unknown} (Central)"
+            echo "- Trigger: $GITHUB_EVENT_NAME"
+            echo "- Generation required: ${NEEDED:-unknown}"
+            echo "- Result: $RESULT"
+            echo "- See step logs for stage timings and retry details."
+          } >> "$GITHUB_STEP_SUMMARY"

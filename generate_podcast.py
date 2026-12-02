@@ -1,11 +1,15 @@
 import datetime
 import email.utils
 import os
+import logging
+import time
 import re
 import subprocess
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from xml.sax.saxutils import escape
+from xml.etree import ElementTree as ET
+from podcast_health import retry, local_check
 
 import feedparser
 import numpy as np
@@ -84,7 +88,9 @@ def fetch_yorkville_weather() -> str:
         "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_speed_10m_max"
         "&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=America/Chicago&forecast_days=2"
     )
-    data = requests.get(url, timeout=15).json()
+    response = requests.get(url, timeout=15)
+    response.raise_for_status()
+    data = response.json()
     cur = data["current"]
     daily = data["daily"]
 
@@ -129,7 +135,10 @@ def collect_news() -> str:
         seen_titles = set()
         for feed_url in urls:
             try:
-                parsed = feedparser.parse(feed_url)
+                response = retry("RSS download", lambda: requests.get(feed_url, headers=HEADERS, timeout=15), attempts=2, delay=3)
+                response.raise_for_status()
+                parsed = feedparser.parse(response.content)
+                print(f"RSS {category}: {len(parsed.entries)} entries from {feed_url}", flush=True)
                 for entry in parsed.entries[:4]:
                     title = entry.get("title", "").strip()
                     if not title or title in seen_titles:
@@ -178,8 +187,11 @@ NEWS SOURCES:
             print(f"Trying model: {model_id}")
             response = client.models.generate_content(model=model_id, contents=prompt)
             text = (response.text or "").strip()
-            if text:
+            if text and len(text.split()) >= 500 and "HOST1:" in text and "HOST2:" in text:
+                print(f"Script accepted: {len(text.split())} words from {model_id}", flush=True)
                 return text
+            last_error = RuntimeError(f"{model_id} returned an empty, too short or improperly formatted script")
+            print(last_error, flush=True)
         except Exception as exc:
             print(f"Model {model_id} failed: {exc}")
             last_error = exc
@@ -238,12 +250,20 @@ def prune_old_episodes() -> None:
 def rebuild_feed() -> None:
     mp3_files = sorted(EPISODES_DIR.glob("*.mp3"), reverse=True)
     items = []
+    previous_dates = {}
+    if FEED_PATH.exists():
+        try:
+            previous_dates = {item.findtext("guid"): item.findtext("pubDate")
+                              for item in ET.parse(FEED_PATH).findall("./channel/item")}
+        except ET.ParseError:
+            logging.warning("Previous RSS is invalid; rebuilding it")
 
     for mp3 in mp3_files:
         size = mp3.stat().st_size
         mtime = datetime.datetime.fromtimestamp(mp3.stat().st_mtime, tz=datetime.timezone.utc)
         pub_date = email.utils.format_datetime(mtime)
         url = f"{BASE_URL}/episodes/{mp3.name}"
+        pub_date = previous_dates.get(url) or pub_date
         title = escape(f"{PODCAST_TITLE} - {mp3.stem}")
 
         items.append(
@@ -276,17 +296,25 @@ def main() -> None:
     slug = now.strftime("%Y-%m-%d")
     today_str = now.strftime("%A, %B %d, %Y")
 
-    weather = fetch_yorkville_weather()
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+    started = time.monotonic()
+    requested_date = os.environ.get("PODCAST_DATE", slug)
+    if requested_date != slug:
+        raise RuntimeError("Central date changed during workflow; rerun for the current date")
+    weather = retry("Weather", fetch_yorkville_weather)
     news_bundle = collect_news()
-    script_text = generate_script(weather, news_bundle, today_str)
+    if "- TITLE:" not in news_bundle:
+        raise RuntimeError("No news sources returned; refusing to publish an empty briefing")
+    script_text = retry("Gemini script generation", lambda: generate_script(weather, news_bundle, today_str), attempts=2, delay=30)
 
     SCRIPTS_DIR.mkdir(parents=True, exist_ok=True)
     (SCRIPTS_DIR / f"{slug}.txt").write_text(script_text, encoding="utf-8")
 
-    render_audio(script_text, slug)
+    retry("Audio rendering", lambda: render_audio(script_text, slug), attempts=2, delay=10)
     prune_old_episodes()
     rebuild_feed()
-    print(f"Published episode {slug}")
+    local_check(slug, probe=True)
+    print(f"Episode {slug} generated and validated in {time.monotonic() - started:.1f}s; ready to commit", flush=True)
 
 
 if __name__ == "__main__":
