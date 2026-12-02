@@ -1,0 +1,14 @@
+# Direct dependencies and important transitive packages from the successful
+# 2026-12-02 production run. Do not upgrade without a test run.
+google-genai==3.6.1
+feedparser==6.0.14
+requests==2.34.2
+beautifulsoup4==4.15.0
+kokoro==0.9.4
+soundfile==0.14.0
+numpy==2.4.6
+torch==2.15.0
+transformers==5.25.1
+huggingface-hub==2.5.0
+misaki==0.9.4
+spacy==3.8.18

@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       force:
-        description: "Regenerate even if today's episode already exists"
+        description: "Regenerate today's episode (otherwise recover or skip)"
         type: boolean
         default: false
   push:
@@ -19,12 +19,16 @@ on:
     paths:
       - ".github/workflows/daily-podcast.yml"
       - ".github/workflows/podcast-watchdog.yml"
-      - "generate_podcast.py"
-      - "podcast_health.py"
-      - "test_podcast_health.py"
+      - ".github/workflows/benchmark-models.yml"
+      - "*.py"
+      - "requirements.txt"
 
 permissions:
   contents: read
+
+concurrency:
+  group: geminipod-production-main
+  cancel-in-progress: false
 
 jobs:
   test:
@@ -35,21 +39,27 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Compile and test reliability checks (no API calls)
+      - name: Compile and test without AI API calls
         run: |
-          python -m py_compile generate_podcast.py podcast_health.py test_podcast_health.py
-          python -m unittest -v test_podcast_health
+          python -m py_compile *.py
+          python -m unittest discover -v
 
-  publish:
-    if: github.event_name != 'push' && github.ref == 'refs/heads/main'
+  build:
     needs: test
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 55
     permissions:
-      contents: write
-    concurrency:
-      group: geminipod-publish-main
-      cancel-in-progress: false
+      contents: read
+      actions: read
+    outputs:
+      deploy: ${{ steps.preflight.outputs.deploy }}
+      date: ${{ steps.preflight.outputs.date }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      MODEL_PROVIDER: ${{ vars.MODEL_PROVIDER || 'gemini' }}
+      COMPATIBLE_MODEL: ${{ vars.COMPATIBLE_MODEL }}
+      PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v4
         with:
@@ -57,23 +67,96 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Check whether today's episode already exists
+
+      - name: Decide whether publication is required
         id: preflight
         env:
           FORCE: ${{ inputs.force || false }}
         run: |
-          export PODCAST_DATE="$(TZ=America/Chicago date +%F)"
-          echo "PODCAST_DATE=$PODCAST_DATE" >> "$GITHUB_ENV"
-          echo "Run trigger: $GITHUB_EVENT_NAME; Central date: $PODCAST_DATE"
-          args=()
-          if [[ "$FORCE" == "true" ]]; then args+=(--force); fi
-          python podcast_health.py preflight --date "$PODCAST_DATE" "${args[@]}"
+          day="$(TZ=America/Chicago date +%F)"
+          echo "PODCAST_DATE=$day" >> "$GITHUB_ENV"
+          echo "date=$day" >> "$GITHUB_OUTPUT"
+          if [[ "$GITHUB_EVENT_NAME" != "push" && "$FORCE" != "true" && ! -f docs/feed.xml && -s "scripts/$day.txt" && -s "scripts/$day-report.json" ]] && python podcast_health.py public --date "$day" --attempts 2 --delay 5; then
+            echo "deploy=false" >> "$GITHUB_OUTPUT"
+            echo "Today's episode is published and verified; no Gemini calls." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          fi
 
-      - name: Install system and Python dependencies
-        if: steps.preflight.outputs.needed == 'true'
+      - name: Locate recoverable production artifacts
+        if: steps.preflight.outputs.deploy == 'true'
+        env:
+          FORCE: ${{ inputs.force || false }}
+        run: |
+          mkdir -p recovery records
+          : > "$RUNNER_TEMP/podcast-artifacts.tsv"
+          if ! gh api --paginate "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --jq '.artifacts[] | select(.expired == false) | [.name,.workflow_run.id,.created_at] | @tsv' > "$RUNNER_TEMP/podcast-artifacts.tsv"; then
+            echo "::warning::Artifact inventory unavailable; recovering from the public site"
+          fi
+          state=$(awk -F '\t' '$1 ~ /^site-state-[0-9]/' "$RUNNER_TEMP/podcast-artifacts.tsv" | sort -t $'\t' -k3,3r | sed -n '1p')
+          if [[ -n "$state" ]]; then
+            IFS=$'\t' read -r name run created <<< "$state"
+            gh run download "$run" --name "$name" --dir recovery || echo "::warning::State artifact download failed"
+          fi
+          python site_state.py hydrate
+          if [[ "$FORCE" != "true" ]]; then
+            draft=$(awk -F '\t' -v n="draft-$PODCAST_DATE" '$1 == n' "$RUNNER_TEMP/podcast-artifacts.tsv" | sort -t $'\t' -k3,3r | sed -n '1p')
+            if [[ -n "$draft" ]]; then
+              IFS=$'\t' read -r name run created <<< "$draft"
+              mkdir -p draft-recovery
+              if gh run download "$run" --name "$name" --dir draft-recovery && test -s "draft-recovery/$PODCAST_DATE.txt"; then
+                cp draft-recovery/* records/
+              fi
+            fi
+          fi
+
+      - name: Decide which production stages are needed
+        id: plan
+        if: steps.preflight.outputs.deploy == 'true'
+        env:
+          FORCE: ${{ inputs.force || false }}
+        run: |
+          day="$PODCAST_DATE"
+          if [[ "$FORCE" != "true" ]] && python site_state.py contains --date "$day"; then
+            echo "generate=false" >> "$GITHUB_OUTPUT"
+            echo "draft=false" >> "$GITHUB_OUTPUT"
+            # Existing episode (including the migration): preserve its original audio.
+            if [[ ! -s "records/$day.txt" && -s "scripts/$day.txt" ]]; then
+              cp "scripts/$day.txt" records/
+            fi
+            for suffix in sources report; do
+              if [[ ! -s "records/$day-$suffix.json" && -s "scripts/$day-$suffix.json" ]]; then
+                cp "scripts/$day-$suffix.json" records/
+              fi
+            done
+            if [[ ! -s "records/$day-report.json" ]]; then
+              printf '{"date":"%s","status":"legacy_migration","note":"Existing episode preserved; no historical source manifest available."}\n' "$day" > "records/$day-report.json"
+            fi
+          else
+            echo "generate=true" >> "$GITHUB_OUTPUT"
+            if [[ "$FORCE" != "true" ]] && python production.py draft-valid --date "$day"; then
+              echo "draft=false" >> "$GITHUB_OUTPUT"
+              echo "Restored validated script; skipping Gemini."
+            else
+              echo "draft=true" >> "$GITHUB_OUTPUT"
+            fi
+          fi
+
+      - name: Cache Python downloads and Kokoro model
+        if: steps.plan.outputs.generate == 'true'
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/huggingface/hub
+          key: ${{ runner.os }}-podcast-py311-${{ hashFiles('requirements.txt') }}
+
+      - name: Install tested dependencies
+        if: steps.plan.outputs.generate == 'true'
         run: |
           for attempt in 1 2 3; do
-            if sudo apt-get update && sudo apt-get install -y espeak-ng ffmpeg && pip install --no-cache-dir google-genai feedparser requests beautifulsoup4 "kokoro>=0.9.4" soundfile numpy; then
+            if sudo apt-get update && sudo apt-get install -y espeak-ng ffmpeg && pip install -r requirements.txt; then
+              pip freeze > "$RUNNER_TEMP/podcast-installed.txt"
               exit 0
             fi
             echo "::warning::Dependency installation attempt $attempt failed"
@@ -81,42 +164,130 @@ jobs:
             sleep $((attempt * 15))
           done
 
-      - name: Generate and validate script, audio and RSS
-        if: steps.preflight.outputs.needed == 'true'
+      - name: Research, generate and validate draft
+        if: steps.plan.outputs.draft == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          PYTHONUNBUFFERED: "1"
-        run: python generate_podcast.py
+          COMPATIBLE_BASE_URL: ${{ secrets.COMPATIBLE_BASE_URL }}
+          COMPATIBLE_API_KEY: ${{ secrets.COMPATIBLE_API_KEY }}
+        run: python production.py draft --date "$PODCAST_DATE"
 
-      - name: Commit and push validated episode
-        if: steps.preflight.outputs.needed == 'true'
+      - name: Save validated draft before rendering
+        if: steps.plan.outputs.generate == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: draft-${{ steps.preflight.outputs.date }}
+          path: |
+            records/${{ steps.preflight.outputs.date }}.txt
+            records/${{ steps.preflight.outputs.date }}-sources.json
+            records/${{ steps.preflight.outputs.date }}-report.json
+          retention-days: 3
+          if-no-files-found: error
+          overwrite: true
+
+      - name: Render and validate complete audio
+        if: steps.plan.outputs.generate == 'true'
+        run: python production.py render --date "$PODCAST_DATE"
+
+      - name: Validate all retained episodes and RSS entries
+        if: steps.preflight.outputs.deploy == 'true'
         run: |
+          python site_state.py validate
+          python site_state.py contains --date "$PODCAST_DATE"
+
+      - name: Save recoverable site snapshot
+        if: steps.preflight.outputs.deploy == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-state-${{ steps.preflight.outputs.date }}
+          path: |
+            site/
+            records/
+          compression-level: 0
+          retention-days: 7
+          if-no-files-found: error
+          overwrite: true
+
+      - name: Upload website for direct Pages deployment
+        if: steps.preflight.outputs.deploy == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/
+          retention-days: 3
+
+      - name: Preserve diagnostics even when generation fails
+        if: always() && steps.preflight.outputs.deploy == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: diagnostics-${{ steps.preflight.outputs.date }}
+          path: |
+            records/*-report.json
+            records/*-sources.json
+            ${{ runner.temp }}/podcast-installed.txt
+          retention-days: 7
+          if-no-files-found: ignore
+          overwrite: true
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy directly to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verify public feed and audio
+        env:
+          DAY: ${{ needs.build.outputs.date }}
+        run: python podcast_health.py public --date "$DAY" --attempts 5 --delay 15
+      - name: Retrieve publication records
+        uses: actions/download-artifact@v4
+        with:
+          name: site-state-${{ needs.build.outputs.date }}
+          path: published
+      - name: Verify every retained public episode before migration cleanup
+        run: python site_state.py verify-public --root published/site
+      - name: Archive text records and remove legacy tracked audio
+        env:
+          DAY: ${{ needs.build.outputs.date }}
+        run: |
+          mkdir -p scripts
+          for file in "published/records/$DAY.txt" "published/records/$DAY-sources.json" "published/records/$DAY-report.json"; do
+            if [[ -f "$file" ]]; then cp "$file" scripts/; fi
+          done
+          git rm -r --ignore-unmatch docs/episodes docs/feed.xml
+          git add scripts/
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add docs/ scripts/
-          git diff --cached --quiet || git commit -m "Publish Gemini Daily Briefing $PODCAST_DATE"
+          git diff --cached --quiet || git commit -m "Archive Gemini briefing records $DAY (audio deployed to Pages)"
           for attempt in 1 2 3; do
             if git push origin HEAD:main; then exit 0; fi
-            echo "::warning::Push attempt $attempt failed"
             if [[ "$attempt" == 3 ]]; then exit 1; fi
-            sleep $((attempt * 10))
+            sleep 10
             git pull --rebase origin main
           done
-
-      - name: Verify published feed and audio on GitHub Pages
-        run: python podcast_health.py public --date "$PODCAST_DATE" --attempts 5 --delay 15
-
-      - name: Record run summary
+      - name: Record publication summary
         if: always()
         env:
-          NEEDED: ${{ steps.preflight.outputs.needed }}
+          DAY: ${{ needs.build.outputs.date }}
           RESULT: ${{ job.status }}
         run: |
-          {
-            echo "## GeminiPod publication"
-            echo "- Date: ${PODCAST_DATE:-unknown} (Central)"
-            echo "- Trigger: $GITHUB_EVENT_NAME"
-            echo "- Generation required: ${NEEDED:-unknown}"
-            echo "- Result: $RESULT"
-            echo "- See step logs for stage timings and retry details."
-          } >> "$GITHUB_STEP_SUMMARY"
+          echo "## GeminiPod Pages publication" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Central date: $DAY" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Result: $RESULT" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Feed: https://alfduck77.github.io/GeminiPod/feed.xml" >> "$GITHUB_STEP_SUMMARY"
