@@ -8,7 +8,7 @@ import os
 import time
 from pathlib import Path
 from zoneinfo import ZoneInfo
-from model_pipeline import SECTIONS,TOTAL_MIN,TOTAL_MAX,word_count,generate_section,clean,REF,SectionUnavailable,length_plan,validate_section,numbers,evidence
+from model_pipeline import SECTIONS,TOTAL_MIN,TOTAL_MAX,word_count,generate_section,clean,REF,SectionUnavailable,length_plan,validate_section,numbers,evidence,normalized_numbers
 from podcast_health import retry
 from research_pipeline import collect,manifest
 from site_state import SITE,RECORDS,update_feed,probe
@@ -52,8 +52,11 @@ def restore_section(category,checkpoint):
         if any(s["category"]!=category for s in sources):
             return None
         # Persist only source metadata and numeric tokens, not article bodies.
-        evidence_rows=[{"id":s["id"],"body":" ".join(saved["numeric_evidence"][s["id"]])} for s in sources]
-        errors,refs,count=validate_section(raw,evidence_rows,length_plan(category)[-1][1],SECTIONS[category][2])
+        evidence_rows=[{"id":s["id"],"title":s.get("title","")} for s in sources]
+        # Old checkpoints were already validated with the literal-number checker.
+        # Keep them usable without misinterpreting their stored numeric tokens.
+        errors,refs,count=validate_section(raw,evidence_rows,length_plan(category)[-1][1],SECTIONS[category][2],
+            number_index=saved["numeric_evidence"],legacy=saved.get("number_format")!="normalized-v2")
         if errors:
             return None
         return raw,refs,count,sources
@@ -107,12 +110,14 @@ def draft(slug):
                 checkpoint["sections"][category]={
                     "text":section,"sha256":hashlib.sha256(section.encode()).hexdigest(),
                     "sources":manifest(selection,[],refs)["sources"],
-                    "numeric_evidence":{a["id"]:sorted(numbers(evidence(a))) for a in selection}}
+                    "number_format":"normalized-v2",
+                    "numeric_evidence":{a["id"]:sorted(normalized_numbers(evidence(a),source=True)) for a in selection}}
                 save_json(checkpoint_path,checkpoint)
             chunks.append(clean(section))
             used.update(refs)
             report["sections"][category]={"words":count,"status":"validated","restored":bool(restored),
                 "relaxed_length":count<SECTIONS[category][1],"source_ids":sorted(refs),
+                "validation_mode":"restored" if restored else "normalized_numeric_and_turn_checks",
                 "turn_sources":[{"turn":i,"source_ids":REF.findall(line)} for i,line in enumerate((line for line in section.splitlines() if line.strip()),1)]}
         chunks.append("HOST2: That's our Gemini Daily Briefing. Thanks for listening.")
         script="\n\n".join(chunks).strip()+"\n"
