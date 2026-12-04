@@ -41,7 +41,7 @@ def feed_items(root):
     return ET.parse(root/"feed.xml").getroot().findall("./channel/item")
 
 
-def validate(root=SITE):
+def validate(root=SITE,require_duration=False):
     items=feed_items(root)
     slugs=[item_date(i) for i in items]
     if not slugs or len(slugs)>KEEP or slugs!=sorted(set(slugs),reverse=True):
@@ -53,6 +53,10 @@ def validate(root=SITE):
         enclosure=item.find("enclosure")
         if enclosure is None or enclosure.get("url")!=BASE+f"/episodes/{slug}.mp3" or enclosure.get("type")!="audio/mpeg":
             raise ValueError("Invalid enclosure")
+        if require_duration:
+            durations=item.findall(f"{{{ITUNES}}}duration")
+            if len(durations)!=1 or not re.fullmatch(r"[1-9][0-9]*",durations[0].text or ""):
+                raise ValueError(f"Missing or invalid duration for {slug}")
         size=int(enclosure.get("length","0"))
         if size<MIN_BYTES or (root/"episodes"/f"{slug}.mp3").stat().st_size!=size:
             raise ValueError(f"Invalid MP3 size for {slug}")
@@ -164,8 +168,34 @@ def update_feed(slug,root=SITE,records=RECORDS):
     validate(root)
 
 
-def probe(audio):
+def measure_duration(audio):
     duration=float(subprocess.check_output(["ffprobe","-v","error","-select_streams","a:0","-show_entries","format=duration","-of","default=nw=1:nk=1",str(audio)],text=True).strip())
+    if not 0<duration<float("inf"):
+        raise ValueError(f"Invalid audio duration: {audio}")
+    return duration
+
+
+def backfill_durations(root=SITE):
+    # Only change episode duration tags; leave audio, GUIDs, dates and privacy settings intact.
+    validate(root)
+    tree=ET.parse(root/"feed.xml")
+    for item in tree.getroot().findall("./channel/item"):
+        slug=item_date(item)
+        seconds=round(measure_duration(root/"episodes"/f"{slug}.mp3"))
+        if seconds<=0:
+            raise ValueError(f"Invalid rounded duration for {slug}")
+        for previous in item.findall(f"{{{ITUNES}}}duration"):
+            item.remove(previous)
+        ET.SubElement(item,f"{{{ITUNES}}}duration").text=str(seconds)
+        LOG.info("RSS duration: %s = %d seconds",slug,seconds)
+    temp=root/"feed.xml.tmp"
+    tree.write(temp,encoding="utf-8",xml_declaration=True)
+    temp.replace(root/"feed.xml")
+    validate(root,require_duration=True)
+
+
+def probe(audio):
+    duration=measure_duration(audio)
     if not 720<=duration<=2400:
         raise ValueError(f"Audio duration outside 12–40 minute safety range: {duration:.1f}s")
     subprocess.run(["ffmpeg","-v","error","-xerror","-i",str(audio),"-map","0:a:0","-f","null","-"],check=True)
@@ -173,20 +203,23 @@ def probe(audio):
 
 
 def verify_public(root):
-    expected=validate(root)
+    expected=validate(root,require_duration=True)
+    staged={item_date(i):i.findtext(f"{{{ITUNES}}}duration") for i in feed_items(root)}
     actual=ET.fromstring(get(BASE+f"/feed.xml?v={time.time_ns()}",1_000_000)).findall("./channel/item")
     if [item_date(i) for i in actual]!=expected:
         raise ValueError("Published feed does not match the complete retained snapshot")
     for item,slug in zip(actual,expected):
         if int(item.find("enclosure").get("length","0"))!=(root/"episodes"/f"{slug}.mp3").stat().st_size:
             raise ValueError("Public RSS size differs from the staged snapshot")
+        if item.findtext(f"{{{ITUNES}}}duration")!=staged[slug]:
+            raise ValueError(f"Public RSS duration differs from staged snapshot for {slug}")
         public_check(slug)
     LOG.info("All %d retained episodes verified on Pages",len(expected))
 
 
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument("mode",choices=["hydrate","validate","contains","verify-public"])
+    p.add_argument("mode",choices=["hydrate","validate","contains","verify-public","backfill-durations"])
     p.add_argument("--date")
     p.add_argument("--root",type=Path,default=SITE)
     args=p.parse_args()
@@ -194,7 +227,9 @@ def main():
     if args.mode=="hydrate":
         hydrate()
     elif args.mode=="validate":
-        validate(args.root)
+        validate(args.root,require_duration=True)
+    elif args.mode=="backfill-durations":
+        backfill_durations(args.root)
     elif args.mode=="verify-public":
         retry("Verify complete public snapshot",lambda:verify_public(args.root),attempts=3,delay=15)
     elif args.date not in validate():

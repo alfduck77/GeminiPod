@@ -60,6 +60,7 @@ jobs:
       MODEL_PROVIDER: ${{ vars.MODEL_PROVIDER || 'gemini' }}
       COMPATIBLE_MODEL: ${{ vars.COMPATIBLE_MODEL }}
       PYTHONUNBUFFERED: "1"
+      METADATA_ONLY: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[metadata-only]') }}
       RECOVER_ONLY: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[recover-only]') }}
     steps:
       - uses: actions/checkout@v4
@@ -144,6 +145,9 @@ jobs:
             if [[ ! -s "records/$day-report.json" ]]; then
               printf '{"date":"%s","status":"legacy_migration","note":"Existing episode preserved; no historical source manifest available."}\n' "$day" > "records/$day-report.json"
             fi
+          elif [[ "$METADATA_ONLY" == "true" ]]; then
+            echo "::error::Metadata-only run requires an existing episode; refusing research or audio production."
+            exit 1
           else
             echo "generate=true" >> "$GITHUB_OUTPUT"
             if [[ "$FORCE" != "true" ]] && python production.py draft-valid --date "$day"; then
@@ -226,6 +230,14 @@ jobs:
       - name: Validate preserved audio and update feed
         if: steps.plan.outputs.generate == 'true'
         run: python production.py publish --date "$PODCAST_DATE"
+
+      - name: Include measured duration for every retained episode
+        if: steps.preflight.outputs.deploy == 'true'
+        run: |
+          if ! command -v ffprobe >/dev/null; then
+            sudo apt-get update && sudo apt-get install -y ffmpeg
+          fi
+          python site_state.py backfill-durations
 
       - name: Validate all retained episodes and RSS entries
         if: steps.preflight.outputs.deploy == 'true'
