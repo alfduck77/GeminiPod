@@ -1,0 +1,1675 @@
+{
+  "date": "2026-12-04",
+  "pipeline_version": "story-v1",
+  "provider": "gemini",
+  "sections": {
+    "business": [
+      {
+        "title": "6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
+        "words": 282,
+        "restored": false,
+        "research_body_words": 883,
+        "source_ids": [
+          "S001"
+        ]
+      },
+      {
+        "title": "Potential government shutdown could derail holiday travel",
+        "words": 333,
+        "restored": false,
+        "research_body_words": 519,
+        "source_ids": [
+          "S051"
+        ]
+      },
+      {
+        "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+        "words": 301,
+        "restored": false,
+        "research_body_words": 774,
+        "source_ids": [
+          "S101"
+        ]
+      },
+      {
+        "title": "State pension and child maintenance sites back online after cyber-attack",
+        "words": 333,
+        "restored": false,
+        "research_body_words": 450,
+        "source_ids": [
+          "S151"
+        ]
+      }
+    ],
+    "politics": [
+      {
+        "title": "Supreme Court declines to stop execution of Fort Hood shooter",
+        "words": 273,
+        "restored": false,
+        "research_body_words": 813,
+        "source_ids": [
+          "S201"
+        ]
+      },
+      {
+        "title": "Democrat Jake Johnson flips Minnesota House seat in major upset",
+        "words": 277,
+        "restored": false,
+        "research_body_words": 357,
+        "source_ids": [
+          "S251"
+        ]
+      },
+      {
+        "title": "Princeton student released from ICE custody after judge's order",
+        "words": 290,
+        "restored": false,
+        "research_body_words": 651,
+        "source_ids": [
+          "S301"
+        ]
+      }
+    ],
+    "nfl": [
+      {
+        "status": "no_validated_story",
+        "slot": 7
+      },
+      {
+        "title": "Week 13 Inactive Players | Chiefs vs. Rams",
+        "words": 271,
+        "restored": false,
+        "research_body_words": 1959,
+        "source_ids": [
+          "S401",
+          "S402"
+        ]
+      }
+    ],
+    "mlb": [
+      {
+        "title": "Strike or lockout? Explaining the language of MLB's labor stoppage and why it matters",
+        "words": 208,
+        "restored": false,
+        "research_body_words": 896,
+        "source_ids": [
+          "S451"
+        ]
+      },
+      {
+        "title": "1 memorable cult hero from every team",
+        "words": 199,
+        "restored": false,
+        "research_body_words": 2025,
+        "source_ids": [
+          "S501"
+        ]
+      }
+    ],
+    "college": [
+      {
+        "title": "College football picks: Predictions against the spread, odds, betting lines for conference championship games",
+        "words": 303,
+        "restored": false,
+        "research_body_words": 1480,
+        "source_ids": [
+          "S551"
+        ]
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "category": "business",
+      "story": "6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1514,
+      "output_tokens": 338,
+      "thinking_tokens": null,
+      "total_tokens": 1852,
+      "words": 238,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.1
+    },
+    {
+      "category": "business",
+      "story": "6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1867,
+      "output_tokens": 391,
+      "thinking_tokens": null,
+      "total_tokens": 2258,
+      "words": 282,
+      "errors": [],
+      "status": "validated",
+      "seconds": 3.23
+    },
+    {
+      "category": "business",
+      "story": "6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
+      "model": "gemini-3.6-flash",
+      "target": 300,
+      "minimum": 230,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 5.12
+    },
+    {
+      "category": "business",
+      "story": "6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1920,
+      "output_tokens": 398,
+      "thinking_tokens": null,
+      "total_tokens": 2318,
+      "words": 273,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.94
+    },
+    {
+      "category": "business",
+      "story": "Potential government shutdown could derail holiday travel",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1088,
+      "output_tokens": 322,
+      "thinking_tokens": null,
+      "total_tokens": 1410,
+      "rejected_turns": [
+        {
+          "line": 1,
+          "reason": "numeric literals absent from cited evidence: ['num:1']",
+          "rejected_turn": "HOST1: Congress has just 1 week left to fund the government, raising concerns in the travel industry as millions prepare for holiday trips [S051]. Past funding lapses forced TSA officers and air traffic controllers to work without pay, leading to massive security delays and costing the travel economy 1 billion dollars every week [S051]. [S051]",
+          "cited_sources": [
+            {
+              "id": "S051",
+              "title": "Potential government shutdown could derail holiday travel",
+              "normalized_numbers": [
+                "date:02-14",
+                "date:04-30",
+                "date:11-20",
+                "date:11-22",
+                "money:USD:1000000000",
+                "num:15000000",
+                "num:2000000",
+                "num:22000",
+                "num:2203",
+                "num:43",
+                "num:5",
+                "num:6",
+                "num:6000000",
+                "num:9000",
+                "pct:12",
+                "pct:13",
+                "pct:52",
+                "pct:56",
+                "pct:64",
+                "pp:2"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:1"
+          ]
+        }
+      ],
+      "words": 149,
+      "errors": [
+        "Word count 149; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 2.31
+    },
+    {
+      "category": "business",
+      "story": "Potential government shutdown could derail holiday travel",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1347,
+      "output_tokens": 452,
+      "thinking_tokens": null,
+      "total_tokens": 1799,
+      "words": 333,
+      "errors": [],
+      "status": "validated",
+      "seconds": 4.75
+    },
+    {
+      "category": "business",
+      "story": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1423,
+      "output_tokens": 480,
+      "thinking_tokens": null,
+      "total_tokens": 1903,
+      "words": 301,
+      "errors": [],
+      "status": "validated",
+      "seconds": 5.57
+    },
+    {
+      "category": "business",
+      "story": "State pension and child maintenance sites back online after cyber-attack",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 950,
+      "output_tokens": 310,
+      "thinking_tokens": null,
+      "total_tokens": 1260,
+      "rejected_turns": [],
+      "words": 205,
+      "errors": [
+        "Word count 205; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 4.25
+    },
+    {
+      "category": "business",
+      "story": "State pension and child maintenance sites back online after cyber-attack",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1274,
+      "output_tokens": 426,
+      "thinking_tokens": null,
+      "total_tokens": 1700,
+      "words": 333,
+      "errors": [],
+      "status": "validated",
+      "seconds": 3.89
+    },
+    {
+      "category": "politics",
+      "story": "Supreme Court declines to stop execution of Fort Hood shooter",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1418,
+      "output_tokens": 360,
+      "thinking_tokens": null,
+      "total_tokens": 1778,
+      "words": 250,
+      "errors": [],
+      "status": "validated",
+      "seconds": 5.77
+    },
+    {
+      "category": "politics",
+      "story": "Supreme Court declines to stop execution of Fort Hood shooter",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1793,
+      "output_tokens": 372,
+      "thinking_tokens": null,
+      "total_tokens": 2165,
+      "words": 273,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.01
+    },
+    {
+      "category": "politics",
+      "story": "Democrat Jake Johnson flips Minnesota House seat in major upset",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 3.57
+    },
+    {
+      "category": "politics",
+      "story": "Democrat Jake Johnson flips Minnesota House seat in major upset",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 921,
+      "output_tokens": 418,
+      "thinking_tokens": null,
+      "total_tokens": 1339,
+      "words": 277,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.28
+    },
+    {
+      "category": "politics",
+      "story": "Princeton student released from ICE custody after judge's order",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1271,
+      "output_tokens": 225,
+      "thinking_tokens": null,
+      "total_tokens": 1496,
+      "rejected_turns": [],
+      "words": 159,
+      "errors": [
+        "Word count 159; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 6.93
+    },
+    {
+      "category": "politics",
+      "story": "Princeton student released from ICE custody after judge's order",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1510,
+      "output_tokens": 398,
+      "thinking_tokens": null,
+      "total_tokens": 1908,
+      "words": 290,
+      "errors": [],
+      "status": "validated",
+      "seconds": 3.47
+    },
+    {
+      "category": "nfl",
+      "story": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1393,
+      "output_tokens": 321,
+      "thinking_tokens": null,
+      "total_tokens": 1714,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['num:2']",
+          "rejected_turn": "HOST2: The game shifted in the fourth quarter when Kansas City converted a crucial fourth-and-one at the Rams' 22-yard line. That 10-play drive ended with a 5-yard rushing touchdown by running back Ken Walker, followed by a successful two-point conversion from Mahomes to Travis Kelce [S351].",
+          "cited_sources": [
+            {
+              "id": "S351",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2"
+          ]
+        },
+        {
+          "line": 3,
+          "reason": "numeric literals absent from cited evidence: ['num:2']",
+          "rejected_turn": "HOST1: Los Angeles threatened late, reaching the Chiefs' 29-yard line, but defensive tackle Chris Jones sacked quarterback Matthew Stafford on fourth-and-two to seal the game. Kansas City outgained the Rams 399 to 238 yards and did not allow a single sack [S351].",
+          "cited_sources": [
+            {
+              "id": "S351",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2"
+          ]
+        },
+        {
+          "line": 4,
+          "reason": "numeric literals absent from cited evidence: ['num:8']",
+          "rejected_turn": "HOST2: Josh Downs caught eight passes for 86 yards, helping the Chiefs convert 9 of 16 third downs. Defensively, Kansas City held an opponent under 14 points for the eighth time this season, tying a recent league high [S351].",
+          "cited_sources": [
+            {
+              "id": "S351",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:8"
+          ]
+        }
+      ],
+      "words": 79,
+      "errors": [
+        "Word count 79; required 190-320",
+        "Both hosts must participate"
+      ],
+      "status": "rejected",
+      "seconds": 1.54
+    },
+    {
+      "category": "nfl",
+      "story": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1528,
+      "output_tokens": 393,
+      "thinking_tokens": null,
+      "total_tokens": 1921,
+      "rejected_turns": [
+        {
+          "line": 1,
+          "reason": "numeric literals absent from cited evidence: ['num:2']",
+          "rejected_turn": "HOST1: The Kansas City Chiefs secured their ninth win of the season on Thursday night, overcoming the Los Angeles Rams in a 17-10 defensive battle. The game turned in the final quarter when Kansas City converted a critical fourth-and-one, leading to a five-yard touchdown run by Ken Walker and a successful two-point conversion [S351].",
+          "cited_sources": [
+            {
+              "id": "S351",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2"
+          ]
+        },
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['num:4', 'num:8']",
+          "rejected_turn": "HOST2: Patrick Mahomes was instrumental in the victory, completing 28 of 43 passes for 315 yards. He became the first player this season to surpass 300 passing yards against the Rams. Mahomes spread the ball effectively, connecting with eight different receivers, most notably Josh Downs, who recorded 86 yards and four crucial third-down conversions [S351].",
+          "cited_sources": [
+            {
+              "id": "S351",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:4",
+            "num:8"
+          ]
+        },
+        {
+          "line": 3,
+          "reason": "numeric literals absent from cited evidence: ['num:0', 'num:2']",
+          "rejected_turn": "HOST1: The Chiefs’ offensive line also deserves credit for keeping Mahomes clean, as they allowed zero sacks against a formidable Rams defense. This protection was vital, especially considering the team faced poor field position throughout the night. Despite two turnovers, Kansas City dominated the total yardage battle, outgaining Los Angeles 399 to 238 [S351].",
+          "cited_sources": [
+            {
+              "id": "S351",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:0",
+            "num:2"
+          ]
+        },
+        {
+          "line": 4,
+          "reason": "numeric literals absent from cited evidence: ['num:2', 'num:3']",
+          "rejected_turn": "HOST2: Defensively, Kansas City continued their dominant trend, holding an opponent under 14 points for the eighth time this season. That mark ties the 2022 San Francisco 49ers for the most such games in a single season recently. The unit stifled the Rams late, forcing two three-and-outs before Chris Jones sealed the win with a sack on Matthew Stafford [S351].",
+          "cited_sources": [
+            {
+              "id": "S351",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2",
+            "num:3"
+          ]
+        }
+      ],
+      "words": 54,
+      "errors": [
+        "Word count 54; required 190-320",
+        "Both hosts must participate"
+      ],
+      "status": "rejected",
+      "seconds": 2.6
+    },
+    {
+      "category": "nfl",
+      "story": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+      "model": "gemini-3.6-flash",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1477,
+      "output_tokens": 412,
+      "thinking_tokens": 3698,
+      "total_tokens": 5587,
+      "rejected_turns": [
+        {
+          "line": 1,
+          "reason": "numeric literals absent from cited evidence: ['num:2']",
+          "rejected_turn": "HOST1: Kansas City secured their ninth victory of the season on Thursday night, defeating the Los Angeles Rams 17 to 10. Trailing by a point early in the fourth quarter, the Chiefs converted a fourth-and-one on the Rams' 22-yard line with a Patrick Mahomes pass to Travis Kelce. That ten-play drive ended with a five-yard touchdown run by Ken Walker and a two-point conversion to Kelce [S351].",
+          "cited_sources": [
+            {
+              "id": "S351",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2"
+          ]
+        },
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['num:2', 'num:6']",
+          "rejected_turn": "HOST2: Los Angeles tried to respond by driving to Kansas City's 29-yard line, but Chris Jones sacked Matthew Stafford on fourth-and-two. That stop capped a strong night for Kansas City's defense, which held the Rams to six second-half first downs and kept an opponent under 14 points for the eighth time this season, tying a league high in recent years [S351].",
+          "cited_sources": [
+            {
+              "id": "S351",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2",
+            "num:6"
+          ]
+        },
+        {
+          "line": 3,
+          "reason": "numeric literals absent from cited evidence: ['num:4', 'num:8']",
+          "rejected_turn": "HOST1: On offense, Mahomes completed 28 of 43 passes for 315 yards, becoming the first quarterback this season to top 300 passing yards against Los Angeles. He targeted eight receivers, including Josh Downs, who hauled in eight catches for 86 yards. Downs converted four third downs into first downs, helping Kansas City go 9 for 16 on third-down conversions [S351].",
+          "cited_sources": [
+            {
+              "id": "S351",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:4",
+            "num:8"
+          ]
+        },
+        {
+          "line": 4,
+          "reason": "numeric literals absent from cited evidence: ['num:2']",
+          "rejected_turn": "HOST2: Kansas City outgained the Rams 399 total yards to 238, overcoming two turnovers and poor field position. Coach Andy Reid praised his offensive line, which started a rookie left tackle and two new players on the right side, for not allowing a single sack against the Rams' defensive line [S351].",
+          "cited_sources": [
+            {
+              "id": "S351",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2"
+          ]
+        }
+      ],
+      "words": 46,
+      "errors": [
+        "Word count 46; required 190-320",
+        "Both hosts must participate"
+      ],
+      "status": "rejected",
+      "seconds": 23.09
+    },
+    {
+      "category": "nfl",
+      "story": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1469,
+      "output_tokens": 420,
+      "thinking_tokens": null,
+      "total_tokens": 1889,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['num:2']",
+          "rejected_turn": "HOST2: Facing a fourth down and one yard to go early in the fourth quarter, quarterback Patrick Mahomes connected with tight end Travis Kelce for a crucial first down [S351]. That play fueled a 10-play drive capped by a 5-yard rushing touchdown by running back Ken Walker, followed by a successful two-point conversion between Mahomes and Kelce [S351].",
+          "cited_sources": [
+            {
+              "id": "S351",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2"
+          ]
+        },
+        {
+          "line": 3,
+          "reason": "numeric literals absent from cited evidence: ['num:8']",
+          "rejected_turn": "HOST1: Mahomes finished the night completing 28 of 43 passes for 315 yards, making him the first player this season to surpass 300 passing yards against Los Angeles [S351]. He distributed the ball to eight different receivers, notably connecting with Josh Downs eight times for 86 yards [S351].",
+          "cited_sources": [
+            {
+              "id": "S351",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:8"
+          ]
+        },
+        {
+          "line": 4,
+          "reason": "numeric literals absent from cited evidence: ['num:2']",
+          "rejected_turn": "HOST2: Downs was instrumental in helping Kansas City convert 9 of 16 third-down attempts, despite the team losing two fumbles and dealing with unfavorable field position [S351]. Notably, the Chiefs' offensive line did not allow a single sack against the Rams' defensive front [S351].",
+          "cited_sources": [
+            {
+              "id": "S351",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2"
+          ]
+        }
+      ],
+      "words": 127,
+      "errors": [
+        "Word count 127; required 190-320"
+      ],
+      "status": "rejected",
+      "seconds": 5.27
+    },
+    {
+      "category": "nfl",
+      "story": "Week 13 Inactive Players | Chiefs vs. Rams",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3322,
+      "output_tokens": 250,
+      "thinking_tokens": null,
+      "total_tokens": 3572,
+      "rejected_turns": [],
+      "words": 166,
+      "errors": [
+        "Word count 166; required 190-320"
+      ],
+      "status": "rejected",
+      "seconds": 3.58
+    },
+    {
+      "category": "nfl",
+      "story": "Week 13 Inactive Players | Chiefs vs. Rams",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3586,
+      "output_tokens": 381,
+      "thinking_tokens": null,
+      "total_tokens": 3967,
+      "words": 271,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.63
+    },
+    {
+      "category": "mlb",
+      "story": "Strike or lockout? Explaining the language of MLB's labor stoppage and why it matters",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1572,
+      "output_tokens": 291,
+      "thinking_tokens": null,
+      "total_tokens": 1863,
+      "rejected_turns": [
+        {
+          "line": 3,
+          "reason": "numeric literals absent from cited evidence: ['num:2022']",
+          "rejected_turn": "HOST1: The distinction matters because a strike is strategically timed by the players' union during the season to maximize leverage, whereas owners time lockouts during the offseason to prevent in-season strikes [S451]. This current situation mirrors the 99-day shutdown during the 2021 to 2022 negotiations [S451].",
+          "cited_sources": [
+            {
+              "id": "S451",
+              "title": "Strike or lockout? Explaining the language of MLB's labor stoppage and why it matters",
+              "normalized_numbers": [
+                "date:01-13",
+                "date:12-01",
+                "num:1",
+                "num:10",
+                "num:11",
+                "num:1994",
+                "num:2",
+                "num:2021",
+                "num:22",
+                "num:40",
+                "num:5",
+                "num:59",
+                "num:6",
+                "num:94",
+                "num:95",
+                "num:99"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2022"
+          ]
+        }
+      ],
+      "words": 146,
+      "errors": [
+        "Word count 146; required 150-270"
+      ],
+      "status": "rejected",
+      "seconds": 1.38
+    },
+    {
+      "category": "mlb",
+      "story": "Strike or lockout? Explaining the language of MLB's labor stoppage and why it matters",
+      "model": "gemini-3.1-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1801,
+      "output_tokens": 284,
+      "thinking_tokens": null,
+      "total_tokens": 2085,
+      "words": 208,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.59
+    },
+    {
+      "category": "mlb",
+      "story": "1 memorable cult hero from every team",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3194,
+      "output_tokens": 270,
+      "thinking_tokens": null,
+      "total_tokens": 3464,
+      "words": 173,
+      "errors": [],
+      "status": "validated",
+      "seconds": 3.5
+    },
+    {
+      "category": "mlb",
+      "story": "1 memorable cult hero from every team",
+      "model": "gemini-3.1-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3479,
+      "output_tokens": 287,
+      "thinking_tokens": null,
+      "total_tokens": 3766,
+      "words": 199,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.37
+    },
+    {
+      "category": "mlb",
+      "story": "1 memorable cult hero from every team",
+      "model": "gemini-3.6-flash",
+      "target": 200,
+      "minimum": 150,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 62.19
+    },
+    {
+      "category": "mlb",
+      "story": "1 memorable cult hero from every team",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3496,
+      "output_tokens": 298,
+      "thinking_tokens": null,
+      "total_tokens": 3794,
+      "words": 192,
+      "errors": [],
+      "status": "validated",
+      "seconds": 7.92
+    },
+    {
+      "category": "college",
+      "story": "College football picks: Predictions against the spread, odds, betting lines for conference championship games",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2571,
+      "output_tokens": 509,
+      "thinking_tokens": null,
+      "total_tokens": 3080,
+      "words": 303,
+      "errors": [],
+      "status": "validated",
+      "seconds": 5.6
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 1
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 5
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 54,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 8
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 4
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 29,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 17
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 43,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 10
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 27,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 19,
+      "eligible": 12
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 7,
+      "eligible": 1
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 19
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 4,
+      "body_words": 2626,
+      "extraction_status": {
+        "extracted": 4,
+        "summary_only": 16,
+        "error": 2
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 10,
+      "body_words": 9249,
+      "extraction_status": {
+        "extracted": 11,
+        "error": 6,
+        "empty_article": 5,
+        "summary_only": 20
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 21883,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 22947,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 16129,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "story": "6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
+      "stage": "targeted_direct_search",
+      "query": "takeaways Senate fiery hearing",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
+      "source_count": 1,
+      "article_words": 883,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "Potential government shutdown could derail holiday travel",
+      "stage": "targeted_direct_search",
+      "query": "Potential government shutdown derail",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Potential government shutdown could derail holiday travel",
+      "source_count": 1,
+      "article_words": 519,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "stage": "targeted_direct_search",
+      "query": "Nvidia shares tumble markets",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "source_count": 1,
+      "article_words": 774,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "State pension and child maintenance sites back online after cyber-attack",
+      "stage": "targeted_direct_search",
+      "query": "State pension child maintenance",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "State pension and child maintenance sites back online after cyber-attack",
+      "source_count": 1,
+      "article_words": 450,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "Supreme Court declines to stop execution of Fort Hood shooter",
+      "stage": "targeted_direct_search",
+      "query": "Supreme Court declines stop",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Supreme Court declines to stop execution of Fort Hood shooter",
+      "source_count": 1,
+      "article_words": 813,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "Democrat Jake Johnson flips Minnesota House seat in major upset",
+      "stage": "targeted_direct_search",
+      "query": "Democrat Jake Johnson flips",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Democrat Jake Johnson flips Minnesota House seat in major upset",
+      "source_count": 1,
+      "article_words": 357,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "Princeton student released from ICE custody after judge's order",
+      "stage": "targeted_direct_search",
+      "query": "Princeton student released ICE",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Princeton student released from ICE custody after judge's order",
+      "source_count": 1,
+      "article_words": 651,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "story": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+      "stage": "targeted_direct_search",
+      "query": "Chiefs derrotan los Rams",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+      "source_count": 1,
+      "article_words": 729,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "story": "Week 13 Inactive Players | Chiefs vs. Rams",
+      "stage": "targeted_direct_search",
+      "query": "Week Inactive Players Chiefs",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Week 13 Inactive Players | Chiefs vs. Rams",
+      "source_count": 2,
+      "article_words": 1959,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "story": "Strike or lockout? Explaining the language of MLB's labor stoppage and why it matters",
+      "stage": "targeted_direct_search",
+      "query": "Strike lockout Explaining language",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Strike or lockout? Explaining the language of MLB's labor stoppage and why it matters",
+      "source_count": 1,
+      "article_words": 896,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "story": "Kansas City Royals and TeamSmile offer free dental care to local children - FOX4KC.com",
+      "stage": "targeted_direct_search",
+      "query": "Kansas City Royals TeamSmile",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Kansas City Royals and TeamSmile offer free dental care to local children - FOX4KC.com",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "mlb",
+      "story": "The long and cold winter begins | Kansas City Royals Podcast - 13newsnow.com",
+      "stage": "targeted_direct_search",
+      "query": "long cold winter begins",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "The long and cold winter begins | Kansas City Royals Podcast - 13newsnow.com",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "mlb",
+      "story": "1 memorable cult hero from every team",
+      "stage": "targeted_direct_search",
+      "query": "memorable cult hero every",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "1 memorable cult hero from every team",
+      "source_count": 1,
+      "article_words": 2025,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "story": "College football picks: Predictions against the spread, odds, betting lines for conference championship games",
+      "stage": "targeted_direct_search",
+      "query": "College football picks Predictions",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "College football picks: Predictions against the spread, odds, betting lines for conference championship games",
+      "source_count": 1,
+      "article_words": 1480,
+      "status": "ready"
+    }
+  ],
+  "draft_validated": true,
+  "spoken_words": 3063,
+  "story_count": 11,
+  "target_words": [
+    3100,
+    3500
+  ],
+  "target_met": false,
+  "script_sha256": "6a52a450d8156ae8c0b83fe484851110fca3239c2c34331bf00d21f990e6423e",
+  "draft_seconds": 264.97
+}

@@ -1,0 +1,708 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
+      "url": "https://www.nbcnews.com/business/corporations/6-takeaways-senate-nvidia-jensen-huang-rcna612666",
+      "publisher": "www.nbcnews.com",
+      "published": "2026-12-03T22:50:00+00:00",
+      "age_hours": 20.79,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.nytimes.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "eebe153b717a77a56139a35491eb53a05934a42e7e64906e1fe5dd45cfa7d6ee"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "Potential government shutdown could derail holiday travel",
+      "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+      "publisher": "www.cnbc.com",
+      "published": "2026-12-04T18:59:00+00:00",
+      "age_hours": 0.64,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "58f3aa37d24d30c98c070b944f70f01ee77733b47efbc9f99eb160b4d150254a"
+    },
+    {
+      "id": "S101",
+      "category": "business",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-04T18:33:59+00:00",
+      "age_hours": 1.05,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "704763ca8fa72475eedd574819c3054dfa3f18a21a00b1eb7bbcce032e8bee82"
+    },
+    {
+      "id": "S151",
+      "category": "business",
+      "title": "State pension and child maintenance sites back online after cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-04T19:29:18+00:00",
+      "age_hours": 0.13,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "d2f295d7bdce592d4f67e7ab9f164351aee4240650357da219650996ac85a427"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "Supreme Court declines to stop execution of Fort Hood shooter",
+      "url": "https://www.cbsnews.com/news/supreme-court-nidal-hasan-fort-hood-execution",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-04T19:27:20+00:00",
+      "age_hours": 0.16,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "thehill.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "4789a3818c4cceed8c70c8f7f2c4e9dfd73a6b1f8cc75b1193febe296e076b87"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "Democrat Jake Johnson flips Minnesota House seat in major upset",
+      "url": "https://www.cbsnews.com/news/jake-johnson-democrat-first-congressional-district",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-04T02:16:00+00:00",
+      "age_hours": 17.35,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "Anadolu Ajansı"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "a894b74990fcc4d052e3fe962158fcc5db3a9bc132386d42d2105638553fdf4d"
+    },
+    {
+      "id": "S301",
+      "category": "politics",
+      "title": "Princeton student released from ICE custody after judge's order",
+      "url": "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-04T19:26:00+00:00",
+      "age_hours": 0.19,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "fb4cb253c7dae0f53ca41854a7d586a5445f15ab1c612407a0fec931a3425b57"
+    },
+    {
+      "id": "S401",
+      "category": "nfl",
+      "title": "Week 13 Inactive Players | Chiefs vs. Rams",
+      "url": "https://www.chiefs.com/news/week-13-inactive-players-chiefs-vs-rams",
+      "publisher": "News",
+      "published": "2026-12-03T23:51:31+00:00",
+      "age_hours": 19.76,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "Kansas City Chiefs"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "c2664fcc860f0d95b189cc3fe541650948445e9f5b9877e20e382354a4b03f12"
+    },
+    {
+      "id": "S402",
+      "category": "nfl",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Chiefs vs. Rams on Thursday Night Football, NFL Week 13",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-chiefs-vs-rams-thursday-night-football-nfl-week-13",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-04T00:02:47+00:00",
+      "age_hours": 19.57,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "3bb380f45ea226fb2e8ab8fe93f4d7a96d8255bcd7c54c85965f5b0e22c06af5"
+    },
+    {
+      "id": "S451",
+      "category": "mlb",
+      "title": "Strike or lockout? Explaining the language of MLB's labor stoppage and why it matters",
+      "url": "https://www.cbssports.com/mlb/news/mlb-strike-lockout-labor-stoppage",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-04T13:59:14+00:00",
+      "age_hours": 5.63,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "73d891284bd24a8f2fa50dbf4b310e0ceefee81b6ee6513ee9353b7c0ab1edc2"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "1 memorable cult hero from every team",
+      "url": "https://www.mlb.com/news/cult-heroes-for-all-30-major-league-teams",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-04T17:08:00+00:00",
+      "age_hours": 2.49,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "483c2c973bcaf09eb32510b35de9aab46d3282760cfd19ff2d45e650fd0228ea"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "2026 Championship Week college football odds, spreads, betting lines, times: Picks, predictions, best bets",
+      "url": "https://www.cbssports.com/betting/news/2026-championship-week-college-football-odds-spreads-betting-lines-times-picks-predictions-best-bets",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-04T13:40:19+00:00",
+      "age_hours": 5.95,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "e085adf2fe4e5923d1da3fd8775863fa757f0c273a328dacb5ecdf1dc27b55df"
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 1
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 5
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 54,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 8
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 4
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 29,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 17
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 43,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 10
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 27,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 19,
+      "eligible": 12
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 7,
+      "eligible": 1
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 19
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 4,
+      "body_words": 2626,
+      "extraction_status": {
+        "extracted": 4,
+        "summary_only": 16,
+        "error": 2
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 10,
+      "body_words": 9249,
+      "extraction_status": {
+        "extracted": 11,
+        "error": 6,
+        "empty_article": 5,
+        "summary_only": 20
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 21883,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 22947,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 16129,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "story": "6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
+      "stage": "targeted_direct_search",
+      "query": "takeaways Senate fiery hearing",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
+      "source_count": 1,
+      "article_words": 883,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "Potential government shutdown could derail holiday travel",
+      "stage": "targeted_direct_search",
+      "query": "Potential government shutdown derail",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Potential government shutdown could derail holiday travel",
+      "source_count": 1,
+      "article_words": 519,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "stage": "targeted_direct_search",
+      "query": "Nvidia shares tumble markets",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "source_count": 1,
+      "article_words": 774,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "State pension and child maintenance sites back online after cyber-attack",
+      "stage": "targeted_direct_search",
+      "query": "State pension child maintenance",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "State pension and child maintenance sites back online after cyber-attack",
+      "source_count": 1,
+      "article_words": 450,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "Supreme Court declines to stop execution of Fort Hood shooter",
+      "stage": "targeted_direct_search",
+      "query": "Supreme Court declines stop",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Supreme Court declines to stop execution of Fort Hood shooter",
+      "source_count": 1,
+      "article_words": 813,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "Democrat Jake Johnson flips Minnesota House seat in major upset",
+      "stage": "targeted_direct_search",
+      "query": "Democrat Jake Johnson flips",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Democrat Jake Johnson flips Minnesota House seat in major upset",
+      "source_count": 1,
+      "article_words": 357,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "Princeton student released from ICE custody after judge's order",
+      "stage": "targeted_direct_search",
+      "query": "Princeton student released ICE",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Princeton student released from ICE custody after judge's order",
+      "source_count": 1,
+      "article_words": 651,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "story": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+      "stage": "targeted_direct_search",
+      "query": "Chiefs derrotan los Rams",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+      "source_count": 1,
+      "article_words": 729,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "story": "Week 13 Inactive Players | Chiefs vs. Rams",
+      "stage": "targeted_direct_search",
+      "query": "Week Inactive Players Chiefs",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Week 13 Inactive Players | Chiefs vs. Rams",
+      "source_count": 2,
+      "article_words": 1959,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "story": "Strike or lockout? Explaining the language of MLB's labor stoppage and why it matters",
+      "stage": "targeted_direct_search",
+      "query": "Strike lockout Explaining language",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Strike or lockout? Explaining the language of MLB's labor stoppage and why it matters",
+      "source_count": 1,
+      "article_words": 896,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "story": "Kansas City Royals and TeamSmile offer free dental care to local children - FOX4KC.com",
+      "stage": "targeted_direct_search",
+      "query": "Kansas City Royals TeamSmile",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Kansas City Royals and TeamSmile offer free dental care to local children - FOX4KC.com",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "mlb",
+      "story": "The long and cold winter begins | Kansas City Royals Podcast - 13newsnow.com",
+      "stage": "targeted_direct_search",
+      "query": "long cold winter begins",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "The long and cold winter begins | Kansas City Royals Podcast - 13newsnow.com",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "mlb",
+      "story": "1 memorable cult hero from every team",
+      "stage": "targeted_direct_search",
+      "query": "memorable cult hero every",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "1 memorable cult hero from every team",
+      "source_count": 1,
+      "article_words": 2025,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "story": "College football picks: Predictions against the spread, odds, betting lines for conference championship games",
+      "stage": "targeted_direct_search",
+      "query": "College football picks Predictions",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "College football picks: Predictions against the spread, odds, betting lines for conference championship games",
+      "source_count": 1,
+      "article_words": 1480,
+      "status": "ready"
+    }
+  ]
+}
