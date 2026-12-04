@@ -164,8 +164,8 @@ def update_feed(slug,root=SITE,records=RECORDS):
 
 def probe(audio):
     duration=float(subprocess.check_output(["ffprobe","-v","error","-select_streams","a:0","-show_entries","format=duration","-of","default=nw=1:nk=1",str(audio)],text=True).strip())
-    if not 480<=duration<=1500:
-        raise ValueError(f"Audio duration outside 8–25 minute safety range: {duration:.1f}s")
+    if not 300<=duration<=1500:
+        raise ValueError(f"Audio duration outside 5–25 minute safety range: {duration:.1f}s")
     subprocess.run(["ffmpeg","-v","error","-xerror","-i",str(audio),"-map","0:a:0","-f","null","-"],check=True)
     return duration
 
