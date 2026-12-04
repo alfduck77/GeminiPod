@@ -147,28 +147,72 @@ def draft(slug):
              "research":report["research"]})
 
 
+AUDIO_CACHE=Path("audio-cache")
+
+
+def audio_checkpoint_valid(slug):
+    """Bind the preserved MP3 to this exact validated script."""
+    try:
+        if not draft_valid(slug):
+            return False
+        audio=AUDIO_CACHE/f"{slug}.mp3"
+        saved=json.loads((AUDIO_CACHE/f"{slug}.json").read_text())
+        script=(RECORDS/f"{slug}.txt").read_bytes()
+        return (saved["date"]==slug
+            and saved["script_sha256"]==hashlib.sha256(script).hexdigest()
+            and saved["audio_bytes"]==audio.stat().st_size
+            and saved["audio_sha256"]==hashlib.sha256(audio.read_bytes()).hexdigest()
+            and audio.stat().st_size>0)
+    except (OSError,ValueError,KeyError,TypeError):
+        return False
+
+
 def render(slug):
-    import generate_podcast as legacy
     if not draft_valid(slug):
         raise RuntimeError("No validated draft; refusing audio production")
+    if audio_checkpoint_valid(slug):
+        try:
+            probe(AUDIO_CACHE/f"{slug}.mp3")
+            LOG.info("Restored completed MP3; skipping Kokoro")
+            return
+        except Exception:
+            LOG.warning("Recovered MP3 failed integrity checks; rendering a replacement")
+    import generate_podcast as legacy
     start=time.monotonic()
-    legacy.EPISODES_DIR=SITE/"episodes"
+    AUDIO_CACHE.mkdir(exist_ok=True)
+    legacy.EPISODES_DIR=AUDIO_CACHE
     script=(RECORDS/f"{slug}.txt").read_text(encoding="utf-8")
     audio=retry("Render audio",lambda:legacy.render_audio(script,slug),attempts=2,delay=10)
+    # Record the completed audio before any publication or decoding checks.
+    save_json(AUDIO_CACHE/f"{slug}.json",{"date":slug,
+        "script_sha256":hashlib.sha256((RECORDS/f"{slug}.txt").read_bytes()).hexdigest(),
+        "audio_bytes":audio.stat().st_size,"audio_sha256":hashlib.sha256(audio.read_bytes()).hexdigest(),
+        "render_seconds":round(time.monotonic()-start,2)})
+    LOG.info("Completed MP3 ready for durable artifact upload: %d bytes",audio.stat().st_size)
+
+
+def publish(slug):
+    import shutil
+    if not audio_checkpoint_valid(slug):
+        raise RuntimeError("Missing or mismatched audio checkpoint; refusing publication")
+    audio=AUDIO_CACHE/f"{slug}.mp3"
     duration=probe(audio)
+    meta=json.loads((AUDIO_CACHE/f"{slug}.json").read_text())
     report_path=RECORDS/f"{slug}-report.json"
     report=json.loads(report_path.read_text())
-    report.update(audio_seconds=round(duration,2),audio_bytes=audio.stat().st_size,
-                  audio_sha256=hashlib.sha256(audio.read_bytes()).hexdigest(),
-                  render_seconds=round(time.monotonic()-start,2),audio_validated=True)
+    report.update(audio_seconds=round(duration,2),audio_bytes=meta["audio_bytes"],
+                  audio_sha256=meta["audio_sha256"],render_seconds=meta["render_seconds"],
+                  audio_validated=True)
     save_json(report_path,report)
+    (SITE/"episodes").mkdir(parents=True,exist_ok=True)
+    shutil.copy2(audio,SITE/"episodes"/f"{slug}.mp3")
     update_feed(slug)
-    LOG.info("Audio validated, %.1f seconds, %d bytes",duration,audio.stat().st_size)
+    LOG.info("Audio validated and feed updated, %.1f seconds, %d bytes",duration,audio.stat().st_size)
 
 
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument("mode",choices=["draft","render","draft-valid"])
+    p.add_argument("mode",choices=["draft","render","publish","draft-valid"])
     p.add_argument("--date",required=True)
     args=p.parse_args()
     dt.date.fromisoformat(args.date)
@@ -179,8 +223,10 @@ def main():
         raise RuntimeError("Central date changed; refusing stale generation")
     if args.mode=="draft":
         draft(args.date)
-    else:
+    elif args.mode=="render":
         render(args.date)
+    else:
+        publish(args.date)
 
 
 if __name__=="__main__":

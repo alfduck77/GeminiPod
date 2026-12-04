@@ -28,10 +28,11 @@ permissions:
 
 concurrency:
   group: geminipod-production-main
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[recover-only]') }}
 
 jobs:
   test:
+    if: ${{ !(github.event_name == 'push' && contains(github.event.head_commit.message, '[recover-only]')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -46,7 +47,7 @@ jobs:
 
   build:
     needs: test
-    if: github.ref == 'refs/heads/main'
+    if: ${{ always() && github.ref == 'refs/heads/main' && (needs.test.result == 'success' || needs.test.result == 'skipped') }}
     runs-on: ubuntu-latest
     timeout-minutes: 75
     permissions:
@@ -60,6 +61,7 @@ jobs:
       MODEL_PROVIDER: ${{ vars.MODEL_PROVIDER || 'gemini' }}
       COMPATIBLE_MODEL: ${{ vars.COMPATIBLE_MODEL }}
       PYTHONUNBUFFERED: "1"
+      RECOVER_ONLY: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[recover-only]') }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -113,6 +115,12 @@ jobs:
                 cp draft-recovery/* records/
               fi
             fi
+            audio=$(awk -F '\t' -v n="audio-$PODCAST_DATE-" 'index($1,n)==1' "$RUNNER_TEMP/podcast-artifacts.tsv" | sort -t $'\t' -k3,3r | sed -n '1p')
+            if [[ -n "$audio" ]]; then
+              IFS=$'\t' read -r name run created <<< "$audio"
+              mkdir -p audio-cache
+              gh run download "$run" --name "$name" --dir audio-cache || echo "::warning::Audio checkpoint download failed"
+            fi
           fi
 
       - name: Decide which production stages are needed
@@ -142,6 +150,9 @@ jobs:
             if [[ "$FORCE" != "true" ]] && python production.py draft-valid --date "$day"; then
               echo "draft=false" >> "$GITHUB_OUTPUT"
               echo "Restored validated script; skipping Gemini."
+            elif [[ "$RECOVER_ONLY" == "true" ]]; then
+              echo "::error::Recovery-only run requires the existing validated script; no Gemini requests permitted."
+              exit 1
             else
               echo "draft=true" >> "$GITHUB_OUTPUT"
             fi
@@ -199,9 +210,23 @@ jobs:
           if-no-files-found: error
           overwrite: true
 
-      - name: Render and validate complete audio
+      - name: Restore or render complete audio
         if: steps.plan.outputs.generate == 'true'
         run: python production.py render --date "$PODCAST_DATE"
+
+      - name: Preserve completed MP3 before publication
+        if: steps.plan.outputs.generate == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: audio-${{ steps.preflight.outputs.date }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: audio-cache/
+          retention-days: 7
+          compression-level: 0
+          if-no-files-found: error
+
+      - name: Validate preserved audio and update feed
+        if: steps.plan.outputs.generate == 'true'
+        run: python production.py publish --date "$PODCAST_DATE"
 
       - name: Validate all retained episodes and RSS entries
         if: steps.preflight.outputs.deploy == 'true'

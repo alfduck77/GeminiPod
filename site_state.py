@@ -143,7 +143,9 @@ def update_feed(slug,root=SITE,records=RECORDS):
     ET.SubElement(item,"enclosure",url=url,length=str(audio.stat().st_size),type="audio/mpeg")
     sources=json.loads((records/f"{slug}-sources.json").read_text())
     report=json.loads((records/f"{slug}-report.json").read_text())
-    sections=", ".join(k for k,v in report.get("sections",{}).items() if v.get("words",0))
+    sections=", ".join(k for k,v in report.get("sections",{}).items()
+        if (any(isinstance(story,dict) and story.get("words",0) for story in v)
+            if isinstance(v,list) else isinstance(v,dict) and v.get("words",0)))
     links=[]
     for a in sources["sources"]:
         if a.get("used"):
