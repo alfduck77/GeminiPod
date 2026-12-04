@@ -14,13 +14,18 @@ SECTIONS={"business":(700,620,770),"politics":(500,450,550),"nfl":(300,260,340),
           "mlb":(280,240,320),"college":(220,190,260)}
 TURN=re.compile(r"^HOST([12]):\s+(.+)$")
 REF=re.compile(r"\[(S\d{3})\]")
+GROUPED_REF=re.compile(r"\[(S\d{3}(?:\s*,\s*S\d{3})+)\]")
+
+
+def canonical_refs(text):
+    return GROUPED_REF.sub(lambda m:" ".join(f"[{ref.strip()}]" for ref in m.group(1).split(",")),text)
 NUM=re.compile(r"(?<![A-Za-z])\d[\d,]*(?:\.\d+)?")
 TOTAL_MIN=1200
 TOTAL_MAX=2400
 
 
 def word_count(text):
-    return len(REF.sub("",re.sub(r"(?m)^HOST[12]:\s*","",text)).split())
+    return len(REF.sub("",re.sub(r"(?m)^HOST[12]:\s*","",canonical_refs(text))).split())
 
 
 def numbers(text):
@@ -49,7 +54,7 @@ TRANSITIONS={
     "what should we watch next","what else should we know","what else","let's move on",
     "let us move on","let's take a closer look","let us take a closer look","let's turn to the next story",
     "let's look at the next story","can you explain that","can you elaborate","how so","why is that",
-    "why does that matter","what's next","what is next","good question","thanks","thank you",
+    "why does that matter","why was that delayed","what prompted that delay","what's next","what is next","good question","thanks","thank you",
     "absolutely","right","exactly","indeed","i see","got it","that's right"
 }
 
@@ -134,6 +139,7 @@ def normalized_numbers(text,source=False):
 
 
 def validate_section(text,articles,minimum,maximum,diagnostics=None,number_index=None,legacy=False):
+    text=canonical_refs(text)
     errors=[]
     used=set()
     source_map={a["id"]:a for a in articles}
@@ -180,6 +186,7 @@ def validate_section(text,articles,minimum,maximum,diagnostics=None,number_index
 
 
 def salvage_section(text,articles,minimum,maximum):
+    text=canonical_refs(text)
     diagnostics=[]
     validate_section(text,articles,minimum,maximum,diagnostics=diagnostics)
     bad={d["line"] for d in diagnostics}
@@ -315,4 +322,4 @@ def generate_section(category,articles,report,provider=None):
 
 
 def clean(text):
-    return re.sub(r" +([.,;!?])",r"\1",REF.sub("",text)).strip()
+    return re.sub(r" +([.,;!?])",r"\1",REF.sub("",canonical_refs(text))).strip()

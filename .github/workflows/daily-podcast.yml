@@ -48,7 +48,7 @@ jobs:
     needs: test
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 75
     permissions:
       contents: read
       actions: read
@@ -100,10 +100,10 @@ jobs:
           fi
           python site_state.py hydrate
           if [[ "$FORCE" != "true" ]]; then
-            checkpoint=$(awk -F '\t' -v n="sections-$PODCAST_DATE" '$1 == n' "$RUNNER_TEMP/podcast-artifacts.tsv" | sort -t $'\t' -k3,3r | sed -n '1p')
+            checkpoint=$(awk -F '\t' -v n="stories-$PODCAST_DATE" '$1 == n' "$RUNNER_TEMP/podcast-artifacts.tsv" | sort -t $'\t' -k3,3r | sed -n '1p')
             if [[ -n "$checkpoint" ]]; then
               IFS=$'\t' read -r name run created <<< "$checkpoint"
-              gh run download "$run" --name "$name" --dir records || echo "::warning::Section checkpoint download failed"
+              gh run download "$run" --name "$name" --dir records || echo "::warning::Story checkpoint download failed"
             fi
             draft=$(awk -F '\t' -v n="draft-$PODCAST_DATE" '$1 == n' "$RUNNER_TEMP/podcast-artifacts.tsv" | sort -t $'\t' -k3,3r | sed -n '1p')
             if [[ -n "$draft" ]]; then
@@ -177,12 +177,12 @@ jobs:
           COMPATIBLE_API_KEY: ${{ secrets.COMPATIBLE_API_KEY }}
         run: python production.py draft --date "$PODCAST_DATE"
 
-      - name: Preserve validated sections even if draft fails
+      - name: Preserve validated stories even if draft fails
         if: always() && steps.plan.outputs.draft == 'true'
         uses: actions/upload-artifact@v4
         with:
-          name: sections-${{ steps.preflight.outputs.date }}
-          path: records/${{ steps.preflight.outputs.date }}-sections.json
+          name: stories-${{ steps.preflight.outputs.date }}
+          path: records/${{ steps.preflight.outputs.date }}-stories.json
           retention-days: 3
           if-no-files-found: ignore
 

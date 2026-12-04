@@ -12,6 +12,7 @@ from model_pipeline import SECTIONS,TOTAL_MIN,TOTAL_MAX,word_count,generate_sect
 from podcast_health import retry
 from research_pipeline import collect,manifest
 from site_state import SITE,RECORDS,update_feed,probe
+import story_pipeline as stories
 
 LOG=logging.getLogger(__name__)
 
@@ -27,7 +28,9 @@ def draft_valid(slug,root=RECORDS):
         sources=json.loads((root/f"{slug}-sources.json").read_text())
         return (report.get("draft_validated") is True
           and report["date"]==slug and report["script_sha256"]==hashlib.sha256(script.encode()).hexdigest()
-          and TOTAL_MIN<=word_count(script)<=TOTAL_MAX and bool(sources["sources"]))
+          and report.get("pipeline_version")==stories.VERSION
+          and stories.TOTAL_MIN<=word_count(script)<=stories.TOTAL_MAX
+          and report.get("story_count",0)>=stories.MIN_STORIES and bool(sources["sources"]))
     except (OSError,ValueError,KeyError,TypeError):
         return False
 
@@ -67,78 +70,81 @@ def restore_section(category,checkpoint):
 def draft(slug):
     from generate_podcast import fetch_yorkville_weather
     RECORDS.mkdir(exist_ok=True)
-    start=time.monotonic()
-    report={"date":slug,"provider":os.environ.get("MODEL_PROVIDER","gemini"),"sections":{},"attempts":[],"draft_validated":False}
+    started=time.monotonic()
+    provider=os.environ.get("MODEL_PROVIDER","gemini")
+    report={"date":slug,"pipeline_version":stories.VERSION,"provider":provider,
+            "sections":{},"attempts":[],"research":[],"draft_validated":False}
     report_path=RECORDS/f"{slug}-report.json"
-    articles=[]
-    feed_reports=[]
-    used=set()
-    checkpoint_path=RECORDS/f"{slug}-sections.json"
-    checkpoint=load_checkpoint(checkpoint_path,slug)
-    resumed_sources={}
+    checkpoint_path=RECORDS/f"{slug}-stories.json"
+    checkpoint={"date":slug,"pipeline_version":stories.VERSION,"stories":{}}
+    try:
+        saved=json.loads(checkpoint_path.read_text(encoding="utf-8"))
+        if saved.get("date")==slug and saved.get("pipeline_version")==stories.VERSION:
+            checkpoint=saved
+    except (OSError,ValueError,TypeError):
+        pass
+    completed=[]
+    slot=0
+    restored={}
+    slots=[]
+    for category,(amount,_,_,_) in stories.PLAN.items():
+        for _ in range(amount):
+            slots.append((category,slot))
+            old=stories.restore_story(category,slot,checkpoint["stories"].get(str(slot),{}))
+            if old:
+                restored[slot]=old
+            slot+=1
+    excluded=[v["lead"] for v in restored.values()]
+    missing_categories=list(dict.fromkeys(k for k,i in slots if i not in restored))
     try:
         weather=retry("Weather",fetch_yorkville_weather)
-        date=dt.date.fromisoformat(slug).strftime("%B %d, %Y")
-        weather_lines=weather.splitlines()
-        chunks=[f"HOST1: Welcome to the Gemini Daily Briefing for {date}. Let's start with Yorkville, Illinois. {weather_lines[0]}",
-          "HOST2: "+" ".join(weather_lines[1:])]
-        report["sections"]["weather"]={"words":word_count("\n".join(chunks))}
-        articles,feed_reports=collect()
-        # IDs have a stable, nonoverlapping namespace for each category so restored
-        # sections cannot collide with newly researched ones.
-        for group,category in enumerate(SECTIONS):
-            for offset,a in enumerate((a for a in articles if a["category"]==category),1):
-                a["id"]=f"S{group*100+offset:03d}"
-        for category in SECTIONS:
-            selection=[a for a in articles if a["category"]==category]
-            restored=restore_section(category,checkpoint)
-            if restored:
-                section,refs,count,sources=restored
-                resumed_sources[category]=sources
-            elif not selection:
-                chunks.append(f"HOST1: We don't have enough verified {category} news to report a substantive update today.")
-                report["sections"][category]={"words":0,"status":"insufficient_evidence_after_fallback"}
-                continue
+        day=dt.date.fromisoformat(slug).strftime("%B %d, %Y")
+        lines=weather.splitlines()
+        chunks=[f"HOST1: Welcome to the Gemini Daily Briefing for {day}. Let's start with Yorkville, Illinois. {lines[0]}",
+                "HOST2: "+" ".join(lines[1:])]
+        pools={}
+        now=dt.datetime.now(dt.timezone.utc)
+        if missing_categories:
+            pools,feed_reports,now=stories.collect_pools(missing_categories)
+            report["research"].extend(feed_reports)
+        search_budget=[16]
+        for category,slot in slots:
+            item=restored.get(slot)
+            if not item:
+                lead,pack=stories.build_pack(category,pools[category],excluded,now,report["research"],search_budget)
+                if lead:
+                    excluded.append(lead)
+                    pack=stories.pack_ids(pack,slot)
+                    result=stories.generate_story(category,lead,pack,report["attempts"],provider)
+                    if result:
+                        item=stories.saved_story(category,slot,lead,pack,result)
+                        checkpoint["stories"][str(slot)]=item
+                        save_json(checkpoint_path,checkpoint)
+            if item:
+                completed.append(item)
+                chunks.append(clean(item["text"]))
+                report["sections"].setdefault(category,[]).append({
+                    "title":item["lead"]["title"],"words":item["words"],"restored":slot in restored,
+                    "research_body_words":item.get("research_body_words"),
+                    "source_ids":[a["id"] for a in item["sources"] if a["used"]]})
             else:
-                try:
-                    section,refs,count=generate_section(category,selection,report["attempts"])
-                except SectionUnavailable:
-                    LOG.warning("Omitting %s: no candidate passed validation",category)
-                    chunks.append(f"HOST1: We could not validate a reliable {category} update today, so we are moving on.")
-                    report["sections"][category]={"words":0,"status":"omitted_validation_failure"}
-                    continue
-                checkpoint["sections"][category]={
-                    "text":section,"sha256":hashlib.sha256(section.encode()).hexdigest(),
-                    "sources":manifest(selection,[],refs)["sources"],
-                    "number_format":"normalized-v2",
-                    "numeric_evidence":{a["id"]:sorted(normalized_numbers(evidence(a),source=True)) for a in selection}}
-                save_json(checkpoint_path,checkpoint)
-            chunks.append(clean(section))
-            used.update(refs)
-            report["sections"][category]={"words":count,"status":"validated","restored":bool(restored),
-                "relaxed_length":count<SECTIONS[category][1],"source_ids":sorted(refs),
-                "validation_mode":"restored" if restored else "normalized_numeric_and_turn_checks",
-                "turn_sources":[{"turn":i,"source_ids":REF.findall(line)} for i,line in enumerate((line for line in section.splitlines() if line.strip()),1)]}
+                report["sections"].setdefault(category,[]).append({"status":"no_validated_story","slot":slot})
         chunks.append("HOST2: That's our Gemini Daily Briefing. Thanks for listening.")
         script="\n\n".join(chunks).strip()+"\n"
-        count=word_count(script)
-        if not TOTAL_MIN<=count<=TOTAL_MAX:
-            raise ValueError(f"Full script {count} words; required {TOTAL_MIN}-{TOTAL_MAX}")
+        report.update(spoken_words=word_count(script),story_count=len(completed),target_words=list(stories.TARGET))
+        count=stories.quality_gate(script,completed)
         if any(not line.startswith(("HOST1: ","HOST2: ")) for line in script.splitlines() if line.strip()):
             raise ValueError("Invalid dialogue turn in assembled script")
-        if not used:
-            raise ValueError("No validated news sections; refusing to publish")
-        report.update(spoken_words=count,target_words=[2000,2200],target_met=2000<=count<=2200,
+        report.update(target_met=stories.TARGET[0]<=count<=stories.TARGET[1],
                       script_sha256=hashlib.sha256(script.encode()).hexdigest(),draft_validated=True)
         (RECORDS/f"{slug}.txt").write_text(script,encoding="utf-8")
-        LOG.info("Validated draft: %d words",count)
+        LOG.info("Validated draft: %d words across %d stories",count,len(completed))
     finally:
-        report["draft_seconds"]=round(time.monotonic()-start,2)
+        report["draft_seconds"]=round(time.monotonic()-started,2)
         save_json(report_path,report)
-        current_manifest=manifest([a for a in articles if a["category"] not in resumed_sources],feed_reports,used)
-        for sources in resumed_sources.values():
-            current_manifest["sources"].extend(sources)
-        save_json(RECORDS/f"{slug}-sources.json",current_manifest)
+        save_json(RECORDS/f"{slug}-sources.json",{"pipeline_version":stories.VERSION,
+             "sources":[source for item in completed for source in item["sources"]],
+             "research":report["research"]})
 
 
 def render(slug):

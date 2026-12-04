@@ -34,7 +34,7 @@ FEEDS = {
 FALLBACK = {"business":"business+markets+economy","politics":"US+government+Congress",
  "nfl":"NFL+Kansas+City+Chiefs","mlb":"MLB+Kansas+City+Royals+baseball","college":"NCAA+college+football"}
 HEADERS = {"User-Agent":"Mozilla/5.0 (compatible; GeminiPod/2.0)"}
-ALLOWED_DOMAINS=("npr.org","cnbc.com","bbc.co.uk","bbc.com","wsj.com","thehill.com","espn.com","federalreserve.gov","sec.gov","news.google.com","feeds.content.dowjones.io")
+ALLOWED_DOMAINS=("npr.org","cnbc.com","bbc.co.uk","bbc.com","wsj.com","thehill.com","espn.com","federalreserve.gov","sec.gov","news.google.com","feeds.content.dowjones.io","bbci.co.uk","theguardian.com","cbsnews.com","nbcnews.com","apnews.com","reuters.com","pbs.org","bls.gov","bea.gov","census.gov","mlb.com","nfl.com","chiefs.com","cbssports.com","ncaa.com","api.gdeltproject.org","nytimes.com")
 
 
 def allowed_url(url):
@@ -123,7 +123,7 @@ def read_feed(category,url,now):
             articles.append({"category":category,"title":title,"url":link,
              "published":date.isoformat(),"age_hours":round(age,2),
              "publisher":e.get("source",{}).get("title") or urlsplit(link).hostname,
-             "summary":plain(e.get("summary"))[:1000]})
+             "summary":plain(e.get("summary"))[:3000]})
         report["eligible"]=len(articles)
         if not articles:
             report["status"]="empty_or_stale"
@@ -136,18 +136,17 @@ def read_feed(category,url,now):
 def extract(article):
     from bs4 import BeautifulSoup
     a=dict(article)
-    if any(x in a["url"] for x in ("news.google.com","wsj.com")):
+    if any(x in a["url"] for x in ("news.google.com","wsj.com","nytimes.com")):
         a.update(body="",extraction="summary_only")
         return a
     try:
         soup=BeautifulSoup(download(a["url"]),"html.parser")
         root=soup.find("article") or soup.find("main") or soup
-        paras=[p.get_text(" ",strip=True) for p in root.find_all("p")]
+        for node in root.select("nav, footer, header, aside, script, style, form, [role=navigation]"):
+            node.decompose()
+        paras=list(dict.fromkeys(p.get_text(" ",strip=True) for p in root.find_all("p")))
         paras=[p for p in paras if len(p)>=60]
-        title=terms(a["title"])
-        idx=set(range(min(4,len(paras))))
-        idx.update(sorted(range(len(paras)),key=lambda i:len(terms(paras[i]) & title),reverse=True)[:8])
-        body=" ".join(paras[i] for i in sorted(idx))[:5000]
+        body=" ".join(paras)[:16000]
         a.update(body=body,extraction="extracted" if body else "empty_article")
     except Exception as exc:
         LOG.warning("Article extraction %s: %s",a["url"],exc)
@@ -214,7 +213,7 @@ def collect():
 
 
 def manifest(articles,reports,used):
-    keys=("id","category","title","url","publisher","published","age_hours","previously_covered","corroborating_publishers","extraction","extraction_error")
+    keys=("id","category","title","url","publisher","published","date_kind","age_hours","previously_covered","corroborating_publishers","extraction","extraction_error")
     return {"collected_at":dt.datetime.now(dt.timezone.utc).isoformat(),"feeds":reports,
       "sources":[{**{k:a[k] for k in keys if k in a},"used":a["id"] in used,
        "evidence_sha256":hashlib.sha256((a["title"]+" "+a["summary"]+" "+a["body"]).encode()).hexdigest()} for a in articles]}
