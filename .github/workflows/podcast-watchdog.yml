@@ -8,24 +8,76 @@ on:
 
 permissions:
   contents: read
+  actions: write
+
+concurrency:
+  group: geminipod-watchdog-main
+  cancel-in-progress: false
 
 jobs:
   verify-publication:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Check today's public episode without using Gemini
+      - name: Verify publication and recover if needed
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          if python podcast_health.py public --attempts 3 --delay 20; then
-            echo "Today's episode is accessible through the public RSS feed." >> "$GITHUB_STEP_SUMMARY"
-          else
-            echo "::error::Today's episode is missing or unavailable after all scheduled recovery attempts"
-            echo "Today's episode is missing or unavailable. Review Build Gemini Daily Briefing in Actions." >> "$GITHUB_STEP_SUMMARY"
+          set -euo pipefail
+          day="$(TZ=America/Chicago date +%F)"
+          clock="$(TZ=America/Chicago date +%H%M)"
+          say() { echo "$*"; echo "$*" >> "$GITHUB_STEP_SUMMARY"; }
+          say "Publication watchdog: $day $clock Central; trigger=$GITHUB_EVENT_NAME"
+
+          if python podcast_health.py public --date "$day" --attempts 3 --delay 10; then
+            say "Today's public RSS and audio verified. No recovery required."
+            exit 0
+          fi
+
+          if (( 10#$clock < 1045 )); then
+            say "Before production window; connectivity/test check only. No generation requested."
+            exit 0
+          fi
+
+          if (( 10#$clock >= 1550 )); then
+            say "Final verification failed: today's episode is not publicly accessible. No further automatic recovery dispatches today."
+            echo "::error::GeminiPod missed its publication deadline"
             exit 1
           fi
+
+          # Include yesterday to detect a production run crossing midnight.
+          start="$(python -c 'from datetime import datetime,timedelta,timezone; from zoneinfo import ZoneInfo; d=datetime.now(ZoneInfo("America/Chicago")); print((d.replace(hour=0,minute=0,second=0,microsecond=0)-timedelta(days=1)).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))')"
+          today="$(python -c 'from datetime import datetime,timezone; from zoneinfo import ZoneInfo; print(datetime.now(ZoneInfo("America/Chicago")).replace(hour=0,minute=0,second=0,microsecond=0).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))')"
+          gh api --method GET --paginate --slurp "repos/$GITHUB_REPOSITORY/actions/workflows/daily-podcast.yml/runs" -f branch=main -f "created=>=$start" -f per_page=100 > "$RUNNER_TEMP/production-runs.json"
+          jq 'map(.workflow_runs) | add // []' "$RUNNER_TEMP/production-runs.json" > "$RUNNER_TEMP/production-list.json"
+
+          active="$(jq '[.[] | select(.status != "completed")] | length' "$RUNNER_TEMP/production-list.json")"
+          if (( active > 0 )); then
+            say "Production already queued or running ($active active run(s)); no duplicate dispatch."
+            exit 0
+          fi
+
+          attempts="$(jq --arg today "$today" '[.[] | select(.created_at >= $today and .event == "workflow_dispatch")] | length' "$RUNNER_TEMP/production-list.json")"
+          if (( attempts >= 3 )); then
+            say "Recovery cap reached ($attempts manual/dispatch production runs today). Later checks will verify publication without dispatching another run."
+            echo "::warning::GeminiPod recovery limit reached"
+            exit 0
+          fi
+
+          # Recheck after inventory to avoid starting a job just after publication.
+          if python podcast_health.py public --date "$day" --attempts 1 --delay 1; then
+            say "Episode became public during recovery check. No dispatch required."
+            exit 0
+          fi
+
+          gh workflow run daily-podcast.yml --repo "$GITHUB_REPOSITORY" --ref main -f force=false
+          say "Recovery production dispatched (dispatch attempt $((attempts + 1))/3). Subsequent watchdog runs will verify actual public publication."
