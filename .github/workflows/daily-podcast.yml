@@ -100,6 +100,11 @@ jobs:
           fi
           python site_state.py hydrate
           if [[ "$FORCE" != "true" ]]; then
+            checkpoint=$(awk -F '\t' -v n="sections-$PODCAST_DATE" '$1 == n' "$RUNNER_TEMP/podcast-artifacts.tsv" | sort -t $'\t' -k3,3r | sed -n '1p')
+            if [[ -n "$checkpoint" ]]; then
+              IFS=$'\t' read -r name run created <<< "$checkpoint"
+              gh run download "$run" --name "$name" --dir records || echo "::warning::Section checkpoint download failed"
+            fi
             draft=$(awk -F '\t' -v n="draft-$PODCAST_DATE" '$1 == n' "$RUNNER_TEMP/podcast-artifacts.tsv" | sort -t $'\t' -k3,3r | sed -n '1p')
             if [[ -n "$draft" ]]; then
               IFS=$'\t' read -r name run created <<< "$draft"
@@ -171,6 +176,15 @@ jobs:
           COMPATIBLE_BASE_URL: ${{ secrets.COMPATIBLE_BASE_URL }}
           COMPATIBLE_API_KEY: ${{ secrets.COMPATIBLE_API_KEY }}
         run: python production.py draft --date "$PODCAST_DATE"
+
+      - name: Preserve validated sections even if draft fails
+        if: always() && steps.plan.outputs.draft == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: sections-${{ steps.preflight.outputs.date }}
+          path: records/${{ steps.preflight.outputs.date }}-sections.json
+          retention-days: 3
+          if-no-files-found: ignore
 
       - name: Save validated draft before rendering
         if: steps.plan.outputs.generate == 'true'
