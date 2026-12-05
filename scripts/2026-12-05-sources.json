@@ -1,0 +1,712 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-05T02:34:15+00:00",
+      "age_hours": 14.43,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "71c3f6ecccfb7d3256f78540e17a5ee0927e3d164796d5ce82eb0c704ea45a9e"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-05T02:08:26+00:00",
+      "age_hours": 14.86,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "dfcf7eb1feee48a60a9fa8ea963259d5a65bf8730f90e60771314e2a8f42d4ba"
+    },
+    {
+      "id": "S101",
+      "category": "business",
+      "title": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
+      "url": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
+      "publisher": "www.nbcnews.com",
+      "published": "2026-12-05T00:01:27+00:00",
+      "age_hours": 16.97,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "29aaf66f1a663144ba8037e35cca69217459e14a172aafc10884a4def398505e"
+    },
+    {
+      "id": "S151",
+      "category": "business",
+      "title": "Nvidia says ‘senior management failed’ to report relationships, internal probes ongoing",
+      "url": "https://www.nbcnews.com/business/corporations/nvidia-10q-jensen-huang-ajay-puri-rcna612878",
+      "publisher": "www.nbcnews.com",
+      "published": "2026-12-04T22:07:57+00:00",
+      "age_hours": 18.87,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "a43b51abe7c14059a951dc829e6fdbcf369322054612468f09dd8104b85585df"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-05T10:04:08+00:00",
+      "age_hours": 6.93,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "thehill.com",
+        "www.cbsnews.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "9f021a65739138f21a1a5abcdce9a233b23997b112f29f7a38ebc6aacbc26be1"
+    },
+    {
+      "id": "S202",
+      "category": "politics",
+      "title": "Trump names Mike Waltz as White House press secretary",
+      "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-05T04:47:54+00:00",
+      "age_hours": 12.2,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "thehill.com",
+        "www.bbc.co.uk"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "5a716ff93505d817e953c5e6e86bbf749e0885293ecacd7d5d380c8d90fa6d88"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-05T15:11:37+00:00",
+      "age_hours": 1.8,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "23e45c81941d281fd55359c396c87d8ba813b19ec1133c841706c60ee11a1487"
+    },
+    {
+      "id": "S252",
+      "category": "politics",
+      "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+      "publisher": "www.npr.org",
+      "published": "2026-12-04T19:43:17+00:00",
+      "age_hours": 21.28,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.cbsnews.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "4f69039b0698bf6d22fcb21e7ae7fae0bb82688e67abc5ff488a4380f921e002"
+    },
+    {
+      "id": "S301",
+      "category": "politics",
+      "title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+      "url": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-05T01:34:31+00:00",
+      "age_hours": 15.42,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "52c9fdb9c936e09cb6009ea8152c925bf5de9107571ac28675e10084b4c618c0"
+    },
+    {
+      "id": "S351",
+      "category": "nfl",
+      "title": "10 Quick Facts Following the Chiefs Week 13 Win Over Los Angeles | Upon Further Review",
+      "url": "https://www.chiefs.com/news/10-quick-facts-following-the-chiefs-week-13-win-over-los-angeles-upon-further-review",
+      "publisher": "News",
+      "published": "2026-12-05T06:44:52+00:00",
+      "age_hours": 10.25,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "Kansas City Chiefs"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "b739400ccf2c63ebe898ad861fd0106b4d11189b70b163e719b03993e097f612"
+    },
+    {
+      "id": "S451",
+      "category": "mlb",
+      "title": "The story of the seat that stands apart from the rest: The Buck O'Neil Legacy Seat",
+      "url": "https://www.mlb.com/royals/news/buck-o-neil-legacy-seat-history",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-05T16:06:13+00:00",
+      "age_hours": 0.89,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "MLB.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "4ce9cd96b3eaf71d1fe5091cbe10e641a4fa91f90f53db28b09c932c3fda7797"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "Rob Manfred: 'Terrible miscalculation' to believe MLB owners will back off salary cap demand over TV deals",
+      "url": "https://www.cbssports.com/mlb/news/mlb-lockout-rob-manfred-salary-cap-tv-deals",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-04T17:21:01+00:00",
+      "age_hours": 23.65,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "12d981ebd2b7e8c8406d926cd8f3b4509f15d41617b7f7cc549321035be5bb38"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "Shame on Ohio State: Buckeyes ditching Bowl Season helps accelerate traditional postseason's slow death",
+      "url": "https://www.cbssports.com/college-football/news/ohio-state-opts-out-bowl-game-2026-postseason-death",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-05T14:04:24+00:00",
+      "age_hours": 2.92,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "a20e65b81d0c55e96d39d518bb626110d557b44273a7b91704f9fc09bc2cde49"
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 1
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 18
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 54,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 3
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 8
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 4
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 28,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 14
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 43,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 11
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 8,
+      "eligible": 1
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 13
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 7
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 48,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 64,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 5,
+      "body_words": 4205,
+      "extraction_status": {
+        "extracted": 6,
+        "summary_only": 16
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 7,
+      "body_words": 5769,
+      "extraction_status": {
+        "extracted": 7,
+        "error": 7,
+        "empty_article": 8,
+        "summary_only": 20
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 19178,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 43,
+      "full_article_candidates": 21,
+      "body_words": 21660,
+      "extraction_status": {
+        "extracted": 21,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 14753,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "story": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "stage": "targeted_direct_search",
+      "query": "Trump defends Jensen Huang",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "source_count": 1,
+      "article_words": 770,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "The biggest revelations of Jensen Huang's week in Washington",
+      "stage": "targeted_direct_search",
+      "query": "biggest revelations Jensen Huang",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "The biggest revelations of Jensen Huang's week in Washington",
+      "source_count": 1,
+      "article_words": 1349,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
+      "stage": "targeted_direct_search",
+      "query": "Meeting Alice deleted messages",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
+      "source_count": 1,
+      "article_words": 997,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "Nvidia says ‘senior management failed’ to report relationships, internal probes ongoing",
+      "stage": "targeted_direct_search",
+      "query": "Nvidia senior management failed",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Nvidia says ‘senior management failed’ to report relationships, internal probes ongoing",
+      "source_count": 1,
+      "article_words": 898,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "stage": "targeted_direct_search",
+      "query": "Signalgate White House press",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "source_count": 2,
+      "article_words": 984,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+      "stage": "targeted_direct_search",
+      "query": "Supreme Court upholds execution",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+      "source_count": 2,
+      "article_words": 1266,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+      "stage": "targeted_direct_search",
+      "query": "Nvidia delays SEC quarterly",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+      "source_count": 1,
+      "article_words": 397,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "story": "10 Quick Facts Following the Chiefs Week 13 Win Over Los Angeles | Upon Further Review",
+      "stage": "targeted_direct_search",
+      "query": "Quick Facts Following Chiefs",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "10 Quick Facts Following the Chiefs Week 13 Win Over Los Angeles | Upon Further Review",
+      "source_count": 1,
+      "article_words": 1196,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "story": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+      "stage": "targeted_direct_search",
+      "query": "Chiefs derrotan los Rams",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+      "source_count": 1,
+      "article_words": 729,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "story": "The story of the seat that stands apart from the rest: The Buck O'Neil Legacy Seat",
+      "stage": "targeted_direct_search",
+      "query": "story seat that stands",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "The story of the seat that stands apart from the rest: The Buck O'Neil Legacy Seat",
+      "source_count": 1,
+      "article_words": 653,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "story": "Kansas City Royals and TeamSmile offer free dental care to local children - FOX4KC.com",
+      "stage": "targeted_direct_search",
+      "query": "Kansas City Royals TeamSmile",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Kansas City Royals and TeamSmile offer free dental care to local children - FOX4KC.com",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "mlb",
+      "story": "Rob Manfred: 'Terrible miscalculation' to believe MLB owners will back off salary cap demand over TV deals",
+      "stage": "targeted_direct_search",
+      "query": "Rob Manfred Terrible miscalculation",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Rob Manfred: 'Terrible miscalculation' to believe MLB owners will back off salary cap demand over TV deals",
+      "source_count": 1,
+      "article_words": 394,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "story": "Shame on Ohio State: Buckeyes ditching Bowl Season helps accelerate traditional postseason's slow death",
+      "stage": "targeted_direct_search",
+      "query": "Shame Ohio State Buckeyes",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "Shame on Ohio State: Buckeyes ditching Bowl Season helps accelerate traditional postseason's slow death",
+      "source_count": 1,
+      "article_words": 580,
+      "status": "ready"
+    }
+  ]
+}

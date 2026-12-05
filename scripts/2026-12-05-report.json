@@ -1,0 +1,2043 @@
+{
+  "date": "2026-12-05",
+  "pipeline_version": "story-v1",
+  "provider": "gemini",
+  "sections": {
+    "business": [
+      {
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "words": 338,
+        "restored": false,
+        "research_body_words": 770,
+        "source_ids": [
+          "S001"
+        ]
+      },
+      {
+        "title": "The biggest revelations of Jensen Huang's week in Washington",
+        "words": 334,
+        "restored": false,
+        "research_body_words": 1349,
+        "source_ids": [
+          "S051"
+        ]
+      },
+      {
+        "title": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
+        "words": 310,
+        "restored": false,
+        "research_body_words": 997,
+        "source_ids": [
+          "S101"
+        ]
+      },
+      {
+        "title": "Nvidia says ‘senior management failed’ to report relationships, internal probes ongoing",
+        "words": 341,
+        "restored": false,
+        "research_body_words": 898,
+        "source_ids": [
+          "S151"
+        ]
+      }
+    ],
+    "politics": [
+      {
+        "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+        "words": 224,
+        "restored": false,
+        "research_body_words": 984,
+        "source_ids": [
+          "S201",
+          "S202"
+        ]
+      },
+      {
+        "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+        "words": 267,
+        "restored": false,
+        "research_body_words": 1266,
+        "source_ids": [
+          "S251",
+          "S252"
+        ]
+      },
+      {
+        "title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+        "words": 304,
+        "restored": false,
+        "research_body_words": 397,
+        "source_ids": [
+          "S301"
+        ]
+      }
+    ],
+    "nfl": [
+      {
+        "title": "10 Quick Facts Following the Chiefs Week 13 Win Over Los Angeles | Upon Further Review",
+        "words": 278,
+        "restored": false,
+        "research_body_words": 1196,
+        "source_ids": [
+          "S351"
+        ]
+      },
+      {
+        "status": "no_validated_story",
+        "slot": 8
+      }
+    ],
+    "mlb": [
+      {
+        "title": "The story of the seat that stands apart from the rest: The Buck O'Neil Legacy Seat",
+        "words": 264,
+        "restored": false,
+        "research_body_words": 653,
+        "source_ids": [
+          "S451"
+        ]
+      },
+      {
+        "title": "Rob Manfred: 'Terrible miscalculation' to believe MLB owners will back off salary cap demand over TV deals",
+        "words": 263,
+        "restored": false,
+        "research_body_words": 394,
+        "source_ids": [
+          "S501"
+        ]
+      }
+    ],
+    "college": [
+      {
+        "title": "Shame on Ohio State: Buckeyes ditching Bowl Season helps accelerate traditional postseason's slow death",
+        "words": 316,
+        "restored": false,
+        "research_body_words": 580,
+        "source_ids": [
+          "S551"
+        ]
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "category": "business",
+      "story": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1335,
+      "output_tokens": 331,
+      "thinking_tokens": null,
+      "total_tokens": 1666,
+      "rejected_turns": [
+        {
+          "line": 5,
+          "reason": "numeric literals absent from cited evidence: ['date:12-17']",
+          "rejected_turn": "HOST1: Looking ahead, lawmakers plan further scrutiny, including another private House intelligence committee meeting next week for Huang [S001]. The Senate committee also agreed to subpoena Commerce Secretary Howard Lutnick if he misses his scheduled December 17 testimony, alongside plans to subpoena Nvidia's entire board [S001].",
+          "cited_sources": [
+            {
+              "id": "S001",
+              "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+              "normalized_numbers": [
+                "num:1",
+                "num:10",
+                "num:17",
+                "num:4",
+                "pct:7",
+                "pct:8"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "date:12-17"
+          ]
+        }
+      ],
+      "words": 190,
+      "errors": [
+        "Word count 190; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 2.45
+    },
+    {
+      "category": "business",
+      "story": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1613,
+      "output_tokens": 441,
+      "thinking_tokens": null,
+      "total_tokens": 2054,
+      "words": 338,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.88
+    },
+    {
+      "category": "business",
+      "story": "The biggest revelations of Jensen Huang's week in Washington",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2048,
+      "output_tokens": 240,
+      "thinking_tokens": null,
+      "total_tokens": 2288,
+      "rejected_turns": [],
+      "words": 161,
+      "errors": [
+        "Word count 161; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 2.87
+    },
+    {
+      "category": "business",
+      "story": "The biggest revelations of Jensen Huang's week in Washington",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2302,
+      "output_tokens": 443,
+      "thinking_tokens": null,
+      "total_tokens": 2745,
+      "rejected_turns": [
+        {
+          "line": 4,
+          "reason": "numeric literals absent from cited evidence: ['money:USD:25000000']",
+          "rejected_turn": "HOST2: Political influence also took center stage. Huang disclosed that Vice-President JD Vance personally contacted Nvidia’s board to support his reinstatement as CEO, offering assurances that his return posed no national security risk. This intervention occurred alongside reports that Huang donated $25 million to a White House project shortly before a ban on certain chip sales was lifted. [S051]",
+          "cited_sources": [
+            {
+              "id": "S051",
+              "title": "The biggest revelations of Jensen Huang's week in Washington",
+              "normalized_numbers": [
+                "literal:00",
+                "literal:19",
+                "literal:25",
+                "num:1",
+                "num:17",
+                "num:2022",
+                "num:2024",
+                "num:2026",
+                "num:3"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "money:USD:25000000"
+          ]
+        },
+        {
+          "line": 6,
+          "reason": "numeric literals absent from cited evidence: ['date:12-17']",
+          "rejected_turn": "HOST2: Looking ahead, the scrutiny is far from over. Huang is scheduled for a classified meeting with the House Intelligence Committee next week. Additionally, the Senate has set a public hearing for December 17, where Commerce Secretary Howard Lutnick will face questions regarding Nvidia’s ties to the Singaporean firm Megaspeed, which is currently under investigation. [S051]",
+          "cited_sources": [
+            {
+              "id": "S051",
+              "title": "The biggest revelations of Jensen Huang's week in Washington",
+              "normalized_numbers": [
+                "literal:00",
+                "literal:19",
+                "literal:25",
+                "num:1",
+                "num:17",
+                "num:2022",
+                "num:2024",
+                "num:2026",
+                "num:3"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "date:12-17"
+          ]
+        }
+      ],
+      "words": 202,
+      "errors": [
+        "Word count 202; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 2.19
+    },
+    {
+      "category": "business",
+      "story": "The biggest revelations of Jensen Huang's week in Washington",
+      "model": "gemini-3.6-flash",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2349,
+      "output_tokens": 461,
+      "thinking_tokens": 2240,
+      "total_tokens": 5050,
+      "words": 334,
+      "errors": [],
+      "status": "validated",
+      "seconds": 19.17
+    },
+    {
+      "category": "business",
+      "story": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1666,
+      "output_tokens": 322,
+      "thinking_tokens": null,
+      "total_tokens": 1988,
+      "rejected_turns": [],
+      "words": 218,
+      "errors": [
+        "Word count 218; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 2.48
+    },
+    {
+      "category": "business",
+      "story": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2002,
+      "output_tokens": 410,
+      "thinking_tokens": null,
+      "total_tokens": 2412,
+      "words": 310,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.98
+    },
+    {
+      "category": "business",
+      "story": "Nvidia says ‘senior management failed’ to report relationships, internal probes ongoing",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1585,
+      "output_tokens": 436,
+      "thinking_tokens": null,
+      "total_tokens": 2021,
+      "words": 263,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.88
+    },
+    {
+      "category": "business",
+      "story": "Nvidia says ‘senior management failed’ to report relationships, internal probes ongoing",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2036,
+      "output_tokens": 451,
+      "thinking_tokens": null,
+      "total_tokens": 2487,
+      "words": 341,
+      "errors": [],
+      "status": "validated",
+      "seconds": 6.24
+    },
+    {
+      "category": "politics",
+      "story": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1827,
+      "output_tokens": 274,
+      "thinking_tokens": null,
+      "total_tokens": 2101,
+      "rejected_turns": [
+        {
+          "line": 1,
+          "reason": "numeric literals absent from cited evidence: ['date:01-01']",
+          "rejected_turn": "HOST1: President Donald Trump announced on Friday that U.S. Ambassador to the United Nations Mike Waltz will serve as the next White House press secretary starting January 1st [S201] [S202].",
+          "cited_sources": [
+            {
+              "id": "S201",
+              "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+              "normalized_numbers": [
+                "literal:6",
+                "num:1",
+                "num:101",
+                "num:1974",
+                "num:1996",
+                "num:2018",
+                "num:2021",
+                "num:2022",
+                "num:2025",
+                "num:27",
+                "num:3",
+                "num:31",
+                "num:5",
+                "num:52",
+                "num:7"
+              ]
+            },
+            {
+              "id": "S202",
+              "title": "Trump names Mike Waltz as White House press secretary",
+              "normalized_numbers": [
+                "num:2025"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "date:01-01"
+          ]
+        }
+      ],
+      "words": 132,
+      "errors": [
+        "Word count 132; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 3.66
+    },
+    {
+      "category": "politics",
+      "story": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2065,
+      "output_tokens": 419,
+      "thinking_tokens": null,
+      "total_tokens": 2484,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['date:01-01']",
+          "rejected_turn": "HOST2: Waltz, a 52-year-old retired military colonel and former Florida congressman, is slated to begin his new duties on January 1. His background is unconventional for this position, as he previously served as Trump’s national security adviser for 101 days in 2025 before transitioning to his current role as the U.S. envoy to the United Nations [S201] [S202].",
+          "cited_sources": [
+            {
+              "id": "S201",
+              "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+              "normalized_numbers": [
+                "literal:6",
+                "num:1",
+                "num:101",
+                "num:1974",
+                "num:1996",
+                "num:2018",
+                "num:2021",
+                "num:2022",
+                "num:2025",
+                "num:27",
+                "num:3",
+                "num:31",
+                "num:5",
+                "num:52",
+                "num:7"
+              ]
+            },
+            {
+              "id": "S202",
+              "title": "Trump names Mike Waltz as White House press secretary",
+              "normalized_numbers": [
+                "num:2025"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "date:01-01"
+          ]
+        }
+      ],
+      "words": 223,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.58
+    },
+    {
+      "category": "politics",
+      "story": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "model": "gemini-3.6-flash",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2167,
+      "output_tokens": 392,
+      "thinking_tokens": 4617,
+      "total_tokens": 7176,
+      "rejected_turns": [
+        {
+          "line": 1,
+          "reason": "numeric literals absent from cited evidence: ['date:01-01']",
+          "rejected_turn": "HOST1: President Trump announced late Friday that US Ambassador to the United Nations Mike Waltz will take over as White House press secretary starting January 1. The position has been vacant for 7 weeks following the swift departure of conservative commentator Katie Zacharia, who stepped down in mid-October after less than a week on the job [S201] [S202].",
+          "cited_sources": [
+            {
+              "id": "S201",
+              "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+              "normalized_numbers": [
+                "literal:6",
+                "num:1",
+                "num:101",
+                "num:1974",
+                "num:1996",
+                "num:2018",
+                "num:2021",
+                "num:2022",
+                "num:2025",
+                "num:27",
+                "num:3",
+                "num:31",
+                "num:5",
+                "num:52",
+                "num:7"
+              ]
+            },
+            {
+              "id": "S202",
+              "title": "Trump names Mike Waltz as White House press secretary",
+              "normalized_numbers": [
+                "num:2025"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "date:01-01"
+          ]
+        },
+        {
+          "line": 5,
+          "reason": "numeric literals absent from cited evidence: ['date:01-01']",
+          "rejected_turn": "HOST1: Trump hinted at the shift during a speech at the Reagan National Defense Forum in Southern California shortly before the official announcement. While Waltz is set to formally begin his new duties on January 1, it remains unclear who will manage the White House briefing room in the interim [S201] [S202].",
+          "cited_sources": [
+            {
+              "id": "S201",
+              "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+              "normalized_numbers": [
+                "literal:6",
+                "num:1",
+                "num:101",
+                "num:1974",
+                "num:1996",
+                "num:2018",
+                "num:2021",
+                "num:2022",
+                "num:2025",
+                "num:27",
+                "num:3",
+                "num:31",
+                "num:5",
+                "num:52",
+                "num:7"
+              ]
+            },
+            {
+              "id": "S202",
+              "title": "Trump names Mike Waltz as White House press secretary",
+              "normalized_numbers": [
+                "num:2025"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "date:01-01"
+          ]
+        }
+      ],
+      "words": 161,
+      "errors": [
+        "Word count 161; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 16.22
+    },
+    {
+      "category": "politics",
+      "story": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2087,
+      "output_tokens": 353,
+      "thinking_tokens": null,
+      "total_tokens": 2440,
+      "words": 224,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.93
+    },
+    {
+      "category": "politics",
+      "story": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2104,
+      "output_tokens": 215,
+      "thinking_tokens": null,
+      "total_tokens": 2319,
+      "rejected_turns": [],
+      "words": 126,
+      "errors": [
+        "Word count 126; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 3.83
+    },
+    {
+      "category": "politics",
+      "story": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2333,
+      "output_tokens": 401,
+      "thinking_tokens": null,
+      "total_tokens": 2734,
+      "words": 267,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.77
+    },
+    {
+      "category": "politics",
+      "story": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 918,
+      "output_tokens": 467,
+      "thinking_tokens": null,
+      "total_tokens": 1385,
+      "words": 304,
+      "errors": [],
+      "status": "validated",
+      "seconds": 3.42
+    },
+    {
+      "category": "nfl",
+      "story": "10 Quick Facts Following the Chiefs Week 13 Win Over Los Angeles | Upon Further Review",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2059,
+      "output_tokens": 328,
+      "thinking_tokens": null,
+      "total_tokens": 2387,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['num:19']",
+          "rejected_turn": "HOST2: Defensively, the Chiefs held an opponent under 14 points for the fifth consecutive game, which ties a 1968 franchise record [S351]. Chris Jones recorded two sacks against quarterback Matthew Stafford, giving him 19 career games with at least two sacks and breaking a tie with Aaron Donald for the most by a defensive tackle since 2016 [S351].",
+          "cited_sources": [
+            {
+              "id": "S351",
+              "title": "10 Quick Facts Following the Chiefs Week 13 Win Over Los Angeles | Upon Further Review",
+              "normalized_numbers": [
+                "literal:12",
+                "literal:13",
+                "literal:19",
+                "literal:22",
+                "literal:225",
+                "literal:49",
+                "num:1",
+                "num:10",
+                "num:100",
+                "num:1000",
+                "num:11",
+                "num:12",
+                "num:13",
+                "num:14",
+                "num:15",
+                "num:158",
+                "num:16",
+                "num:17",
+                "num:176",
+                "num:18",
+                "num:1968",
+                "num:2",
+                "num:20",
+                "num:200",
+                "num:2001",
+                "num:2013",
+                "num:2016",
+                "num:2017",
+                "num:2022",
+                "num:2026",
+                "num:21",
+                "num:224",
+                "num:27",
+                "num:28",
+                "num:3",
+                "num:300",
+                "num:315",
+                "num:32",
+                "num:34",
+                "num:4",
+                "num:43",
+                "num:45",
+                "num:5",
+                "num:56",
+                "num:6",
+                "num:68",
+                "num:7",
+                "num:8",
+                "num:9",
+                "num:902",
+                "num:932",
+                "pct:47.6",
+                "pct:56",
+                "pct:58.3"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:19"
+          ]
+        }
+      ],
+      "words": 142,
+      "errors": [
+        "Word count 142; required 190-320"
+      ],
+      "status": "rejected",
+      "seconds": 1.67
+    },
+    {
+      "category": "nfl",
+      "story": "10 Quick Facts Following the Chiefs Week 13 Win Over Los Angeles | Upon Further Review",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2314,
+      "output_tokens": 417,
+      "thinking_tokens": null,
+      "total_tokens": 2731,
+      "words": 278,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.75
+    },
+    {
+      "category": "nfl",
+      "story": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1393,
+      "output_tokens": 368,
+      "thinking_tokens": null,
+      "total_tokens": 1761,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['num:2', 'num:8']",
+          "rejected_turn": "HOST2: Mahomes connected with eight different receivers, notably finding Josh Downs eight times for 86 yards to help convert 9 of 16 third-down attempts [S401]. The decisive drive featured a crucial fourth-down conversion to Travis Kelce and culminated in a 5-yard rushing touchdown by running back Ken Walker, followed by a two-point conversion [S401].",
+          "cited_sources": [
+            {
+              "id": "S401",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2",
+            "num:8"
+          ]
+        },
+        {
+          "line": 3,
+          "reason": "numeric literals absent from cited evidence: ['num:2']",
+          "rejected_turn": "HOST1: Defensive tackle Chris Jones sealed the victory late in the fourth quarter by sacking Matthew Stafford on a fourth-and-2 attempt at the Kansas City 29-yard line [S401]. This marked the eighth time this season the Kansas City defense has held an opponent under 14 points, tying a recent league high [S401].",
+          "cited_sources": [
+            {
+              "id": "S401",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2"
+          ]
+        },
+        {
+          "line": 4,
+          "reason": "numeric literals absent from cited evidence: ['num:2']",
+          "rejected_turn": "HOST2: Head coach Andy Reid praised his offensive line for not allowing a single sack against the Rams' pass rush, despite featuring a rookie left tackle and two new players on the right side [S401]. During the contest, defensive player R Mason Thomas left early due to an ankle injury [S401].",
+          "cited_sources": [
+            {
+              "id": "S401",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2"
+          ]
+        }
+      ],
+      "words": 97,
+      "errors": [
+        "Word count 97; required 190-320",
+        "Both hosts must participate"
+      ],
+      "status": "rejected",
+      "seconds": 5.28
+    },
+    {
+      "category": "nfl",
+      "story": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1552,
+      "output_tokens": 435,
+      "thinking_tokens": null,
+      "total_tokens": 1987,
+      "rejected_turns": [
+        {
+          "line": 1,
+          "reason": "numeric literals absent from cited evidence: ['num:2']",
+          "rejected_turn": "HOST1: Kansas City secured their ninth win of the season on Thursday night, overcoming a deficit to defeat the Los Angeles Rams 17-10. The game turned in the final quarter when the Chiefs converted a crucial fourth-down attempt, leading to a five-yard touchdown run by Ken Walker and a successful two-point conversion [S401].",
+          "cited_sources": [
+            {
+              "id": "S401",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2"
+          ]
+        },
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['num:8']",
+          "rejected_turn": "HOST2: Patrick Mahomes was instrumental in the victory, completing 28 of 43 passes for 315 yards. He became the first player this season to surpass 300 passing yards against the Rams' defense. Mahomes effectively spread the ball, connecting with eight different receivers, including Josh Downs, who recorded 86 yards on eight receptions [S401].",
+          "cited_sources": [
+            {
+              "id": "S401",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:8"
+          ]
+        },
+        {
+          "line": 3,
+          "reason": "numeric literals absent from cited evidence: ['num:2']",
+          "rejected_turn": "HOST1: The Chiefs' offensive line also deserves credit for keeping Mahomes clean, as they did not allow a single sack against the Rams' pass rush. This performance was particularly notable given the team is currently utilizing a rookie at left tackle and two new starters on the right side of the line [S401].",
+          "cited_sources": [
+            {
+              "id": "S401",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2"
+          ]
+        },
+        {
+          "line": 6,
+          "reason": "numeric literals absent from cited evidence: ['num:2']",
+          "rejected_turn": "HOST2: Analysts suggest this victory highlights the team's upward trajectory. While the Chiefs committed two turnovers, they still outgained the Rams 399 to 238 in total yards. Head coach Andy Reid emphasized that the team is moving in the right direction, though he noted there is still room for further growth [S401].",
+          "cited_sources": [
+            {
+              "id": "S401",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2"
+          ]
+        }
+      ],
+      "words": 101,
+      "errors": [
+        "Word count 101; required 190-320"
+      ],
+      "status": "rejected",
+      "seconds": 1.99
+    },
+    {
+      "category": "nfl",
+      "story": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+      "model": "gemini-3.6-flash",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1548,
+      "output_tokens": 395,
+      "thinking_tokens": 2518,
+      "total_tokens": 4461,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['num:2']",
+          "rejected_turn": "HOST2: That conversion sustained a 10-play drive that ended with a 5-yard touchdown run by Ken Walker. A successful two-point pass from Mahomes to Kelce extended the Chiefs lead. Los Angeles pushed to the Chiefs 29-yard line late in the game, but defensive tackle Chris Jones sacked Matthew Stafford on fourth-and-two to seal the win [S401].",
+          "cited_sources": [
+            {
+              "id": "S401",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2"
+          ]
+        },
+        {
+          "line": 3,
+          "reason": "numeric literals absent from cited evidence: ['num:2', 'num:4', 'num:8']",
+          "rejected_turn": "HOST1: Kansas City outgained the Rams 399 to 238 in total yards despite committing two turnovers. Mahomes completed 28 of 43 passes for 315 yards, becoming the first quarterback to pass for over 300 yards against Los Angeles this season. Receiver Josh Downs caught eight passes for 86 yards, converting four crucial third downs [S401].",
+          "cited_sources": [
+            {
+              "id": "S401",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2",
+            "num:4",
+            "num:8"
+          ]
+        },
+        {
+          "line": 4,
+          "reason": "numeric literals absent from cited evidence: ['num:6']",
+          "rejected_turn": "HOST2: Kansas City's defense dominated the second half, allowing only six first downs. By holding Los Angeles to 10 points, Kansas City kept an opponent under 14 points for the eighth time this season. That ties the 2022 San Francisco 49ers for the most such games in a single season in recent NFL history [S401].",
+          "cited_sources": [
+            {
+              "id": "S401",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:6"
+          ]
+        },
+        {
+          "line": 5,
+          "reason": "numeric literals absent from cited evidence: ['num:0', 'num:2']",
+          "rejected_turn": "HOST1: Remarkably, the Chiefs offensive line allowed zero sacks, even with a rookie left tackle and two new starters on the right side. On the injury front, defensive player Mason Thomas left early with an ankle injury. The Chiefs now get extra rest before visiting the Cincinnati Bengals next Sunday [S401].",
+          "cited_sources": [
+            {
+              "id": "S401",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:0",
+            "num:2"
+          ]
+        }
+      ],
+      "words": 53,
+      "errors": [
+        "Word count 53; required 190-320",
+        "Both hosts must participate"
+      ],
+      "status": "rejected",
+      "seconds": 15.2
+    },
+    {
+      "category": "nfl",
+      "story": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1490,
+      "output_tokens": 399,
+      "thinking_tokens": null,
+      "total_tokens": 1889,
+      "rejected_turns": [
+        {
+          "line": 1,
+          "reason": "numeric literals absent from cited evidence: ['num:1']",
+          "rejected_turn": "HOST1: The Kansas City Chiefs secured their ninth win of the season by defeating the Los Angeles Rams 17-10 on Thursday Night Football. Trailing by 1 point early in the fourth quarter, Kansas City converted a critical fourth-and-one at the Rams 22-yard line when quarterback Patrick Mahomes connected with tight end Travis Kelce [S401].",
+          "cited_sources": [
+            {
+              "id": "S401",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:1"
+          ]
+        },
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['num:2']",
+          "rejected_turn": "HOST2: That clutch conversion sparked a 10-play drive ending in a 5-yard rushing touchdown by running back Ken Walker, followed by a successful two-point conversion between Mahomes and Kelce. The victory showcased a dominant offensive showing where Kansas City outgained Los Angeles 399 total yards to 238 [S401].",
+          "cited_sources": [
+            {
+              "id": "S401",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2"
+          ]
+        },
+        {
+          "line": 3,
+          "reason": "numeric literals absent from cited evidence: ['num:8']",
+          "rejected_turn": "HOST1: Mahomes finished the night completing 28 of 43 passes for 315 yards, making him the first player this season to surpass 300 passing yards against the Rams defense. He distributed the ball effectively to eight different receivers while avoiding a single sack against Los Angeles' pass rush [S401].",
+          "cited_sources": [
+            {
+              "id": "S401",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:8"
+          ]
+        },
+        {
+          "line": 4,
+          "reason": "numeric literals absent from cited evidence: ['num:4', 'num:8']",
+          "rejected_turn": "HOST2: Josh Downs proved to be an essential target, hauling in eight receptions for 86 yards, including four crucial third-down conversions. Meanwhile, the Chiefs defense continued its stellar campaign by holding an opponent under 14 points for the eighth time this season, matching a recent league high [S401].",
+          "cited_sources": [
+            {
+              "id": "S401",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:4",
+            "num:8"
+          ]
+        },
+        {
+          "line": 5,
+          "reason": "numeric literals absent from cited evidence: ['num:6']",
+          "rejected_turn": "HOST1: Defensive tackle Chris Jones sealed the win late in the fourth quarter by sacking Rams quarterback Matthew Stafford on fourth down as Los Angeles tried to mount a final response. This defensive stand allowed only six first downs in the entire second half [S401].",
+          "cited_sources": [
+            {
+              "id": "S401",
+              "title": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+              "normalized_numbers": [
+                "literal:49",
+                "num:10",
+                "num:14",
+                "num:16",
+                "num:17",
+                "num:2022",
+                "num:22",
+                "num:238",
+                "num:28",
+                "num:29",
+                "num:300",
+                "num:315",
+                "num:399",
+                "num:43",
+                "num:5",
+                "num:86",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:6"
+          ]
+        }
+      ],
+      "words": 39,
+      "errors": [
+        "Word count 39; required 190-320",
+        "Both hosts must participate"
+      ],
+      "status": "rejected",
+      "seconds": 1.99
+    },
+    {
+      "category": "mlb",
+      "story": "The story of the seat that stands apart from the rest: The Buck O'Neil Legacy Seat",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1282,
+      "output_tokens": 296,
+      "thinking_tokens": null,
+      "total_tokens": 1578,
+      "words": 176,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.49
+    },
+    {
+      "category": "mlb",
+      "story": "The story of the seat that stands apart from the rest: The Buck O'Neil Legacy Seat",
+      "model": "gemini-3.1-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1593,
+      "output_tokens": 491,
+      "thinking_tokens": null,
+      "total_tokens": 2084,
+      "rejected_turns": [
+        {
+          "line": 4,
+          "reason": "numeric literals absent from cited evidence: ['num:2019']",
+          "rejected_turn": "HOST2: The seat program highlights everyday heroes. For instance, during Game 7 of the 2014 World Series, the Royals honored police officer James Cisneros for his youth mentorship. Later, in 2019, the team celebrated its 1,000th honoree, 12-year-old Manny Dunn, who was recognized for his volunteer work at the Kansas City Urban Youth Academy [S451].",
+          "cited_sources": [
+            {
+              "id": "S451",
+              "title": "The story of the seat that stands apart from the rest: The Buck O'Neil Legacy Seat",
+              "normalized_numbers": [
+                "date:04-02",
+                "date:04-13",
+                "date:2007-04-02",
+                "date:2019-04-13",
+                "literal:1000",
+                "num:1",
+                "num:12",
+                "num:127",
+                "num:1950",
+                "num:1962",
+                "num:1988",
+                "num:1990",
+                "num:1994",
+                "num:2004",
+                "num:2006",
+                "num:2007",
+                "num:2014",
+                "num:2015",
+                "num:2022",
+                "num:3",
+                "num:7",
+                "num:9",
+                "num:94"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2019"
+          ]
+        }
+      ],
+      "words": 264,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.85
+    },
+    {
+      "category": "mlb",
+      "story": "Rob Manfred: 'Terrible miscalculation' to believe MLB owners will back off salary cap demand over TV deals",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 929,
+      "output_tokens": 203,
+      "thinking_tokens": null,
+      "total_tokens": 1132,
+      "rejected_turns": [],
+      "words": 143,
+      "errors": [
+        "Word count 143; required 150-270"
+      ],
+      "status": "rejected",
+      "seconds": 3.4
+    },
+    {
+      "category": "mlb",
+      "story": "Rob Manfred: 'Terrible miscalculation' to believe MLB owners will back off salary cap demand over TV deals",
+      "model": "gemini-3.1-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1146,
+      "output_tokens": 343,
+      "thinking_tokens": null,
+      "total_tokens": 1489,
+      "words": 263,
+      "errors": [],
+      "status": "validated",
+      "seconds": 3.36
+    },
+    {
+      "category": "college",
+      "story": "Shame on Ohio State: Buckeyes ditching Bowl Season helps accelerate traditional postseason's slow death",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1166,
+      "output_tokens": 254,
+      "thinking_tokens": null,
+      "total_tokens": 1420,
+      "rejected_turns": [],
+      "words": 184,
+      "errors": [
+        "Word count 184; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 1.79
+    },
+    {
+      "category": "college",
+      "story": "Shame on Ohio State: Buckeyes ditching Bowl Season helps accelerate traditional postseason's slow death",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1434,
+      "output_tokens": 411,
+      "thinking_tokens": null,
+      "total_tokens": 1845,
+      "words": 316,
+      "errors": [],
+      "status": "validated",
+      "seconds": 3.69
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 1
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 18
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 54,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 3
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 8
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 4
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 28,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 14
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 43,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 11
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 8,
+      "eligible": 1
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 13
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 7
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 48,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 64,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 5,
+      "body_words": 4205,
+      "extraction_status": {
+        "extracted": 6,
+        "summary_only": 16
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 7,
+      "body_words": 5769,
+      "extraction_status": {
+        "extracted": 7,
+        "error": 7,
+        "empty_article": 8,
+        "summary_only": 20
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 19178,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 43,
+      "full_article_candidates": 21,
+      "body_words": 21660,
+      "extraction_status": {
+        "extracted": 21,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 14753,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "story": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "stage": "targeted_direct_search",
+      "query": "Trump defends Jensen Huang",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "source_count": 1,
+      "article_words": 770,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "The biggest revelations of Jensen Huang's week in Washington",
+      "stage": "targeted_direct_search",
+      "query": "biggest revelations Jensen Huang",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "The biggest revelations of Jensen Huang's week in Washington",
+      "source_count": 1,
+      "article_words": 1349,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
+      "stage": "targeted_direct_search",
+      "query": "Meeting Alice deleted messages",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
+      "source_count": 1,
+      "article_words": 997,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "Nvidia says ‘senior management failed’ to report relationships, internal probes ongoing",
+      "stage": "targeted_direct_search",
+      "query": "Nvidia senior management failed",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Nvidia says ‘senior management failed’ to report relationships, internal probes ongoing",
+      "source_count": 1,
+      "article_words": 898,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "stage": "targeted_direct_search",
+      "query": "Signalgate White House press",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "source_count": 2,
+      "article_words": 984,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+      "stage": "targeted_direct_search",
+      "query": "Supreme Court upholds execution",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+      "source_count": 2,
+      "article_words": 1266,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+      "stage": "targeted_direct_search",
+      "query": "Nvidia delays SEC quarterly",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+      "source_count": 1,
+      "article_words": 397,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "story": "10 Quick Facts Following the Chiefs Week 13 Win Over Los Angeles | Upon Further Review",
+      "stage": "targeted_direct_search",
+      "query": "Quick Facts Following Chiefs",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "10 Quick Facts Following the Chiefs Week 13 Win Over Los Angeles | Upon Further Review",
+      "source_count": 1,
+      "article_words": 1196,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "story": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+      "stage": "targeted_direct_search",
+      "query": "Chiefs derrotan los Rams",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Chiefs derrotan a los Rams 17-10 en el Thursday Night Football",
+      "source_count": 1,
+      "article_words": 729,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "story": "The story of the seat that stands apart from the rest: The Buck O'Neil Legacy Seat",
+      "stage": "targeted_direct_search",
+      "query": "story seat that stands",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "The story of the seat that stands apart from the rest: The Buck O'Neil Legacy Seat",
+      "source_count": 1,
+      "article_words": 653,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "story": "Kansas City Royals and TeamSmile offer free dental care to local children - FOX4KC.com",
+      "stage": "targeted_direct_search",
+      "query": "Kansas City Royals TeamSmile",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Kansas City Royals and TeamSmile offer free dental care to local children - FOX4KC.com",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "mlb",
+      "story": "Rob Manfred: 'Terrible miscalculation' to believe MLB owners will back off salary cap demand over TV deals",
+      "stage": "targeted_direct_search",
+      "query": "Rob Manfred Terrible miscalculation",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Rob Manfred: 'Terrible miscalculation' to believe MLB owners will back off salary cap demand over TV deals",
+      "source_count": 1,
+      "article_words": 394,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "story": "Shame on Ohio State: Buckeyes ditching Bowl Season helps accelerate traditional postseason's slow death",
+      "stage": "targeted_direct_search",
+      "query": "Shame Ohio State Buckeyes",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "Shame on Ohio State: Buckeyes ditching Bowl Season helps accelerate traditional postseason's slow death",
+      "source_count": 1,
+      "article_words": 580,
+      "status": "ready"
+    }
+  ],
+  "draft_validated": true,
+  "spoken_words": 3238,
+  "story_count": 11,
+  "target_words": [
+    3100,
+    3500
+  ],
+  "target_met": true,
+  "script_sha256": "fe7c7a2c02a616e2d7d6c5b7a0facc37b13d51c9b8733cd1d3a822e4521a1536",
+  "draft_seconds": 206.06,
+  "audio_seconds": 1457.97,
+  "audio_bytes": 23328812,
+  "audio_sha256": "df0414de56025c7c8e1f6aa2bd22e121c4b1911e0478705c06f5a3c7ad518ea0",
+  "render_seconds": 487.59,
+  "audio_validated": true
+}
