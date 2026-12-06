@@ -30,12 +30,6 @@ def fetch_yorkville_weather() -> str:
     response = requests.get(url, timeout=15)
     response.raise_for_status()
     data = response.json()
-    cur = data["current"]
-    daily = data["daily"]
-
-    def desc(code: int) -> str:
-        return WMO_CODES.get(code, "Mixed conditions")
-
     return weather_sentences(data)
 
 
@@ -46,7 +40,8 @@ def weather_sentences(data):
         return WMO_CODES.get(code, 'mixed conditions').lower()
     return (
         f"In Yorkville, Illinois, it is currently {round(cur['temperature_2m'])} degrees Fahrenheit "
-        f"with {desc(cur['weather_code'])} and a feels-like temperature of {round(cur['apparent_temperature'])} degrees Fahrenheit. "
+        f"and it feels like {round(cur['apparent_temperature'])} degrees Fahrenheit. "
+        f"Current conditions: {desc(cur['weather_code'])}. "
         f"Winds are blowing at {round(cur['wind_speed_10m'])} miles per hour.\n"
         f"Today, expect {desc(daily['weather_code'][0])}, with a high of {round(daily['temperature_2m_max'][0])} degrees Fahrenheit "
         f"and a low of {round(daily['temperature_2m_min'][0])} degrees Fahrenheit. "
