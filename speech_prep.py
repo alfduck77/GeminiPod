@@ -34,7 +34,31 @@ def roman_value(value):
     return sum(-ROMAN_VALUES[c] if i+1<len(value) and ROMAN_VALUES[c]<ROMAN_VALUES[value[i+1]]
                else ROMAN_VALUES[c] for i,c in enumerate(value))
 
+# Match meridiems only after a plausible clock time. Ordinary AM/PM acronyms
+# and durations such as 11:55 remaining must not be altered.
+MERIDIEM=re.compile(r"(?<![\w:])((?:1[0-2]|0?[1-9])(?::[0-5]\d)?)[ \t]*([ap])\.?[ \t]*m(\.)?(?!\w)",re.I)
+# These are common sentence continuations, not new sentences, after a time.
+TIME_CONTINUATION=re.compile(r"(?:Eastern|Central|Mountain|Pacific|Atlantic|Alaska|Hawaii|ET|CT|MT|PT|EST|CST|MST|PST|EDT|CDT|MDT|PDT|UTC|GMT|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|January|February|March|April|May|June|July|August|September|October|November|December)\b")
+
+def normalize_meridiem(text):
+    def replace_time(m):
+        following=text[m.end():]
+        suffix=""
+        if m[3]:
+            # Keep a genuine sentence-ending period, but not abbreviation
+            # punctuation before a time zone, date, or mid-sentence clause.
+            tail=following.lstrip(" \t")
+            if not tail or tail.startswith("\n"):
+                suffix="."
+            elif re.match(r"[A-Z]",tail) and not TIME_CONTINUATION.match(tail):
+                suffix="."
+            elif tail.startswith(("\"", "”", "'", "’")) and (len(tail)==1 or tail[1:2] in (" ","\n")):
+                suffix="."
+        return m[1]+" "+m[2].upper()+" M"+suffix
+    return MERIDIEM.sub(replace_time,text)
+
 def spoken_notation(text):
+    text=normalize_meridiem(text)
     # Only expand a clock with explicit duration context, not a time of day.
     def clock(m):
         minutes,seconds=int(m[1]),int(m[2])

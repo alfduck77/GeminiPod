@@ -86,7 +86,24 @@ class AccuracySpeechTests(unittest.TestCase):
     def test_game_clock(self):
         self.assertEqual(prepare_speech("11:55 remaining; 1:01 left; 0:30 to go; 2:00 remaining.",{}),
                          "11 minutes and 55 seconds remaining; 1 minute and 1 second left; 30 seconds to go; 2 minutes remaining.")
-        self.assertEqual(prepare_speech("At 11:55 a.m. or 9:30 p.m.",{}),"At 11:55 a.m. or 9:30 p.m.")
+        self.assertEqual(prepare_speech("At 11:55 a.m. or 9:30 p.m.",{}),"At 11:55 A M or 9:30 P M.")
+
+    def test_meridiem_in_sentence(self):
+        self.assertEqual(prepare_speech("At 11:55 a.m. the market opens. At 4 p.m. Eastern Time, it closes.",{}),
+                         "At 11:55 A M the market opens. At 4 P M Eastern Time, it closes.")
+        self.assertEqual(prepare_speech("At 7 p.m. Sunday and 9 AM Monday.",{}),
+                         "At 7 P M Sunday and 9 A M Monday.")
+        self.assertEqual(prepare_speech("From 9am to 5pm, daily.",{}),"From 9 A M to 5 P M, daily.")
+
+    def test_meridiem_sentence_boundaries(self):
+        self.assertEqual(prepare_speech("The game begins at 7 p.m. Fans will arrive early.\nHOST2: It ends at 10 p.m.",{}),
+                         "The game begins at 7 P M. Fans will arrive early.\nHOST2: It ends at 10 P M.")
+        self.assertEqual(prepare_speech("At 8 a.m., the doors open; at 9 a.m. they close.",{}),
+                         "At 8 A M, the doors open; at 9 A M they close.")
+
+    def test_meridiem_unrelated_text(self):
+        self.assertEqual(prepare_speech("I am ready. AM radio and PM duties. 11:55 remaining.",{}),
+                         "I am ready. AM radio and PM duties. 11 minutes and 55 seconds remaining.")
 
     def test_team_record_not_score(self):
         self.assertEqual(prepare_speech("The 3-8 Saints and 9–3 Chiefs. A 34-17 victory.",{}),
