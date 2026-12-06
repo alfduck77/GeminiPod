@@ -52,7 +52,7 @@ def excluded_editorial(article):
     title=article.get("title","")
     path=urlsplit(article.get("url","")).path
     return bool(re.search(r"/(?:betting|sportsbook)(?:/|$)",path,re.I)
-        or re.search(r"\b(?:best bets|picks against the spread|player props|betting picks|promo code|sportsbook bonus|best baseball players born on)\b",title,re.I))
+        or re.search(r"\b(?:best bets|picks against the spread|player props|betting picks|NFL picks|college football picks|rankings prediction|promo code|sportsbook bonus|best baseball players born on)\b",title,re.I))
 
 def editorial_errors(text,category):
     if category not in ("nfl","mlb","college"):
@@ -122,7 +122,7 @@ def targeted_search(category,lead,now):
     key=q.casefold()
     if key in _search_cache:
         return _search_cache[key],dict(report,status="cached",eligible=len(_search_cache[key]))
-    if _search_disabled:
+    if _search_disabled or os.environ.get("GDELT_DISABLED")=="1":
         return [],dict(report,status="circuit_open",eligible=0)
     # GDELT is a discovery index, not the source of factual claims. Throttle.
     time.sleep(max(0,5.2-(time.monotonic()-_last_search)))
@@ -337,6 +337,23 @@ def generate_story(category,lead,pack,attempts,provider,now=None,game_context=No
             attempts.append(entry)
             LOG.info("Story attempt %s", {k:v for k,v in entry.items() if k!="rejected_turns"})
     return best
+
+
+def generate_slot(category,slot,candidates,excluded,now,reports,search_budget,attempts,provider,now_central,game_context,max_leads=3):
+    """Try different researched articles before abandoning a required story slot."""
+    for candidate_number in range(1,max_leads+1):
+        lead,pack=build_pack(category,candidates,excluded,now,reports,search_budget)
+        if not lead:
+            break
+        excluded.append(lead)
+        pack=pack_ids(pack,slot)
+        result=generate_story(category,lead,pack,attempts,provider,now_central,game_context)
+        reports.append({"category":category,"stage":"story_slot_attempt","slot":slot,
+                        "candidate_number":candidate_number,"story":lead["title"],
+                        "status":"validated" if result else "rejected"})
+        if result:
+            return saved_story(category,slot,lead,pack,result)
+    return None
 
 
 def pack_ids(pack,slot):

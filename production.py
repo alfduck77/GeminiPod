@@ -98,7 +98,7 @@ def draft(slug):
         for _ in range(amount):
             slots.append((category,slot))
             old=stories.restore_story(category,slot,checkpoint["stories"].get(str(slot),{}))
-            if old and not chronology_errors(old["text"],now_central,category,contexts.get(category)) and not stories.editorial_errors(old["text"],category):
+            if old and not stories.excluded_editorial(old["lead"]) and not chronology_errors(old["text"],now_central,category,contexts.get(category)) and not stories.editorial_errors(old["text"],category):
                 restored[slot]=old
             slot+=1
     excluded=[v["lead"] for v in restored.values()]
@@ -119,15 +119,11 @@ def draft(slug):
         for category,slot in slots:
             item=restored.get(slot)
             if not item:
-                lead,pack=stories.build_pack(category,pools[category],excluded,now,report["research"],search_budget)
-                if lead:
-                    excluded.append(lead)
-                    pack=stories.pack_ids(pack,slot)
-                    result=stories.generate_story(category,lead,pack,report["attempts"],provider,now_central,contexts.get(category))
-                    if result:
-                        item=stories.saved_story(category,slot,lead,pack,result)
-                        checkpoint["stories"][str(slot)]=item
-                        save_json(checkpoint_path,checkpoint)
+                item=stories.generate_slot(category,slot,pools[category],excluded,now,report["research"],
+                    search_budget,report["attempts"],provider,now_central,contexts.get(category))
+                if item:
+                    checkpoint["stories"][str(slot)]=item
+                    save_json(checkpoint_path,checkpoint)
             if item:
                 completed.append(item)
                 if category!=last_category:

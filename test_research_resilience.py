@@ -46,5 +46,23 @@ class ResearchResilienceTests(unittest.TestCase):
             self.assertEqual(report["status"],"circuit_open")
             self.assertEqual(get.call_count,2)
 
+    def test_slot_tries_alternative_story(self):
+        first={"title":"First story","url":"https://example.com/first"}
+        second={"title":"Second story","url":"https://example.com/second"}
+        pack=[{"title":"Evidence","url":"https://example.com/evidence"}]
+        excluded=[]
+        reports=[]
+        with patch.object(sp,"build_pack",side_effect=[(first,pack),(second,pack)]) as build, patch.object(sp,"generate_story",side_effect=[None,("dialogue",{"S001"},200)]), patch.object(sp,"saved_story",return_value={"lead":second}):
+            item=sp.generate_slot("college",11,[first,second],excluded,NOW,reports,[3],[],"gemini",NOW,None)
+        self.assertEqual(item["lead"],second)
+        self.assertEqual(build.call_count,2)
+        self.assertEqual(excluded,[first,second])
+        self.assertEqual([r["status"] for r in reports],["rejected","validated"])
+
+    def test_picks_and_ranking_prediction_excluded(self):
+        self.assertTrue(sp.excluded_editorial({"title":"Prisco's Week 13 NFL picks"}))
+        self.assertTrue(sp.excluded_editorial({"title":"College Football Playoff Rankings prediction"}))
+        self.assertFalse(sp.excluded_editorial({"title":"College Football Playoff Rankings announced"}))
+
 if __name__=="__main__":
     unittest.main()
