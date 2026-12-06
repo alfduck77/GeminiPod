@@ -56,7 +56,10 @@ class AccuracySpeechTests(unittest.TestCase):
 
     def test_speech_units(self):
         self.assertEqual(prepare_speech("32°F, 15 mph, 2.35 ERA, 52%, $2.4B, a 9-3 record.",{}),
-                         "32 degrees Fahrenheit, 15 miles per hour, 2.35 earned run average, 52 percent, 2.4 billion dollars, a 9 wins and 3 losses record.")
+                         "32 degrees Fahrenheit, 15 miles per hour, 2.35 earned run average, 52 percent, 2.4 billion dollars, a record of 9 wins and 3 losses.")
+
+    def test_dates_and_dollars(self):
+        self.assertEqual(prepare_speech('2026-12-05 and $25.',{}),'December 5th, 2026 and 25 dollars.')
 
     def test_override(self):
         self.assertEqual(prepare_speech("Kelce and Kelceville.",{"Kelce":{"phonemes":"kˈɛlsi"}}),
