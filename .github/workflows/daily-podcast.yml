@@ -15,7 +15,7 @@ on:
         type: boolean
         default: false
   push:
-    branches: [main]
+    branches: [main, "release/speech-2026-12-06"]
     paths:
       - ".github/workflows/daily-podcast.yml"
       - ".github/workflows/podcast-watchdog.yml"
@@ -27,7 +27,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: geminipod-production-main
+  group: ${{ github.ref == 'refs/heads/main' && 'geminipod-production-main' || github.ref }}
   cancel-in-progress: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[recover-only]') }}
 
 jobs:
