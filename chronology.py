@@ -37,7 +37,31 @@ def scoreboard(category, now, get=None):
         out["status"]="ok"
     except Exception as exc:
         out["error"]=type(exc).__name__
+        out["http_status"]=getattr(getattr(exc,"response",None),"status_code",None)
         out["games"]=[]
+    if out["status"]!="ok" and category=="mlb":
+        # Official MLB service is independent of ESPN; offseason empty schedules are valid.
+        alternate="https://statsapi.mlb.com/api/v1/schedule"
+        try:
+            response=get(alternate,params={"sportId":1,"startDate":dates[0].isoformat(),"endDate":dates[1].isoformat()},timeout=(5,10))
+            response.raise_for_status()
+            rows=response.json()["dates"]
+            for row in rows:
+                for game in row["games"]:
+                    state=game["status"]["abstractGameState"]
+                    status={"Preview":"pre","Live":"in","Final":"post"}.get(state,"unknown")
+                    when=dt.datetime.fromisoformat(game["gameDate"].replace("Z","+00:00")).astimezone(CENTRAL)
+                    teams=[]
+                    for side in ("away","home"):
+                        item=game["teams"][side]
+                        name=item["team"]["name"]
+                        teams.append({"name":name,"short":name.split()[-1],"score":item.get("score")})
+                    out["games"].append({"id":str(game["gamePk"]),"start":when.isoformat(),"state":status,"completed":status=="post","detail":game["status"].get("detailedState",""),"teams":teams})
+            out.update(source=alternate,status="ok")
+        except Exception as exc:
+            out["fallback_error"]=type(exc).__name__
+            out["fallback_http_status"]=getattr(getattr(exc,"response",None),"status_code",None)
+            out["games"]=[]
     return out
 
 def mentions(team,text):
@@ -64,14 +88,16 @@ def chronology_errors(text,now,category,context=None):
         # Known regression: a January 13 milestone six weeks after a current December lockout.
         if category=="mlb" and now.month==12 and re.search(r"\bJanuary 13\b",line,re.I) and re.search(r"\b(?:proposal|negotiat|six weeks)\w*",line,re.I) and not re.search(r"\b(?:2022|2021|previous|prior|historical|earlier lockout)\b",line,re.I):
             errors.append("January 13 labor milestone needs explicit historical year/context")
-    if category in LEAGUES and context is not None and PREVIEW.search(text) and GAME.search(text):
+    # Check individual turns, including present-tense previews such as "Bills visit New England".
+    preview_turns=[line for line in text.splitlines() if ((PREVIEW.search(line) and GAME.search(line)) or re.search(r"\b(?:visit|visits|host|hosts|face|faces|take on|takes on)\b",line,re.I) and re.search(r"\b(?:today|Sunday|Monday|Thursday|Saturday|quarterback|Week \d+|divisional|matchup)\b",line,re.I))]
+    if category in LEAGUES and context is not None and preview_turns:
         if context.get("status")!="ok":
             errors.append("Game preview cannot be independently verified: scoreboard unavailable")
         else:
-            games=relevant_games(context,text)
-            # Reject completed matchup presented as upcoming unless another verified future meeting exists.
-            if games and all(g["completed"] or g["state"]!="pre" for g in games):
-                errors.append("Game preview conflicts with independent scoreboard: matchup is not upcoming")
-            elif not games:
-                errors.append("Game preview has no matching independently verified matchup")
+            for line in preview_turns:
+                games=relevant_games(context,line) or relevant_games(context,text)
+                if games and all(g["completed"] or g["state"]!="pre" or dt.datetime.fromisoformat(g["start"])<=now for g in games):
+                    errors.append("Game preview conflicts with independent scoreboard: matchup is not upcoming")
+                elif not games:
+                    errors.append("Game preview has no matching independently verified matchup")
     return list(dict.fromkeys(errors))
