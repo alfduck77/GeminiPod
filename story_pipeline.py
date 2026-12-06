@@ -18,7 +18,8 @@ from model_pipeline import (validate_section, salvage_section, canonical_refs,
     normalized_numbers, evidence, word_count)
 
 LOG=logging.getLogger(__name__)
-VERSION="story-v1"
+from chronology import central_now, chronology_errors, relevant_games
+VERSION="story-v2"
 # category: number of stories, target per story, hard floor, upper limit
 PLAN={"business":(4,300,230,380),"politics":(3,267,205,340),
       "nfl":(2,250,190,320),"mlb":(2,200,150,270),"college":(1,300,230,380)}
@@ -227,10 +228,17 @@ def request_story(prompt,provider,model):
     raise ValueError("Unknown provider")
 
 
-def prompt_for(category,lead,pack,target,minimum,maximum,feedback,previous):
+def prompt_for(category,lead,pack,target,minimum,maximum,feedback,previous,now=None,game_context=None):
+    now=now or central_now()
+    game_rows=relevant_games(game_context or {}, " ".join(a.get("title","")+" "+a.get("body","") for a in pack))
     rows=[{k:a.get(k,"") for k in ("id","title","publisher","published","date_kind","summary","body")} for a in pack]
     return f"""Write one substantive story for a two-host US news podcast, not a category summary.
 Category: {category}. Story: {lead["title"]}.
+Current Central time: {now.isoformat()}. Use it for relative dates; never use article publication dates as event dates.
+Explicitly distinguish historical context with the original year. Never describe an upcoming date as already past.
+For markets, name the country, market and date/session of quoted figures; distinguish intraday from closing figures.
+Identify geography for major events. Independent scoreboard status: {json.dumps({"status":(game_context or {}).get("status","not applicable"),"games":game_rows},ensure_ascii=False)}.
+Use scoreboard status to cross-check game timing. Do not preview a completed or unverified game. Only report scores supported by cited article evidence and consistent with the independent scoreboard.
 Target {target} SPOKEN words, acceptable {minimum}-{maximum}. Aim for 5-7 substantial turns,
 each approximately 40-60 spoken words. Cover the event, key verified facts, how it arose,
 relevant prior developments and context, why it matters, and what is known about next steps.
@@ -250,7 +258,8 @@ EVIDENCE: {json.dumps(rows,ensure_ascii=False)}
 """
 
 
-def generate_story(category,lead,pack,attempts,provider):
+def generate_story(category,lead,pack,attempts,provider,now=None,game_context=None):
+    now=now or central_now()
     _,target,minimum,maximum=PLAN[category]
     models=(["gemini-3.5-flash-lite","gemini-3.1-flash-lite","gemini-3.6-flash","gemini-3.5-flash-lite"]
             if provider=="gemini" else [os.environ["COMPATIBLE_MODEL"]]*4)
@@ -261,7 +270,7 @@ def generate_story(category,lead,pack,attempts,provider):
         started=time.monotonic()
         entry={"category":category,"story":lead["title"],"model":model,"target":target,"minimum":minimum}
         try:
-            raw,metadata=request_story(prompt_for(category,lead,pack,target,minimum,maximum,feedback,previous),provider,model)
+            raw,metadata=request_story(prompt_for(category,lead,pack,target,minimum,maximum,feedback,previous,now,game_context),provider,model)
             raw=canonical_refs(raw)
             entry.update(metadata)
             errors,refs,count=validate_section(raw,pack,minimum,maximum)
@@ -269,6 +278,7 @@ def generate_story(category,lead,pack,attempts,provider):
             if errors:
                 candidate,errors,refs,count,details=salvage_section(raw,pack,minimum,maximum)
                 entry["rejected_turns"]=details
+            errors=list(errors)+chronology_errors(candidate,now,category,game_context)
             entry.update(words=count,errors=errors,status="rejected" if errors else "validated")
             if not errors and (best is None or count>best[2]):
                 best=(candidate,refs,count)
