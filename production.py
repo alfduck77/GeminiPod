@@ -169,7 +169,9 @@ def audio_checkpoint_valid(slug):
         audio=AUDIO_CACHE/f"{slug}.mp3"
         saved=json.loads((AUDIO_CACHE/f"{slug}.json").read_text())
         script=(RECORDS/f"{slug}.txt").read_bytes()
+        spoken=prepare_speech(script.decode("utf-8"))
         return (saved["date"]==slug
+            and saved.get("spoken_sha256")==hashlib.sha256(spoken.encode()).hexdigest()
             and saved["script_sha256"]==hashlib.sha256(script).hexdigest()
             and saved["audio_bytes"]==audio.stat().st_size
             and saved["audio_sha256"]==hashlib.sha256(audio.read_bytes()).hexdigest()
@@ -199,6 +201,7 @@ def render(slug):
     # Record the completed audio before any publication or decoding checks.
     save_json(AUDIO_CACHE/f"{slug}.json",{"date":slug,
         "script_sha256":hashlib.sha256((RECORDS/f"{slug}.txt").read_bytes()).hexdigest(),
+        "spoken_sha256":hashlib.sha256(spoken.encode()).hexdigest(),
         "audio_bytes":audio.stat().st_size,"audio_sha256":hashlib.sha256(audio.read_bytes()).hexdigest(),
         "render_seconds":round(time.monotonic()-start,2)})
     LOG.info("Completed MP3 ready for durable artifact upload: %d bytes",audio.stat().st_size)
