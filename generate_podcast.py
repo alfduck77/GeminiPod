@@ -36,17 +36,26 @@ def fetch_yorkville_weather() -> str:
     def desc(code: int) -> str:
         return WMO_CODES.get(code, "Mixed conditions")
 
+    return weather_sentences(data)
+
+
+def weather_sentences(data):
+    cur=data['current']
+    daily=data['daily']
+    def desc(code):
+        return WMO_CODES.get(code, 'mixed conditions').lower()
     return (
-        f"Current in Yorkville, IL: {round(cur['temperature_2m'])}°F "
-        f"(feels like {round(cur['apparent_temperature'])}°F), {desc(cur['weather_code'])}, "
-        f"wind {round(cur['wind_speed_10m'])} mph.\n"
-        f"Today ({daily['time'][0]}): {desc(daily['weather_code'][0])}, "
-        f"high {round(daily['temperature_2m_max'][0])}°F, low {round(daily['temperature_2m_min'][0])}°F, "
-        f"precip chance {daily['precipitation_probability_max'][0]}%, max wind {round(daily['wind_speed_10m_max'][0])} mph.\n"
-        f"Tomorrow ({daily['time'][1]}): {desc(daily['weather_code'][1])}, "
-        f"high {round(daily['temperature_2m_max'][1])}°F, low {round(daily['temperature_2m_min'][1])}°F, "
-        f"precip chance {daily['precipitation_probability_max'][1]}%, max wind {round(daily['wind_speed_10m_max'][1])} mph."
+        f"In Yorkville, Illinois, it is currently {round(cur['temperature_2m'])} degrees Fahrenheit "
+        f"with {desc(cur['weather_code'])} and a feels-like temperature of {round(cur['apparent_temperature'])} degrees Fahrenheit. "
+        f"Winds are blowing at {round(cur['wind_speed_10m'])} miles per hour.\n"
+        f"Today, expect {desc(daily['weather_code'][0])}, with a high of {round(daily['temperature_2m_max'][0])} degrees Fahrenheit "
+        f"and a low of {round(daily['temperature_2m_min'][0])} degrees Fahrenheit. "
+        f"The chance of precipitation is {daily['precipitation_probability_max'][0]} percent, with winds up to {round(daily['wind_speed_10m_max'][0])} miles per hour.\n"
+        f"Tomorrow, expect {desc(daily['weather_code'][1])}, with a high of {round(daily['temperature_2m_max'][1])} degrees Fahrenheit "
+        f"and a low of {round(daily['temperature_2m_min'][1])} degrees Fahrenheit. "
+        f"The chance of precipitation is {daily['precipitation_probability_max'][1]} percent, with winds up to {round(daily['wind_speed_10m_max'][1])} miles per hour."
     )
+
 
 def render_audio(script_text: str, slug: str) -> Path:
     import numpy as np
