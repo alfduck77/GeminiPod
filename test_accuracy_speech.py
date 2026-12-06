@@ -1,0 +1,73 @@
+import datetime as dt
+import unittest
+from unittest.mock import Mock
+from chronology import CENTRAL, chronology_errors, scoreboard
+from generate_podcast import weather_sentences
+from speech_prep import prepare_speech, transition
+
+NOW=dt.datetime(2026,12,4,10,45,tzinfo=CENTRAL)
+GAME={"id":"test","start":"2026-12-03T19:15:00-06:00","state":"post","completed":True,"teams":[{"name":"Kansas City Chiefs","short":"Chiefs","score":"24"},{"name":"Los Angeles Rams","short":"Rams","score":"21"}]}
+
+class AccuracySpeechTests(unittest.TestCase):
+    def test_central_midnight(self):
+        utc=dt.datetime(2026,12,5,2,tzinfo=dt.timezone.utc)
+        self.assertEqual(utc.astimezone(CENTRAL).date().isoformat(),"2026-12-04")
+
+    def test_completed_game_preview(self):
+        story="HOST1: The Kansas City Chiefs have released their official inactive list for tonight’s Week 13 matchup against the Los Angeles Rams at SoFi Stadium."
+        self.assertTrue(chronology_errors(story,NOW,"nfl",{"status":"ok","games":[GAME]}))
+
+    def test_completed_game_recap_allowed(self):
+        self.assertFalse(chronology_errors("The Chiefs beat the Rams yesterday.",NOW,"nfl",{"status":"ok","games":[GAME]}))
+
+    def test_future_game_allowed(self):
+        game=dict(GAME,state="pre",completed=False,start="2026-12-04T19:15:00-06:00")
+        self.assertFalse(chronology_errors("The Chiefs will face the Rams tonight.",NOW,"nfl",{"status":"ok","games":[game]}))
+
+    def test_scoreboard_unavailable(self):
+        self.assertTrue(chronology_errors("The Chiefs will face the Rams tonight.",NOW,"nfl",{"status":"unavailable","games":[]}))
+
+    def test_lockout_regression(self):
+        line="The league did not present its first proposal until January 13, roughly six weeks later."
+        self.assertTrue(chronology_errors(line,NOW,"mlb"))
+        self.assertFalse(chronology_errors("During the previous lockout in 2022, the league presented its proposal on January 13.",NOW,"mlb"))
+
+    def test_explicit_future_date(self):
+        self.assertTrue(chronology_errors("The meeting was held January 13, 2027.",NOW,"politics"))
+
+    def test_scoreboard_fixture(self):
+        response=Mock()
+        response.json.return_value={"events":[{"id":"1","date":"2026-12-04T01:15Z","competitions":[{"status":{"type":{"state":"post","completed":True,"description":"Final"}},"competitors":[{"team":{"displayName":"Kansas City Chiefs","name":"Chiefs"},"score":"24"},{"team":{"displayName":"Los Angeles Rams","name":"Rams"},"score":"21"}]}]}]}
+        get=Mock(return_value=response)
+        result=scoreboard("nfl",NOW,get=get)
+        self.assertEqual(result["status"],"ok")
+        self.assertTrue(result["games"][0]["completed"])
+        self.assertEqual(result["games"][0]["teams"][0]["score"],"24")
+        self.assertTrue(result["games"][0]["start"].startswith("2026-12-03"))
+        get.side_effect=TimeoutError
+        self.assertEqual(scoreboard("nfl",NOW,get=get)["status"],"unavailable")
+
+    def test_python_weather(self):
+        data={"current":{"temperature_2m":32,"apparent_temperature":19,"weather_code":3,"wind_speed_10m":15},"daily":{"weather_code":[3,71],"temperature_2m_max":[32,28],"temperature_2m_min":[19,15],"precipitation_probability_max":[20,80],"wind_speed_10m_max":[15,18]}}
+        text=weather_sentences(data)
+        for phrase in ("32 degrees Fahrenheit","15 miles per hour","20 percent","Tomorrow,"):
+            self.assertIn(phrase,text)
+        self.assertNotIn("°F",text)
+
+    def test_speech_units(self):
+        self.assertEqual(prepare_speech("32°F, 15 mph, 2.35 ERA, 52%, $2.4B, a 9-3 record.",{}),
+                         "32 degrees Fahrenheit, 15 miles per hour, 2.35 earned run average, 52 percent, 2.4 billion dollars, a 9 wins and 3 losses record.")
+
+    def test_override(self):
+        self.assertEqual(prepare_speech("Kelce and Kelceville.",{"Kelce":{"phonemes":"kˈɛlsi"}}),
+                         "[Kelce](/kˈɛlsi/) and Kelceville.")
+
+    def test_transition(self):
+        for category in ("business","politics","nfl","mlb","college"):
+            text=transition(category)
+            self.assertTrue(text.startswith("HOST2: "))
+            self.assertGreater(len(text.split()),7)
+            self.assertTrue(text.endswith("."))
+
+if __name__=="__main__":
+    unittest.main()
