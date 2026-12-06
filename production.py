@@ -98,7 +98,7 @@ def draft(slug):
         for _ in range(amount):
             slots.append((category,slot))
             old=stories.restore_story(category,slot,checkpoint["stories"].get(str(slot),{}))
-            if old and not chronology_errors(old["text"],now_central,category,contexts.get(category)):
+            if old and not chronology_errors(old["text"],now_central,category,contexts.get(category)) and not stories.editorial_errors(old["text"],category):
                 restored[slot]=old
             slot+=1
     excluded=[v["lead"] for v in restored.values()]

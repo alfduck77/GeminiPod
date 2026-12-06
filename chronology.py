@@ -1,4 +1,5 @@
 """Independent game-status evidence and conservative chronology checks."""
+import concurrent.futures as cf
 import datetime as dt
 import re
 from zoneinfo import ZoneInfo
@@ -20,25 +21,42 @@ def scoreboard(category, now, get=None):
     url="https://site.api.espn.com/apis/site/v2/sports/"+LEAGUES[category]+"/scoreboard"
     day=now.astimezone(CENTRAL).date()
     dates=(day-dt.timedelta(days=3),day+dt.timedelta(days=2))
-    params={"dates":"-".join(d.strftime("%Y%m%d") for d in dates),"limit":300}
-    if category=="college":
-        params["groups"]=80
-    out={"source":url,"as_of":now.isoformat(),"status":"unavailable","games":[]}
-    try:
-        response=get(url,params=params,timeout=(5,10))
-        response.raise_for_status()
-        data=response.json()
-        for event in data["events"]:
-            c=event["competitions"][0]
-            status=c["status"]["type"]
-            when=dt.datetime.fromisoformat(event["date"].replace("Z","+00:00")).astimezone(CENTRAL)
-            teams=[{"name":t["team"]["displayName"],"short":t["team"].get("name",""),"score":t.get("score")} for t in c["competitors"]]
-            out["games"].append({"id":event["id"],"start":when.isoformat(),"state":status["state"],"completed":status["completed"],"detail":status.get("description",""),"teams":teams})
+    out={"source":url,"as_of":now.isoformat(),"status":"unavailable","games":[],"requests":[]}
+    # ESPN no longer reliably accepts date ranges. Request individual dates.
+    def fetch_day(d):
+        params={"dates":d.strftime("%Y%m%d"),"limit":300}
+        if category=="college":
+            params["groups"]=80
+        result={"date":d.isoformat(),"status":"unavailable","games":[]}
+        try:
+            response=get(url,params=params,timeout=(5,12))
+            response.raise_for_status()
+            for event in response.json()["events"]:
+                comp=event["competitions"][0]
+                status=comp["status"]["type"]
+                when=dt.datetime.fromisoformat(event["date"].replace("Z","+00:00")).astimezone(CENTRAL)
+                teams=[{"name":t["team"]["displayName"],"short":t["team"].get("name",""),
+                        "score":t.get("score")} for t in comp["competitors"]]
+                result["games"].append({"id":event["id"],"start":when.isoformat(),
+                    "state":status["state"],"completed":status["completed"],
+                    "detail":status.get("description",""),"teams":teams})
+            result["status"]="ok"
+        except Exception as exc:
+            result.update(error=type(exc).__name__,http_status=getattr(getattr(exc,"response",None),"status_code",None),games=[])
+        return result
+    days=[dates[0]+dt.timedelta(days=i) for i in range((dates[1]-dates[0]).days+1)]
+    with cf.ThreadPoolExecutor(max_workers=3) as pool:
+        results=list(pool.map(fetch_day,days))
+    unique={}
+    for result in results:
+        for game in result.pop("games"):
+            unique[game["id"]]=game
+    out["games"]=list(unique.values())
+    out["requests"]=results
+    if all(r["status"]=="ok" for r in results):
         out["status"]="ok"
-    except Exception as exc:
-        out["error"]=type(exc).__name__
-        out["http_status"]=getattr(getattr(exc,"response",None),"status_code",None)
-        out["games"]=[]
+    elif any(r["status"]=="ok" for r in results):
+        out["status"]="partial"
     if out["status"]!="ok" and category=="mlb":
         # Official MLB service is independent of ESPN; offseason empty schedules are valid.
         alternate="https://statsapi.mlb.com/api/v1/schedule"
@@ -57,11 +75,11 @@ def scoreboard(category, now, get=None):
                         name=item["team"]["name"]
                         teams.append({"name":name,"short":name.split()[-1],"score":item.get("score")})
                     out["games"].append({"id":str(game["gamePk"]),"start":when.isoformat(),"state":status,"completed":status=="post","detail":game["status"].get("detailedState",""),"teams":teams})
-            out.update(source=alternate,status="ok")
+            out.update(source=alternate,status="ok",games=list({g["id"]:g for g in out["games"]}.values()))
         except Exception as exc:
             out["fallback_error"]=type(exc).__name__
             out["fallback_http_status"]=getattr(getattr(exc,"response",None),"status_code",None)
-            out["games"]=[]
+            # Preserve successful individual ESPN dates even if MLB fallback fails.
     return out
 
 def mentions(team,text):
@@ -91,7 +109,7 @@ def chronology_errors(text,now,category,context=None):
     # Check individual turns, including present-tense previews such as "Bills visit New England".
     preview_turns=[line for line in text.splitlines() if ((PREVIEW.search(line) and GAME.search(line)) or re.search(r"\b(?:visit|visits|host|hosts|face|faces|take on|takes on)\b",line,re.I) and re.search(r"\b(?:today|Sunday|Monday|Thursday|Saturday|quarterback|Week \d+|divisional|matchup)\b",line,re.I))]
     if category in LEAGUES and context is not None and preview_turns:
-        if context.get("status")!="ok":
+        if context.get("status") not in ("ok","partial"):
             errors.append("Game preview cannot be independently verified: scoreboard unavailable")
         else:
             for line in preview_turns:

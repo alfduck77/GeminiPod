@@ -19,7 +19,7 @@ from model_pipeline import (validate_section, salvage_section, canonical_refs,
 
 LOG=logging.getLogger(__name__)
 from chronology import central_now, chronology_errors, relevant_games
-VERSION="story-v3"
+VERSION="story-v4"
 # category: number of stories, target per story, hard floor, upper limit
 PLAN={"business":(4,300,230,380),"politics":(3,267,205,340),
       "nfl":(2,250,190,320),"mlb":(2,200,150,270),"college":(1,300,230,380)}
@@ -42,6 +42,10 @@ EXTRA_FEEDS={
 GDELT="https://api.gdeltproject.org/api/v2/doc/doc"
 SEARCH_STOP={"live","updates","update","latest","news","what","why","how","today","watch","says","could","would","after","before","report","reports"}
 _last_search=0.0
+_search_failures=0
+_search_disabled=False
+_search_cache={}
+SEARCH_STOP.update("you your we our they their can now need know against should may might about into there here not many much one two already just what why how who when where this that these those will has have had being been are was were more most".split())
 
 
 def excluded_editorial(article):
@@ -103,24 +107,33 @@ def select_pack(lead,candidates):
 def query_for(lead):
     title=lead["title"].rsplit(" - ",1)[0]
     words=[x for x in re.findall(r"[A-Za-z][A-Za-z0-9-]{2,}",title) if x.lower() not in research.STOP|SEARCH_STOP]
-    return " ".join(words[:4])
+    # Ignore generic headline framing; prefer named entities and substantive words.
+    proper=[w for w in words if w[0].isupper() and w.lower() not in SEARCH_STOP]
+    preferred=list(dict.fromkeys(proper+words))
+    return " ".join(preferred[:4])
 
 
 def targeted_search(category,lead,now):
-    global _last_search
+    global _last_search,_search_failures,_search_disabled
     q=query_for(lead)
     report={"category":category,"story":lead["title"],"stage":"targeted_direct_search","query":q}
     if len(q.split())<2:
         return [],dict(report,status="query_too_short",eligible=0)
+    key=q.casefold()
+    if key in _search_cache:
+        return _search_cache[key],dict(report,status="cached",eligible=len(_search_cache[key]))
+    if _search_disabled:
+        return [],dict(report,status="circuit_open",eligible=0)
     # GDELT is a discovery index, not the source of factual claims. Throttle.
     time.sleep(max(0,5.2-(time.monotonic()-_last_search)))
     _last_search=time.monotonic()
+    started=time.monotonic()
     try:
         params={"query":q+" sourcelang:eng","mode":"artlist","format":"json",
-                "maxrecords":30,"timespan":"7d","sort":"HybridRel"}
+                "maxrecords":20,"timespan":"3d","sort":"HybridRel"}
         import requests
         # Single request per throttle interval; do not retry 429s immediately.
-        with requests.get(GDELT,params=params,headers=research.HEADERS,timeout=(5,15),
+        with requests.get(GDELT,params=params,headers=research.HEADERS,timeout=(8,45),
                           allow_redirects=False,stream=True) as response:
             response.raise_for_status()
             if response.is_redirect:
@@ -131,6 +144,8 @@ def targeted_search(category,lead,now):
                 if len(content)>2_000_000:
                     raise ValueError("Discovery response exceeds 2 MB")
             data=json.loads(content)
+            if not isinstance(data,dict) or not isinstance(data.get("articles"),list):
+                raise ValueError("GDELT returned unexpected JSON schema")
         rows=[]
         for a in data.get("articles",[]):
             url=research.canonical(a.get("url",""))
@@ -152,9 +167,16 @@ def targeted_search(category,lead,now):
                  "previously_covered":False,"corroborating_publishers":[],"priority":0}
             if related(lead,row):
                 rows.append(row)
-        return rows[:8],dict(report,status="ok",eligible=len(rows))
+        _search_failures=0
+        _search_cache[key]=rows[:8]
+        return rows[:8],dict(report,status="ok",eligible=len(rows),seconds=round(time.monotonic()-started,2))
     except Exception as exc:
-        return [],dict(report,status="error",eligible=0,error=str(exc)[:250])
+        code=getattr(getattr(exc,"response",None),"status_code",None)
+        _search_failures+=1
+        if code==429 or _search_failures>=2:
+            _search_disabled=True
+        return [],dict(report,status="error",eligible=0,error=str(exc)[:250],http_status=code,
+            seconds=round(time.monotonic()-started,2),circuit_open=_search_disabled)
 
 
 def collect_pools(categories):
@@ -197,13 +219,16 @@ def build_pack(category,candidates,excluded,now,reports,search_budget):
             continue
         tried.append(lead)
         pack=select_pack(lead,candidates)
-        if search_budget[0]>0:
+        # Avoid redundant external searches when two distinct publishers already supply enough evidence.
+        if search_budget[0]>0 and (len(pack)<2 or sum(body_words(a) for a in pack)<MIN_EVIDENCE_WORDS):
             search_budget[0]-=1
             found,report=targeted_search(category,lead,now)
             reports.append(report)
             with cf.ThreadPoolExecutor(max_workers=4) as pool:
                 extra=list(pool.map(research.extract,found))
             pack=select_pack(lead,candidates+extra)
+        elif search_budget[0]>0:
+            reports.append({"category":category,"stage":"targeted_direct_search","story":lead["title"],"status":"not_needed","eligible":0})
         words=sum(body_words(a) for a in pack)
         reports.append({"category":category,"stage":"story_evidence","story":lead["title"],
             "source_count":len(pack),"article_words":words,"status":"ready" if words>=MIN_EVIDENCE_WORDS else "insufficient"})

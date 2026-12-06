@@ -71,7 +71,7 @@ jobs:
 
   experiment:
     needs: test
-    if: ${{ github.ref == 'refs/heads/dev/accuracy-speech' && ((github.event_name == 'workflow_dispatch' && inputs.experiment != 'unit' && inputs.experiment != '') || (github.event_name == 'push' && (contains(github.event.head_commit.message, '[experiment-check]') || contains(github.event.head_commit.message, '[experiment-review]') || contains(github.event.head_commit.message, '[experiment-insights]')))) }}
+    if: ${{ github.ref == 'refs/heads/dev/accuracy-speech' && ((github.event_name == 'workflow_dispatch' && inputs.experiment != 'unit' && inputs.experiment != '') || (github.event_name == 'push' && (contains(github.event.head_commit.message, '[experiment-check]') || contains(github.event.head_commit.message, '[experiment-review]') || contains(github.event.head_commit.message, '[experiment-insights]') || contains(github.event.head_commit.message, '[experiment-script]')))) }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     permissions:
@@ -79,7 +79,7 @@ jobs:
     env:
       MODEL_PROVIDER: ${{ vars.MODEL_PROVIDER || 'gemini' }}
       COMPATIBLE_MODEL: ${{ vars.COMPATIBLE_MODEL }}
-      MODE: ${{ github.event_name == 'push' && (contains(github.event.head_commit.message, '[experiment-insights]') && 'insights' || contains(github.event.head_commit.message, '[experiment-review]') && 'review' || 'check') || inputs.experiment }}
+      MODE: ${{ github.event_name == 'push' && (contains(github.event.head_commit.message, '[experiment-script]') && 'script' || contains(github.event.head_commit.message, '[experiment-insights]') && 'insights' || contains(github.event.head_commit.message, '[experiment-review]') && 'review' || 'check') || inputs.experiment }}
       GH_TOKEN: ${{ github.token }}
       ARCHIVE_DATE: ${{ inputs.archive_date }}
     steps:
