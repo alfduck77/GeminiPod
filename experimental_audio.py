@@ -14,6 +14,15 @@ HOST1: Moving over to Major League Baseball, the pitcher has a 2.35 ERA and a 9-
 HOST2: Let's take a look at business and the financial markets. Revenue was $2.4 billion, up 3.7%.
 """
 
+INSIGHTS_SAMPLE="""HOST1: King Charles III met with the technology leaders. Joe Milton III was named the backup quarterback. Super Bowl LX and World War II are examples of Roman numerals.
+HOST2: For Americans investing through employer 401(k) plans, the changes may have little immediate impact.
+HOST1: With 11:55 remaining in the third quarter, Tyler Shough was walking to the sideline. He had played 11 games for the 3-8 Saints.
+HOST2: Shough is recovering from an injury. The Los Angeles Rams are another team to watch.
+HOST1: The announcement was made on December 2. The vote is scheduled for December 13.
+HOST2: Utah had a resume featuring ranked wins, but Notre Dame rested without a conference title game. Play will resume shortly.
+HOST1: The meeting begins at 11:55 a.m. The final score was 34-17. Travis Kelce has been in the news as well.
+"""
+
 def prepare(source):
     RECORDS.mkdir(exist_ok=True)
     text=source.read_text(encoding="utf-8")
@@ -27,16 +36,18 @@ def render(text,slug):
 
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument("mode",choices=["sample","archived","prepare"])
+    p.add_argument("mode",choices=["sample","insights","archived","prepare"])
     p.add_argument("value",nargs="?")
     args=p.parse_args()
     RECORDS.mkdir(exist_ok=True)
-    if args.mode=="sample":
-        source=RECORDS/"sample.txt"
-        source.write_text(SAMPLE,encoding="utf-8")
+    if args.mode in ("sample","insights"):
+        sample=INSIGHTS_SAMPLE if args.mode=="insights" else SAMPLE
+        stem="pod-insights" if args.mode=="insights" else "sample"
+        source=RECORDS/f"{stem}.txt"
+        source.write_text(sample,encoding="utf-8")
         spoken=prepare(source)
-        render(SAMPLE,"sample-before")
-        render(spoken,"sample-after")
+        render(sample,stem+"-before")
+        render(spoken,stem+"-after")
     elif args.mode=="archived":
         date=dt.date.fromisoformat(args.value).isoformat()
         source=RECORDS/f"archived-{date}.txt"

@@ -70,7 +70,41 @@ class AccuracySpeechTests(unittest.TestCase):
         self.assertFalse(editorial_errors("The Chiefs beat the Rams.", "nfl"))
 
     def test_dates_and_dollars(self):
-        self.assertEqual(prepare_speech('2026-12-05 and $25.',{}),'December 5th, 2026 and 25 dollars.')
+        self.assertEqual(prepare_speech('2026-12-05 and $25.',{}),'December fifth, 2026 and 25 dollars.')
+
+    def test_roman_numeral_titles_and_names(self):
+        self.assertEqual(prepare_speech("King Charles III met Joe Milton III. Super Bowl LX; World War II; Division III.",{}),
+                         "King Charles the third met Joe Milton the third. Super Bowl 60; World War 2; Division 3.")
+
+    def test_roman_numerals_do_not_change_acronyms(self):
+        self.assertEqual(prepare_speech("MI6, civil rights, I agree, IV therapy, Super Bowl IIX.",{}),
+                         "MI6, civil rights, I agree, IV therapy, Super Bowl IIX.")
+
+    def test_retirement_accounts(self):
+        self.assertEqual(prepare_speech("401(k) plans and 401 (K)s.",{}),"four-oh-one K plans and four-oh-one Ks.")
+
+    def test_game_clock(self):
+        self.assertEqual(prepare_speech("11:55 remaining; 1:01 left; 0:30 to go; 2:00 remaining.",{}),
+                         "11 minutes and 55 seconds remaining; 1 minute and 1 second left; 30 seconds to go; 2 minutes remaining.")
+        self.assertEqual(prepare_speech("At 11:55 a.m. or 9:30 p.m.",{}),"At 11:55 a.m. or 9:30 p.m.")
+
+    def test_team_record_not_score(self):
+        self.assertEqual(prepare_speech("The 3-8 Saints and 9–3 Chiefs. A 34-17 victory.",{}),
+                         "The 3 and 8 Saints and 9 and 3 Chiefs. A 34-17 victory.")
+
+    def test_spoken_month_dates(self):
+        self.assertEqual(prepare_speech("December 2, January 1, November 29 and March 31.",{}),
+                         "December second, January first, November twenty-ninth and March thirty-first.")
+        self.assertEqual(prepare_speech("May 2026; December 32.",{}),"May 2026; December 32.")
+
+    def test_resume_noun_not_verb(self):
+        self.assertEqual(prepare_speech("Utah had a resume featuring wins. Play will resume.",{}),
+                         "Utah had a résumé featuring wins. Play will resume.")
+
+    def test_new_dictionary_overrides(self):
+        text=prepare_speech("Shough and the Los Angeles Rams. Notre Dame has a resume. Play will resume.")
+        for expected in ("[Shough](/ʃˈʌk/)","[Los Angeles](/lɔs ˈænʤələs/)","[Notre Dame](/nˈOɾəɹ dˈAm/)","[résumé](/ɹˈɛzəmˌA/)","Play will resume."):
+            self.assertIn(expected,text)
 
     def test_override(self):
         self.assertEqual(prepare_speech("Kelce and Kelceville.",{"Kelce":{"phonemes":"kˈɛlsi"}}),

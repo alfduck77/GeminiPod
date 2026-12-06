@@ -13,9 +13,70 @@ TRANSITIONS = {
     "college": "Finally, let's turn our attention to college football.",
 }
 
+ORDINALS=("","first","second","third","fourth","fifth","sixth","seventh","eighth","ninth","tenth",
+          "eleventh","twelfth","thirteenth","fourteenth","fifteenth","sixteenth","seventeenth",
+          "eighteenth","nineteenth","twentieth","twenty-first","twenty-second","twenty-third",
+          "twenty-fourth","twenty-fifth","twenty-sixth","twenty-seventh","twenty-eighth",
+          "twenty-ninth","thirtieth","thirty-first")
+MONTH_NAMES="January February March April May June July August September October November December".split()
+ROMAN_VALUES={"I":1,"V":5,"X":10,"L":50,"C":100,"D":500,"M":1000}
+ROMAN_VALID=re.compile(r"M{0,3}(?:CM|CD|D?C{0,3})(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})$")
+TEAM_NAMES=("Cardinals Falcons Ravens Bills Panthers Bears Bengals Browns Cowboys Broncos Lions "
+            "Packers Texans Colts Jaguars Chiefs Raiders Chargers Rams Dolphins Vikings Patriots Saints "
+            "Giants Jets Eagles Steelers Seahawks Buccaneers Titans Commanders Royals Yankees Mets Dodgers "
+            "Cubs Brewers Guardians Tigers Twins Orioles Astros Rangers Mariners Athletics Angels Phillies "
+            "Braves Marlins Nationals Pirates Reds Rockies Padres Diamondbacks 49ers").split()+["Red Sox","White Sox","Blue Jays"]
+TEAM_PATTERN="|".join(re.escape(n) for n in sorted(TEAM_NAMES,key=len,reverse=True))
+
+def roman_value(value):
+    if not value or not ROMAN_VALID.fullmatch(value):
+        return None
+    return sum(-ROMAN_VALUES[c] if i+1<len(value) and ROMAN_VALUES[c]<ROMAN_VALUES[value[i+1]]
+               else ROMAN_VALUES[c] for i,c in enumerate(value))
+
+def spoken_notation(text):
+    # Only expand a clock with explicit duration context, not a time of day.
+    def clock(m):
+        minutes,seconds=int(m[1]),int(m[2])
+        parts=[]
+        if minutes:
+            parts.append(f"{minutes} minute"+("s" if minutes!=1 else ""))
+        if seconds or not minutes:
+            parts.append(f"{seconds} second"+("s" if seconds!=1 else ""))
+        return " and ".join(parts)
+    text=re.sub(r"(?<![\d:])(\d{1,3}):([0-5]\d)(?=\s+(?:remaining|left|to go|on the (?:game|shot) clock)\b)",clock,text,flags=re.I)
+    text=re.sub(r"\b401\s*\(\s*k\s*\)(?=s\b|\W|$)", "four-oh-one K",text,flags=re.I)
+    # Records before team names, not scores before 'victory' or 'loss'.
+    text=re.sub(r"\b(\d{1,3})[-–](\d{1,3})(?:[-–](\d{1,3}))?(?=\s+(?:"+TEAM_PATTERN+r")\b)",
+                lambda m:m[1]+" and "+m[2]+(" and "+m[3] if m[3] else ""),text)
+    months="|".join(MONTH_NAMES+[m[:3]+r"\." for m in MONTH_NAMES if m!="May"])
+    def month_date(m):
+        day=int(m[2])
+        month=m[1].rstrip(".")
+        if len(month)==3 and month.lower()!="may":
+            month=next((n for n in MONTH_NAMES if n.lower().startswith(month.lower())),month)
+        return month+" "+ORDINALS[day] if 1<=day<=31 else m[0]
+    text=re.sub(r"\b("+months+r")\s+([0-9]{1,2})(?:st|nd|rd|th)?(?![\w\d])",month_date,text,flags=re.I)
+    # Recognized titles use cardinal numbers; personal suffixes use ordinals.
+    def numeral(m):
+        value=roman_value(m[2])
+        return m[1]+str(value) if value is not None else m[0]
+    text=re.sub(r"\b((?:Super Bowl|World War|Division|Title|Chapter|Article|Section|Act|Part|Phase|Type|Level|Volume|Book|Class|Category)\s+)([IVXLCDM]+)\b",numeral,text)
+    def name_suffix(m):
+        value=roman_value(m[2])
+        if value is None or not 1<=value<=31:
+            return m[0]
+        return m[1]+"the "+ORDINALS[value]
+    text=re.sub(r"\b((?:(?:King|Queen|Pope|Prince|Emperor)\s+[A-Z][a-z]+|[A-Z][a-z]+\s+[A-Z][a-z]+)\s+)([IVX]{1,6})\b",name_suffix,text)
+    # Noun contexts only. Do not override 'play will resume'.
+    text=re.sub(r"\b((?:a|an|the|his|her|their|its|our|your|my|strong|impressive|weak|tournament|playoff)\s+)resume\b",
+                lambda m:m[1]+"résumé",text,flags=re.I)
+    return text
+
 def prepare_speech(text, overrides=None):
     if overrides is None:
         overrides = json.loads(OVERRIDES.read_text(encoding="utf-8"))
+    text = spoken_notation(text)
     text = re.sub(r"(?<=\d)\s*°\s*F\b", " degrees Fahrenheit", text, flags=re.I)
     text = re.sub(r"(?<=\d)\s*mph\b", " miles per hour", text, flags=re.I)
     text = re.sub(r"(?<=\d)\s*%", " percent", text)
@@ -29,8 +90,7 @@ def prepare_speech(text, overrides=None):
             d=dt.date.fromisoformat(m[0])
         except ValueError:
             return m[0]
-        suffix="th" if 11<=d.day<=13 else {1:"st",2:"nd",3:"rd"}.get(d.day%10,"th")
-        return f"{d:%B} {d.day}{suffix}, {d.year}"
+        return f"{d:%B} {ORDINALS[d.day]}, {d.year}"
     text = re.sub(r"\b\d{4}-\d{2}-\d{2}\b", spoken_date, text)
     # Apply once, with word boundaries and longest matching name first.
     names = sorted(overrides, key=len, reverse=True)

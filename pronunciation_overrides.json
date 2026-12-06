@@ -3,5 +3,25 @@
     "phonemes": "kˈɛlsi",
     "source": "https://www.pro-football-reference.com/friv/pronunciation-guide.htm",
     "status": "Approved by listener after before/after audio review on 2026-12-06"
+  },
+  "Shough": {
+    "phonemes": "ʃˈʌk",
+    "source": "https://www.si.com/nfl/nfl/tyler-shough-talks-about-his-name-saints-coach-kellen-moore",
+    "status": "candidate; listener verification pending"
+  },
+  "Los Angeles": {
+    "phonemes": "lɔs ˈænʤələs",
+    "source": "https://www.laalmanac.com/geography/ge13c.php",
+    "status": "candidate; listener verification pending"
+  },
+  "Notre Dame": {
+    "phonemes": "nˈOɾəɹ dˈAm",
+    "source": "https://www.oxfordlearnersdictionaries.com/us/definition/english/the-university-of-notre-dame",
+    "status": "candidate; US university pronunciation; listener verification pending"
+  },
+  "résumé": {
+    "phonemes": "ɹˈɛzəmˌA",
+    "source": "https://dictionary.cambridge.org/us/dictionary/english/resume",
+    "status": "candidate; noun only; listener verification pending"
   }
 }
