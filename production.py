@@ -13,6 +13,7 @@ from podcast_health import retry
 from research_pipeline import collect,manifest
 from site_state import SITE,RECORDS,update_feed,probe
 import story_pipeline as stories
+from speech_prep import prepare_speech, transition
 
 LOG=logging.getLogger(__name__)
 
@@ -84,6 +85,7 @@ def draft(slug):
     except (OSError,ValueError,TypeError):
         pass
     completed=[]
+    last_category=None
     slot=0
     restored={}
     slots=[]
@@ -98,9 +100,10 @@ def draft(slug):
     missing_categories=list(dict.fromkeys(k for k,i in slots if i not in restored))
     try:
         weather=retry("Weather",fetch_yorkville_weather)
-        day=dt.date.fromisoformat(slug).strftime("%B %d, %Y")
+        date=dt.date.fromisoformat(slug)
+        day=f"{date:%A, %B} {date.day}, {date.year}"
         lines=weather.splitlines()
-        chunks=[f"HOST1: Welcome to the Gemini Daily Briefing for {day}. Let's start with Yorkville, Illinois. {lines[0]}",
+        chunks=[f"HOST1: Welcome to the Gemini Daily Briefing for {day}. Let's start with the local weather. {lines[0]}",
                 "HOST2: "+" ".join(lines[1:])]
         pools={}
         now=dt.datetime.now(dt.timezone.utc)
@@ -122,6 +125,9 @@ def draft(slug):
                         save_json(checkpoint_path,checkpoint)
             if item:
                 completed.append(item)
+                if category!=last_category:
+                    chunks.append(transition(category))
+                    last_category=category
                 chunks.append(clean(item["text"]))
                 report["sections"].setdefault(category,[]).append({
                     "title":item["lead"]["title"],"words":item["words"],"restored":slot in restored,
@@ -158,7 +164,9 @@ def audio_checkpoint_valid(slug):
         audio=AUDIO_CACHE/f"{slug}.mp3"
         saved=json.loads((AUDIO_CACHE/f"{slug}.json").read_text())
         script=(RECORDS/f"{slug}.txt").read_bytes()
+        spoken=prepare_speech(script.decode("utf-8"))
         return (saved["date"]==slug
+            and saved.get("spoken_sha256")==hashlib.sha256(spoken.encode()).hexdigest()
             and saved["script_sha256"]==hashlib.sha256(script).hexdigest()
             and saved["audio_bytes"]==audio.stat().st_size
             and saved["audio_sha256"]==hashlib.sha256(audio.read_bytes()).hexdigest()
@@ -182,10 +190,13 @@ def render(slug):
     AUDIO_CACHE.mkdir(exist_ok=True)
     legacy.EPISODES_DIR=AUDIO_CACHE
     script=(RECORDS/f"{slug}.txt").read_text(encoding="utf-8")
-    audio=retry("Render audio",lambda:legacy.render_audio(script,slug),attempts=2,delay=10)
+    spoken=prepare_speech(script)
+    (RECORDS/f"{slug}-spoken.txt").write_text(spoken,encoding="utf-8")
+    audio=retry("Render audio",lambda:legacy.render_audio(spoken,slug),attempts=2,delay=10)
     # Record the completed audio before any publication or decoding checks.
     save_json(AUDIO_CACHE/f"{slug}.json",{"date":slug,
         "script_sha256":hashlib.sha256((RECORDS/f"{slug}.txt").read_bytes()).hexdigest(),
+        "spoken_sha256":hashlib.sha256(spoken.encode()).hexdigest(),
         "audio_bytes":audio.stat().st_size,"audio_sha256":hashlib.sha256(audio.read_bytes()).hexdigest(),
         "render_seconds":round(time.monotonic()-start,2)})
     LOG.info("Completed MP3 ready for durable artifact upload: %d bytes",audio.stat().st_size)
