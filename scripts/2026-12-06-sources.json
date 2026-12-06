@@ -1,0 +1,705 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "Attorney general Todd Blanche says he hasn’t seen evidence that Nvidia CEO Jensen Huang committed crimes after tense congressional hearing",
+      "url": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080",
+      "publisher": "www.nbcnews.com",
+      "published": "2026-12-06T15:10:46+00:00",
+      "age_hours": 0.68,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "ee19b3aa5442749fb4af2dcb19222a8b65f4d8cd446e62ec195029243db46ea4"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "Sen. Chris van Hollen says he’s prepared to withhold Commerce Department funding over Nvidia scandal",
+      "url": "https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074",
+      "publisher": "www.nbcnews.com",
+      "published": "2026-12-06T14:53:09+00:00",
+      "age_hours": 0.98,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "1ff807f2df221f6f03967113fd29abb1b68c90b21829fff81e1b6e28469338a1"
+    },
+    {
+      "id": "S101",
+      "category": "business",
+      "title": "Business secretary warns against laws to slow AI development",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-06T14:43:37+00:00",
+      "age_hours": 1.14,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "2f550caae8c25846e78a02b40e21fba9507608476d774f43f8c3f6011ecf17c6"
+    },
+    {
+      "id": "S151",
+      "category": "business",
+      "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+      "publisher": "www.npr.org",
+      "published": "2026-12-06T10:00:00+00:00",
+      "age_hours": 5.86,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "11358f814e7e95b52c7642fd6a55347e0b85ba269178a529c35f51dc77fd765a"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "Chuck Schumer will not run for reelection in 2028",
+      "url": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-06T15:40:01+00:00",
+      "age_hours": 0.2,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "d11162b7d031829d7af1ecc6d829f12dc445da17d7f97786f46db5b091224c07"
+    },
+    {
+      "id": "S202",
+      "category": "politics",
+      "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+      "publisher": "www.npr.org",
+      "published": "2026-12-06T12:25:35+00:00",
+      "age_hours": 3.44,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.bbc.co.uk",
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "29422e5ce33276f51240d74da5bb86408c3acf1417daaac6bfb7ad33ef0516c2"
+    },
+    {
+      "id": "S203",
+      "category": "politics",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-06T12:50:20+00:00",
+      "age_hours": 3.02,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.npr.org",
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "84ffc903c00cc5ce751fecccded053356d5ba3b1065bbd9959f811b61fad38dc"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "What you need to know about new White House press secretary Mike Waltz",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+      "publisher": "www.npr.org",
+      "published": "2026-12-05T22:01:00+00:00",
+      "age_hours": 17.85,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.cbsnews.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "cf641305bee963181f27fa26fa186f2c948ed9b65e7534e7088e02f57b3baaa2"
+    },
+    {
+      "id": "S301",
+      "category": "politics",
+      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+      "publisher": "www.npr.org",
+      "published": "2026-12-05T18:25:34+00:00",
+      "age_hours": 21.44,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.bbc.co.uk"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "d03e20a6523c6e7e4cd5d9589430cf6ff45d9e97d9ed88018d045f7c77e332fa"
+    },
+    {
+      "id": "S351",
+      "category": "nfl",
+      "title": "NFL fines Saints QB Tyler Shough for delaying game after he suffered injury vs. Bengals",
+      "url": "https://www.cbssports.com/nfl/news/nfl-fines-saints-qb-tyler-shough-delaying-game-injury-bengals",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-05T21:29:00+00:00",
+      "age_hours": 18.38,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "7bc129c837aded03e50ac242de78f6ceff754487efcaddc35623e09b5318c4b6"
+    },
+    {
+      "id": "S401",
+      "category": "nfl",
+      "title": "Steelers vs. Texans odds, prediction, betting preview, start time: Sunday Night Football picks, best bets",
+      "url": "https://www.cbssports.com/betting/news/steelers-vs-texans-odds-prediction-betting-preview-start-time-sunday-night-football-picks-best-bets",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-06T15:42:49+00:00",
+      "age_hours": 0.15,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "6bc49f3c4516ad03f61988307454536b85a235950eb96251f80d0d5055457d22"
+    },
+    {
+      "id": "S451",
+      "category": "mlb",
+      "title": "The case for each HOF Contemporary Era candidate",
+      "url": "https://www.mlb.com/news/case-for-2027-mlb-hall-of-fame-contemporary-era-candidates",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-06T05:01:00+00:00",
+      "age_hours": 10.85,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "df0cfce9b35a90323ca7b49d2db3ba1bf008ab71d65c43429a740794aa6afd87"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "The best baseball players born on Dec. 6",
+      "url": "https://www.mlb.com/news/baseball-birthdays-for-december-6",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-06T05:00:00+00:00",
+      "age_hours": 10.86,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "d042864bc0e810f25f5661a69d041931b6bd118177838a7dbb87f1f0d4674d8b"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "College Football Playoff Rankings prediction: Wake Forest surges into top 4, earns bye in final top 25",
+      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-rankings-top-25-prediction-selection-sunday-2026",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-06T15:16:21+00:00",
+      "age_hours": 0.59,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "a29087b0729bf1b2e11950f4042475d0849b2f7358a96af3741528c982b6c8cd"
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 5
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 15
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 2
+    },
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 1
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 54,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 8
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 32,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 6
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 19,
+      "eligible": 19
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 6
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 99,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 14
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 8,
+      "eligible": 1
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 40,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 4
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 8,
+      "body_words": 6612,
+      "extraction_status": {
+        "extracted": 8,
+        "summary_only": 14
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 41,
+      "full_article_candidates": 8,
+      "body_words": 6825,
+      "extraction_status": {
+        "extracted": 9,
+        "empty_article": 3,
+        "error": 10,
+        "summary_only": 19
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 15317,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 41,
+      "full_article_candidates": 19,
+      "body_words": 22648,
+      "extraction_status": {
+        "extracted": 19,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 18504,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "story": "Attorney general Todd Blanche says he hasn’t seen evidence that Nvidia CEO Jensen Huang committed crimes after tense congressional hearing",
+      "stage": "targeted_direct_search",
+      "query": "Attorney general Todd Blanche",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Attorney general Todd Blanche says he hasn’t seen evidence that Nvidia CEO Jensen Huang committed crimes after tense congressional hearing",
+      "source_count": 1,
+      "article_words": 575,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "Sen. Chris van Hollen says he’s prepared to withhold Commerce Department funding over Nvidia scandal",
+      "stage": "targeted_direct_search",
+      "query": "Sen Chris van Hollen",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Sen. Chris van Hollen says he’s prepared to withhold Commerce Department funding over Nvidia scandal",
+      "source_count": 1,
+      "article_words": 624,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "Business secretary warns against laws to slow AI development",
+      "stage": "targeted_direct_search",
+      "query": "Business secretary warns against",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Business secretary warns against laws to slow AI development",
+      "source_count": 1,
+      "article_words": 1030,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
+      "stage": "targeted_direct_search",
+      "query": "You can now trade",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
+      "source_count": 1,
+      "article_words": 853,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
+      "stage": "targeted_direct_search",
+      "query": "Senate Democratic leader Chuck",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
+      "source_count": 3,
+      "article_words": 1713,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "What you need to know about new White House press secretary Mike Waltz",
+      "stage": "targeted_direct_search",
+      "query": "you need know White",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "What you need to know about new White House press secretary Mike Waltz",
+      "source_count": 1,
+      "article_words": 627,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "Trump pardons jazz singer Billie Holiday, dozens of others",
+      "stage": "targeted_direct_search",
+      "query": "Trump pardons jazz singer",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Trump pardons jazz singer Billie Holiday, dozens of others",
+      "source_count": 1,
+      "article_words": 722,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "story": "NFL fines Saints QB Tyler Shough for delaying game after he suffered injury vs. Bengals",
+      "stage": "targeted_direct_search",
+      "query": "NFL fines Saints Tyler",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "NFL fines Saints QB Tyler Shough for delaying game after he suffered injury vs. Bengals",
+      "source_count": 1,
+      "article_words": 454,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "story": "Steelers vs. Texans odds, prediction, betting preview, start time: Sunday Night Football picks, best bets",
+      "stage": "targeted_direct_search",
+      "query": "Steelers Texans odds prediction",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Steelers vs. Texans odds, prediction, betting preview, start time: Sunday Night Football picks, best bets",
+      "source_count": 1,
+      "article_words": 632,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "story": "The case for each HOF Contemporary Era candidate",
+      "stage": "targeted_direct_search",
+      "query": "case each HOF Contemporary",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "The case for each HOF Contemporary Era candidate",
+      "source_count": 1,
+      "article_words": 1699,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "story": "The best baseball players born on Dec. 6",
+      "stage": "targeted_direct_search",
+      "query": "best baseball players born",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "The best baseball players born on Dec. 6",
+      "source_count": 1,
+      "article_words": 888,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "story": "College Football Playoff Rankings prediction: Wake Forest surges into top 4, earns bye in final top 25",
+      "stage": "targeted_direct_search",
+      "query": "College Football Playoff Rankings",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "College Football Playoff Rankings prediction: Wake Forest surges into top 4, earns bye in final top 25",
+      "source_count": 1,
+      "article_words": 740,
+      "status": "ready"
+    }
+  ]
+}
