@@ -14,8 +14,22 @@ on:
         description: "Regenerate today's episode (otherwise recover or skip)"
         type: boolean
         default: false
+      experiment:
+        description: "Non-main branch only: test mode (never publishes)"
+        type: choice
+        options:
+          - unit
+          - script
+          - sample
+          - full
+          - archived-audio
+        default: unit
+      archive_date:
+        description: "Archived script for archived-audio mode"
+        type: string
+        default: "2026-12-05"
   push:
-    branches: [main]
+    branches: [main, "dev/accuracy-speech"]
     paths:
       - ".github/workflows/daily-podcast.yml"
       - ".github/workflows/podcast-watchdog.yml"
@@ -27,7 +41,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: geminipod-production-main
+  group: ${{ github.ref == 'refs/heads/main' && 'geminipod-production-main' || github.ref }}
   cancel-in-progress: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[recover-only]') }}
 
 jobs:
@@ -40,9 +54,91 @@ jobs:
         with:
           python-version: "3.11"
       - name: Compile and test without AI API calls
+        shell: bash
         run: |
-          python -m py_compile *.py
-          python -m unittest discover -v
+          set -o pipefail
+          (python -m py_compile *.py && python -m unittest discover -v) 2>&1 | tee unit-tests.log
+      - name: Preserve development unit test report
+        if: always() && github.ref != 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: experiment-unit-tests-${{ github.run_id }}-${{ github.run_attempt }}
+          path: unit-tests.log
+          retention-days: 30
+          if-no-files-found: ignore
+
+  experiment:
+    needs: test
+    if: ${{ github.ref != 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.experiment != 'unit' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    env:
+      MODEL_PROVIDER: ${{ vars.MODEL_PROVIDER || 'gemini' }}
+      COMPATIBLE_MODEL: ${{ vars.COMPATIBLE_MODEL }}
+      MODE: ${{ inputs.experiment }}
+      ARCHIVE_DATE: ${{ inputs.archive_date }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Cache Python downloads and Kokoro model
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/huggingface/hub
+          key: ${{ runner.os }}-podcast-py311-${{ hashFiles('requirements.txt') }}
+      - name: Install research dependencies only
+        if: inputs.experiment == 'script' || inputs.experiment == 'full'
+        run: pip install google-genai==3.6.1 feedparser==6.0.14 requests==2.34.2 beautifulsoup4==4.15.0
+      - name: Install audio dependencies only for audio modes
+        if: inputs.experiment == 'sample' || inputs.experiment == 'full' || inputs.experiment == 'archived-audio'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y espeak-ng ffmpeg
+          pip install -r requirements.txt
+      - name: Research and validate experimental draft
+        if: inputs.experiment == 'script' || inputs.experiment == 'full'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          COMPATIBLE_BASE_URL: ${{ secrets.COMPATIBLE_BASE_URL }}
+          COMPATIBLE_API_KEY: ${{ secrets.COMPATIBLE_API_KEY }}
+        run: |
+          day="$(TZ=America/Chicago date +%F)"
+          echo "PODCAST_DATE=$day" >> "$GITHUB_ENV"
+          python production.py draft --date "$day"
+          python experimental_audio.py prepare "records/$day.txt"
+      - name: Render experimental draft only
+        if: inputs.experiment == 'full'
+        run: python production.py render --date "$PODCAST_DATE"
+      - name: Render samples without Gemini
+        if: inputs.experiment == 'sample'
+        run: python experimental_audio.py sample
+      - name: Render archived script without Gemini
+        if: inputs.experiment == 'archived-audio'
+        run: python experimental_audio.py archived "$ARCHIVE_DATE"
+      - name: Preserve experimental scripts, checkpoints and diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: experiment-records-${{ github.run_id }}-${{ github.run_attempt }}
+          path: records/
+          retention-days: 30
+          if-no-files-found: ignore
+      - name: Preserve experimental audio
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: experiment-audio-${{ github.run_id }}-${{ github.run_attempt }}
+          path: audio-cache/
+          retention-days: 14
+          compression-level: 0
+          if-no-files-found: ignore
 
   build:
     needs: test
