@@ -1,0 +1,77 @@
+"""Independent game-status evidence and conservative chronology checks."""
+import datetime as dt
+import re
+from zoneinfo import ZoneInfo
+
+CENTRAL=ZoneInfo("America/Chicago")
+LEAGUES={"nfl":"football/nfl","college":"football/college-football","mlb":"baseball/mlb"}
+MONTHS="January February March April May June July August September October November December".split()
+PREVIEW=re.compile(r"\b(?:tonight|tomorrow|upcoming|will face|will play|set to face|set to play)\b",re.I)
+GAME=re.compile(r"\b(?:game|matchup|match-up|kickoff|kick off|contest|face|play|inactive list)\b",re.I)
+
+def central_now():
+    return dt.datetime.now(CENTRAL)
+
+def scoreboard(category, now, get=None):
+    """Fetch independently of news articles. Never treat failures as no games."""
+    if get is None:
+        import requests
+        get=requests.get
+    url="https://site.api.espn.com/apis/site/v2/sports/"+LEAGUES[category]+"/scoreboard"
+    day=now.astimezone(CENTRAL).date()
+    dates=(day-dt.timedelta(days=3),day+dt.timedelta(days=2))
+    params={"dates":"-".join(d.strftime("%Y%m%d") for d in dates),"limit":300}
+    if category=="college":
+        params["groups"]=80
+    out={"source":url,"as_of":now.isoformat(),"status":"unavailable","games":[]}
+    try:
+        response=get(url,params=params,timeout=(5,10))
+        response.raise_for_status()
+        data=response.json()
+        for event in data["events"]:
+            c=event["competitions"][0]
+            status=c["status"]["type"]
+            when=dt.datetime.fromisoformat(event["date"].replace("Z","+00:00")).astimezone(CENTRAL)
+            teams=[{"name":t["team"]["displayName"],"short":t["team"].get("name",""),"score":t.get("score")} for t in c["competitors"]]
+            out["games"].append({"id":event["id"],"start":when.isoformat(),"state":status["state"],"completed":status["completed"],"detail":status.get("description",""),"teams":teams})
+        out["status"]="ok"
+    except Exception as exc:
+        out["error"]=type(exc).__name__
+        out["games"]=[]
+    return out
+
+def mentions(team,text):
+    return any(n and re.search(r"(?<!\w)"+re.escape(n)+r"(?!\w)",text,re.I) for n in (team["name"],team["short"]))
+
+def relevant_games(context, text):
+    return [g for g in context.get("games",[]) if all(mentions(t,text) for t in g["teams"])]
+
+def chronology_errors(text,now,category,context=None):
+    """Reject obvious regressions, not a substitute for independent claim review."""
+    now=now.astimezone(CENTRAL)
+    errors=[]
+    # An explicitly future date cannot be described as already having occurred.
+    for line in text.splitlines():
+        for m in re.finditer(r"\b("+"|".join(MONTHS)+r") (\d{1,2})(?:,? (\d{4}))?\b",line):
+            if not m[3]:
+                continue
+            try:
+                date=dt.date(int(m[3]),MONTHS.index(m[1])+1,int(m[2]))
+            except ValueError:
+                continue
+            if date>now.date() and re.search(r"\b(?:occurred|happened|was held|did not present|released|announced)\b",line,re.I) and not re.search(r"\b(?:scheduled|planned|expected|will|future)\b",line,re.I):
+                errors.append("Future dated event described as completed: "+m[0])
+        # Known regression: a January 13 milestone six weeks after a current December lockout.
+        if category=="mlb" and now.month==12 and re.search(r"\bJanuary 13\b",line,re.I) and re.search(r"\b(?:proposal|negotiat|six weeks)\w*",line,re.I) and not re.search(r"\b(?:2022|2021|previous|prior|historical|earlier lockout)\b",line,re.I):
+            errors.append("January 13 labor milestone needs explicit historical year/context")
+    if category in LEAGUES and context is not None and PREVIEW.search(text) and GAME.search(text):
+        if context.get("status")!="ok":
+            errors.append("Game preview cannot be independently verified: scoreboard unavailable")
+        else:
+            games=relevant_games(context,text)
+            # Reject completed matchup presented as upcoming unless another verified future meeting exists.
+            if games and all(g["completed"] or g["state"]!="pre" for g in games):
+                errors.append("Game preview conflicts with independent scoreboard: matchup is not upcoming")
+            elif not games:
+                errors.append("Game preview has no matching independently verified matchup")
+    return list(dict.fromkeys(errors))
