@@ -13,6 +13,8 @@ from podcast_health import retry
 from research_pipeline import collect,manifest
 from site_state import SITE,RECORDS,update_feed,probe
 import story_pipeline as stories
+from chronology import central_now, scoreboard, chronology_errors, LEAGUES
+from speech_prep import prepare_speech, transition
 
 LOG=logging.getLogger(__name__)
 
@@ -84,6 +86,11 @@ def draft(slug):
     except (OSError,ValueError,TypeError):
         pass
     completed=[]
+    now_central=central_now()
+    report["production_time_central"]=now_central.isoformat()
+    contexts={category:scoreboard(category,now_central) for category in LEAGUES}
+    report["independent_sports"]=contexts
+    last_category=None
     slot=0
     restored={}
     slots=[]
@@ -91,16 +98,17 @@ def draft(slug):
         for _ in range(amount):
             slots.append((category,slot))
             old=stories.restore_story(category,slot,checkpoint["stories"].get(str(slot),{}))
-            if old:
+            if old and not chronology_errors(old["text"],now_central,category,contexts.get(category)):
                 restored[slot]=old
             slot+=1
     excluded=[v["lead"] for v in restored.values()]
     missing_categories=list(dict.fromkeys(k for k,i in slots if i not in restored))
     try:
         weather=retry("Weather",fetch_yorkville_weather)
-        day=dt.date.fromisoformat(slug).strftime("%B %d, %Y")
+        date=dt.date.fromisoformat(slug)
+        day=f"{date:%A, %B} {date.day}, {date.year}"
         lines=weather.splitlines()
-        chunks=[f"HOST1: Welcome to the Gemini Daily Briefing for {day}. Let's start with Yorkville, Illinois. {lines[0]}",
+        chunks=[f"HOST1: Welcome to the Gemini Daily Briefing for {day}. Let's start with the local weather. {lines[0]}",
                 "HOST2: "+" ".join(lines[1:])]
         pools={}
         now=dt.datetime.now(dt.timezone.utc)
@@ -115,13 +123,16 @@ def draft(slug):
                 if lead:
                     excluded.append(lead)
                     pack=stories.pack_ids(pack,slot)
-                    result=stories.generate_story(category,lead,pack,report["attempts"],provider)
+                    result=stories.generate_story(category,lead,pack,report["attempts"],provider,now_central,contexts.get(category))
                     if result:
                         item=stories.saved_story(category,slot,lead,pack,result)
                         checkpoint["stories"][str(slot)]=item
                         save_json(checkpoint_path,checkpoint)
             if item:
                 completed.append(item)
+                if category!=last_category:
+                    chunks.append(transition(category))
+                    last_category=category
                 chunks.append(clean(item["text"]))
                 report["sections"].setdefault(category,[]).append({
                     "title":item["lead"]["title"],"words":item["words"],"restored":slot in restored,
@@ -182,7 +193,9 @@ def render(slug):
     AUDIO_CACHE.mkdir(exist_ok=True)
     legacy.EPISODES_DIR=AUDIO_CACHE
     script=(RECORDS/f"{slug}.txt").read_text(encoding="utf-8")
-    audio=retry("Render audio",lambda:legacy.render_audio(script,slug),attempts=2,delay=10)
+    spoken=prepare_speech(script)
+    (RECORDS/f"{slug}-spoken.txt").write_text(spoken,encoding="utf-8")
+    audio=retry("Render audio",lambda:legacy.render_audio(spoken,slug),attempts=2,delay=10)
     # Record the completed audio before any publication or decoding checks.
     save_json(AUDIO_CACHE/f"{slug}.json",{"date":slug,
         "script_sha256":hashlib.sha256((RECORDS/f"{slug}.txt").read_bytes()).hexdigest(),
