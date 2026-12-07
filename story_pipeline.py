@@ -25,6 +25,8 @@ PLAN={"business":(4,300,230,380),"politics":(3,267,205,340),
 TOTAL_MIN=2700
 TOTAL_MAX=4000
 TARGET=(3100,3500)
+TARGET_WORDS=3200
+MAX_EXTRA_STORIES=5
 MIN_STORIES=10
 MIN_EVIDENCE_WORDS=350
 MAX_CANDIDATES=22
@@ -250,13 +252,17 @@ EVIDENCE: {json.dumps(rows,ensure_ascii=False)}
 """
 
 
-def generate_story(category,lead,pack,attempts,provider):
-    _,target,minimum,maximum=PLAN[category]
+def generate_story(category,lead,pack,attempts,provider,*,target=None,minimum=None,previous=""):
+    _,default_target,default_min,maximum=PLAN[category]
+    target=default_target if target is None else target
+    minimum=default_min if minimum is None else minimum
+    if not default_min<=minimum<=target<=maximum:
+        raise ValueError("Invalid story generation bounds")
     models=(["gemini-3.5-flash-lite","gemini-3.1-flash-lite","gemini-3.6-flash","gemini-3.5-flash-lite"]
             if provider=="gemini" else [os.environ["COMPATIBLE_MODEL"]]*4)
     best=None
-    feedback=""
-    previous=""
+    feedback=("Expand the previous story with new supported context; preserve its verified facts. "
+              "Do not repeat or pad." if previous else "")
     for model in models:
         started=time.monotonic()
         entry={"category":category,"story":lead["title"],"model":model,"target":target,"minimum":minimum}
@@ -318,6 +324,77 @@ def restore_story(category,slot,saved):
         return saved
     except (KeyError,TypeError,ValueError,AttributeError):
         return None
+
+
+def expand_story(item,target,attempts,provider):
+    """Re-fetch original evidence; never expand from checkpoint text alone."""
+    category=item["category"]
+    old=item["words"]
+    if target<=old:
+        return None
+    pack=[]
+    for source in item["sources"]:
+        row=research.extract(dict(source,summary="",body=""))
+        if body_words(row)>=80:
+            pack.append(row)
+    if sum(body_words(a) for a in pack)<MIN_EVIDENCE_WORDS:
+        return None
+    # Preserve source IDs so the prior draft's citations remain meaningful.
+    result=generate_story(category,item["lead"],pack,attempts,provider,
+                          target=target,minimum=old+1,previous=item["text"])
+    return saved_story(category,item["slot"],item["lead"],pack,result) if result else None
+
+
+def repair_short_script(completed,assemble,expand,extra,persist,events):
+    """Repair only underlength drafts; keep bounded, monotonic progress."""
+    count=word_count(assemble(completed))
+    if count>=TOTAL_MIN:
+        return
+    events.append({"stage":"length_recovery","initial_words":count,"target":TARGET_WORDS})
+    order=sorted(range(len(completed)),
+                 key=lambda i:PLAN[completed[i]["category"]][3]-completed[i]["words"],
+                 reverse=True)
+    for i in order:
+        if count>=TARGET_WORDS:
+            break
+        old=completed[i]
+        target=min(PLAN[old["category"]][3],old["words"]+TARGET_WORDS-count)
+        if target<=old["words"]:
+            continue
+        candidate=expand(old,target)
+        if not candidate or candidate["words"]<=old["words"]:
+            events.append({"stage":"expand","slot":old["slot"],"status":"no_improvement"})
+            continue
+        trial=list(completed)
+        trial[i]=candidate
+        new_count=word_count(assemble(trial))
+        if not count<new_count<=TOTAL_MAX:
+            continue
+        persist(candidate)
+        completed[i]=candidate
+        count=new_count
+        events.append({"stage":"expand","slot":old["slot"],"status":"accepted","words":count})
+    base_slots=sum(v[0] for v in PLAN.values())
+    next_slot=max([base_slots-1]+[x["slot"] for x in completed])+1
+    for category in PLAN:
+        if count>=TARGET_WORDS or next_slot>=base_slots+MAX_EXTRA_STORIES:
+            break
+        candidate=extra(category,next_slot,completed)
+        if not candidate:
+            events.append({"stage":"extra_story","category":category,"status":"unavailable"})
+            continue
+        if any(same_story(candidate["lead"],x["lead"]) for x in completed):
+            continue
+        new_count=word_count(assemble(completed+[candidate]))
+        if not count<new_count<=TOTAL_MAX:
+            continue
+        persist(candidate)
+        completed.append(candidate)
+        next_slot+=1
+        count=new_count
+        events.append({"stage":"extra_story","category":category,"status":"accepted","words":count})
+    events.append({"stage":"length_recovery_complete","words":count,
+                   "minimum_met":count>=TOTAL_MIN,"target_met":count>=TARGET_WORDS})
 
 
 def quality_gate(script,stories):
