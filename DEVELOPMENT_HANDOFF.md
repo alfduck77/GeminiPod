@@ -1,6 +1,8 @@
 # GeminiPod development handoff — December 6, 2026
 
 ## Resume here
+Read the ongoing [production issue log](PRODUCTION_ISSUE_LOG.md) for dated incident records, verification status, and deferred work. Append new production or material editorial/audio issues there and update status only when verified. The Dec 7 incident and successful recovery are recorded there.
+
 Read this file and open [issue #1](https://github.com/alfduck77/GeminiPod/issues/1) before continuing development. Verify actual current branch heads, recent production runs and the live feed; do not assume this snapshot remains current. Keep this document updated at meaningful milestones.
 
 ## Production release
