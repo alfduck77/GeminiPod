@@ -1,0 +1,96 @@
+# GeminiPod production issue log
+
+Persistent incident and improvement register. All times Central (America/Chicago). Record observed symptoms, evidence, action taken, verification, and remaining work. Keep entries even after resolution. Never record credentials or full source articles.
+
+**Maintenance rule:** append a dated entry for each production failure, missed schedule, unexpected slowdown, publication problem, or material editorial/audio defect. Update its status when verified; link the actual run, report, commit, or issue. Distinguish a successful episode from proof that a particular fix ran. Do not change production settings merely because an item is logged.
+
+## Issue register
+
+| ID | First observed / recorded | Problem | Status |
+|---|---|---|---|
+| GP-001 | Dec 7 | Short assembled script rejected despite validated individual stories | Fix merged; offline tests passed; live repair path not yet exercised |
+| GP-002 | Dec 7 | Scheduled 10:45 a.m. run absent; watchdog had to dispatch | Open; investigation deferred by Steven |
+| GP-003 | Dec 7 | Intermittent Gemini API 503/504 errors | Open; model-selection changes deferred by Steven |
+| GP-004 | Dec 7 | Dependency installation and audio rendering slow despite cache hit | Open; efficiency investigation |
+| GP-005 | Dec 6–7 | Duplicate topics, weak editorial coverage, betting/prediction/filler | Open; Phase 3 |
+| GP-006 | Dec 6 | GDELT discovery 429/timeouts, inadequate source discovery | Open; GitHub issue #1 |
+| GP-007 | Dec 4–6 | Speech pronunciation and transition problems; temporal wording | Speech fix released; listen for regressions; chronology work remains open |
+| GP-008 | Dec 4 | Podcast duration missing until playback | Previously addressed; monitor retained feed metadata |
+
+## 2026-12-07 — Production incident and successful recovery
+
+**Outcome:** Episode published and publicly verified; Steven confirmed receipt at approximately 11:56 a.m. Final episode: 2,844 spoken words, 11 stories, 21 minutes 33 seconds. Recovery production run completed successfully at 11:52:29 a.m.
+
+### Timeline
+| Central time | Event |
+|---|---|
+| 10:45 a.m. | Scheduled primary run expected; no corresponding run appeared before watchdog activation. Later scheduled slots were not yet due. |
+| 10:57:02 a.m. | Independent watchdog invoked; public RSS check found zero entries for Dec 7. |
+| 10:57:42 a.m. | Watchdog dispatched recovery attempt 1 of 3. |
+| 11:10:57 a.m. | Draft failed final word-count gate: 2,642 words vs required 2,700–4,000; 58 words short. Validated stories and diagnostics preserved. |
+| 11:11:04 a.m. | Failed production workflow concluded. No audio or episode published. |
+| 11:32:06 a.m. | New production run triggered by merge of script-length repair PR #3. |
+| 11:32:26–11:32:56 a.m. | Python/Kokoro cache hit and restore (~30 seconds). |
+| 11:32:56–11:36:48 a.m. | Dependency installation (~3 min 52 sec), despite cache hit. Torch 2.15.0 and CUDA-related packages present in install output. |
+| 11:36:48–11:40:47 a.m. | Draft generation/validation (~3 min 59 sec); 10 restored stories plus one new NFL story. One politics slot remained unfilled. |
+| 11:40:49–11:51:52 a.m. | Audio rendering (~11 min 3 sec). |
+| 11:51:55 a.m. | Audio validated and RSS updated. |
+| 11:52:29 a.m. | Production and deployment completed, including public feed/audio verification. |
+| ~11:56 a.m. | Steven confirmed episode received. |
+
+### GP-001 — Word-count gate / length recovery
+- Root failure: individually valid stories did not guarantee total length; missing stories and API instability contributed.
+- Steven rejected reducing the minimum and explicitly approved three changes only: target 3,200 words; evidence-backed expansion of underlength drafts; add distinct researched stories if expansion is insufficient.
+- PR #3 merged, commit `e0375ea770527255d800cbf69c9bd9c70aeef923`. Hard range remains 2,700–4,000. The new recovery path is bounded (up to five additional stories), checkpoints progress, and retains validation.
+- Offline tests passed, including simulated 2,642- and 2,200-word drafts, unavailable evidence, and additional-story fallback.
+- **Verification caveat:** the live recovery run succeeded with 2,844 words, but archived report has `length_recovery: []` and `target_met: false`. Ordinary missing-slot recovery was enough to pass the existing hard minimum. The newly implemented expansion/additional-story logic was not exercised live. Keep this item open for live-path verification; do not claim it resolved the actual incident by expansion.
+- Follow-up: inspect a future genuine underlength recovery; consider an isolated replay with real evidence if explicitly approved. Do not lower the floor.
+
+### GP-002 — Missed schedule
+- No primary 10:45 a.m. scheduled production run was recorded before the 10:57 watchdog check. Cause not established.
+- Watchdog successfully found the missing episode and triggered recovery, so it performed its intended function.
+- Steven declined scheduling changes/investigation in the Dec 7 repair scope. Keep logged; no schedule/watchdog changes.
+
+### GP-003 — Gemini API failures
+- Failed run logs show 21 HTTP 503 responses and 2 HTTP 504 responses. All three configured model choices experienced intermittent failures; successful calls also occurred.
+- The successful recovery still encountered four API errors among eight story-generation attempts.
+- Steven declined model-selection changes in the Dec 7 repair scope. Keep open for tracking; no model ordering, retry, or provider changes made.
+
+### GP-004 — Production speed / dependency installation
+- Steven observed slow dependency installation. Logs confirm ~30 sec cache restore, ~3 min 52 sec dependency install, ~4 min draft and ~11 min audio render. End-to-end recovery run ~20 min 23 sec.
+- Cache was a hit, but package installation still occurred; caching downloads does not eliminate installation. Torch and CUDA-related dependencies were installed. Actual hardware use and whether those packages are necessary have not been established.
+- Follow-up (not yet implemented): benchmark current dependency and rendering costs, evaluate CPU-only Torch compatibility and safe reusable environment/model caching, measure total runtime before/after; preserve known-good production behavior. No production change authorized by logging this.
+
+### GP-005 — Editorial quality observations
+- The Dec 7 archived report lists two separate business stories covering the Tesla/SpaceX merger talks ending. This is confirmed duplicate-topic selection, despite technical validation.
+- The report also lists an NFL early betting-odds story, contrary to the preference for substantive sports coverage without gambling promotion; review actual script before judging wording. One politics slot was unfilled.
+- Earlier Dec 6 experimental review found duplicate Nvidia coverage, weak Chiefs coverage, MLB historical filler, and college football speculation (see handoff).
+- Follow-up: Phase 3 research and cross-category deduplication; evaluate actual script quality, source diversity, chronology and priority coverage. No fix claimed.
+
+### Evidence
+- [Failed production run](https://github.com/alfduck77/GeminiPod/actions/runs/47872853300)
+- [Watchdog run](https://github.com/alfduck77/GeminiPod/actions/runs/47872720895)
+- [Script-length repair PR #3](https://github.com/alfduck77/GeminiPod/pull/3)
+- [Successful recovery/deploy](https://github.com/alfduck77/GeminiPod/actions/runs/47879921558)
+- [Archived Dec 7 production report](scripts/2026-12-07-report.json) and [script](scripts/2026-12-07.txt)
+
+## Earlier issues — carried forward from development handoff and prior listener reports
+
+### GP-006 — News discovery (open)
+GDELT returned 429 on its first targeted request in Dec 6 integration run 47666910819; earlier timeouts reported. Experimental circuit breaker is not a production discovery fix. Keep [Phase 3 issue #1](https://github.com/alfduck77/GeminiPod/issues/1) open until alternatives demonstrate better source yield, relevance, reliability, and cost. Dec 6 integration run failed with no college football; experimental recovery generated 3,031 words/11 stories but editorial quality still needed work.
+
+### GP-007 — Speech and chronology (partially addressed)
+Earlier listener reports: Kelce mispronounced, ERA spoken incorrectly, stretched category transitions, temperatures spoken as "F" rather than Fahrenheit, and a Chiefs game described as upcoming after it had occurred. Speech-only release [PR #2](https://github.com/alfduck77/GeminiPod/pull/2) merged Dec 6 with listener approval. Pronunciation and transition tests passed; ongoing listening is necessary. Chronology/score validation and research improvements remain separate, experimental work. Do not imply speech changes fixed stale news.
+
+### GP-008 — Missing episode duration (monitor)
+Earlier listener reported Pocket Casts did not show episode length until playback. Duration metadata was addressed previously; Dec 7 workflow explicitly passed "Include measured duration for every retained episode." Monitor for recurrence; no claim that every client displays it correctly.
+
+## Template for future entries
+- ID / date / time / status:
+- Symptom and impact:
+- Run/report links:
+- Confirmed cause (or unknown):
+- Action taken and changes explicitly deferred:
+- Verification and remaining work:
+
+Related: [development handoff](DEVELOPMENT_HANDOFF.md), [Phase 3 issue #1](https://github.com/alfduck77/GeminiPod/issues/1).
