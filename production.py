@@ -85,7 +85,6 @@ def draft(slug):
     except (OSError,ValueError,TypeError):
         pass
     completed=[]
-    last_category=None
     slot=0
     restored={}
     slots=[]
@@ -96,6 +95,16 @@ def draft(slug):
             if old:
                 restored[slot]=old
             slot+=1
+    # Reuse extra stories from an earlier recovery, keeping their citation slots.
+    base_slots=len(slots)
+    for i in range(base_slots,base_slots+stories.MAX_EXTRA_STORIES):
+        saved=checkpoint["stories"].get(str(i),{})
+        category=saved.get("category")
+        if category in stories.PLAN:
+            old=stories.restore_story(category,i,saved)
+            if old and not any(stories.same_story(old["lead"],x["lead"]) for x in restored.values()):
+                restored[i]=old
+                slots.append((category,i))
     excluded=[v["lead"] for v in restored.values()]
     missing_categories=list(dict.fromkeys(k for k,i in slots if i not in restored))
     try:
@@ -103,8 +112,21 @@ def draft(slug):
         date=dt.date.fromisoformat(slug)
         day=f"{date:%A, %B} {date.day}, {date.year}"
         lines=weather.splitlines()
-        chunks=[f"HOST1: Welcome to the Gemini Daily Briefing for {day}. Let's start with the local weather. {lines[0]}",
-                "HOST2: "+" ".join(lines[1:])]
+        intro=[f"HOST1: Welcome to the Gemini Daily Briefing for {day}. Let's start with the local weather. {lines[0]}",
+               "HOST2: "+" ".join(lines[1:])]
+        def assemble(items):
+            chunks=list(intro)
+            for category in stories.PLAN:
+                group=sorted((x for x in items if x["category"]==category),key=lambda x:x["slot"])
+                if group:
+                    chunks.append(transition(category))
+                    chunks.extend(clean(x["text"]) for x in group)
+            chunks.append("HOST2: That's our Gemini Daily Briefing. Thanks for listening.")
+            return "\n\n".join(chunks).strip()+"\n"
+
+        def persist(item):
+            checkpoint["stories"][str(item["slot"])]=item
+            save_json(checkpoint_path,checkpoint)
         pools={}
         now=dt.datetime.now(dt.timezone.utc)
         if missing_categories:
@@ -125,19 +147,43 @@ def draft(slug):
                         save_json(checkpoint_path,checkpoint)
             if item:
                 completed.append(item)
-                if category!=last_category:
-                    chunks.append(transition(category))
-                    last_category=category
-                chunks.append(clean(item["text"]))
-                report["sections"].setdefault(category,[]).append({
-                    "title":item["lead"]["title"],"words":item["words"],"restored":slot in restored,
-                    "research_body_words":item.get("research_body_words"),
-                    "source_ids":[a["id"] for a in item["sources"] if a["used"]]})
+
             else:
                 report["sections"].setdefault(category,[]).append({"status":"no_validated_story","slot":slot})
-        chunks.append("HOST2: That's our Gemini Daily Briefing. Thanks for listening.")
-        script="\n\n".join(chunks).strip()+"\n"
-        report.update(spoken_words=word_count(script),story_count=len(completed),target_words=list(stories.TARGET))
+        repair_budget=[8]
+        def extra(category,slot,items):
+            nonlocal now
+            if category not in pools:
+                fresh,feed_reports,now=stories.collect_pools([category])
+                pools.update(fresh)
+                report["research"].extend(feed_reports)
+            excluded_leads=excluded+[x["lead"] for x in items]
+            for _ in range(2):
+                lead,pack=stories.build_pack(category,pools[category],excluded_leads,now,
+                                             report["research"],repair_budget)
+                if not lead:
+                    break
+                excluded_leads.append(lead)
+                excluded.append(lead)
+                pack=stories.pack_ids(pack,slot)
+                result=stories.generate_story(category,lead,pack,report["attempts"],provider)
+                if result:
+                    return stories.saved_story(category,slot,lead,pack,result)
+            return None
+
+        report["length_recovery"]=[]
+        stories.repair_short_script(completed,assemble,
+            lambda item,target:stories.expand_story(item,target,report["attempts"],provider),
+            extra,persist,report["length_recovery"])
+        for item in completed:
+            report["sections"].setdefault(item["category"],[]).append({
+                "title":item["lead"]["title"],"words":item["words"],
+                "restored":restored.get(item["slot"])==item,
+                "research_body_words":item.get("research_body_words"),
+                "source_ids":[a["id"] for a in item["sources"] if a["used"]]})
+        script=assemble(completed)
+        report.update(spoken_words=word_count(script),story_count=len(completed),
+                      target_words=list(stories.TARGET),target_center=stories.TARGET_WORDS)
         count=stories.quality_gate(script,completed)
         if any(not line.startswith(("HOST1: ","HOST2: ")) for line in script.splitlines() if line.strip()):
             raise ValueError("Invalid dialogue turn in assembled script")
