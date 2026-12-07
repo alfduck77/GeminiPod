@@ -17,6 +17,8 @@ Persistent incident and improvement register. All times Central (America/Chicago
 | GP-007 | Dec 4–6 | Speech pronunciation and transition problems; temporal wording | Speech fix released; listen for regressions; chronology work remains open |
 | GP-008 | Dec 4 | Podcast duration missing until playback | Previously addressed; monitor retained feed metadata |
 
+| GP-009 | Dec 7 | Confirmed wrong college football bowl matchup in published episode | Open; factual validation defect |
+
 ## 2026-12-07 — Production incident and successful recovery
 
 **Outcome:** Episode published and publicly verified; Steven confirmed receipt at approximately 11:56 a.m. Final episode: 2,844 spoken words, 11 stories, 21 minutes 33 seconds. Recovery production run completed successfully at 11:52:29 a.m.
@@ -94,3 +96,15 @@ Earlier listener reported Pocket Casts did not show episode length until playbac
 - Verification and remaining work:
 
 Related: [development handoff](DEVELOPMENT_HANDOFF.md), [Phase 3 issue #1](https://github.com/alfduck77/GeminiPod/issues/1).
+
+## 2026-12-07, 12:43 p.m. — GP-009: Incorrect Gator Bowl matchup (confirmed)
+
+- Listener report: Steven identified that today's published episode incorrectly paired Missouri with Louisville in the Gator Bowl.
+- Archived script confirms the error: the college football segment says the Dec 30 Gator Bowl is Louisville against Missouri. This is a script-generation/validation issue, not speech rendering.
+- Correct matchups: Louisville vs. Auburn, TaxSlayer Gator Bowl, Dec 30, 2026; Missouri vs. Baylor, Kinder's Texas Bowl, Dec 31, 2026. Both were officially announced Dec 6, before production.
+- Official verification: [Auburn Athletics announcement](https://auburntigers.com/news/2026/12/06/auburn-returns-to-gator-bowl-after-52-years-to-face-louisville), [Missouri Athletics announcement](https://mutigers.com/news/2026/12/06/mizzou-headed-to-houston-for-kinders-texas-bowl-vs-baylor), [SEC bowl assignments](https://www.secsports.com/news/2026/12/2026-27-sec-football-bowl-season-assignments-announced).
+- Source manifest: college story used only CBS Sports source S551, [bowl game rankings](https://www.cbssports.com/college-football/news/college-football-bowl-game-rankings-2026-27-every-postseason-matchup). Original article text could not be independently retrieved during incident review; whether the error originated in the source or the model's interpretation is not established.
+- Confirmed validation gap: `model_pipeline.validate_section` checks citation IDs, numeric literals, length, and dialogue structure, but does not verify team-opponent-event relationships. A cited sentence containing an incorrect matchup can pass those checks.
+- Recommended repair (not yet implemented): ingest official bowl/sports schedules as structured records; cross-check teams, opponents, event name, date, and status as a linked tuple, not isolated words or numbers. Reject or regenerate conflicting turns; omit unverified matchups rather than guess. Add regression fixtures for this exact wrong pairing and the two correct pairings; audit other bowl claims from today's script. Tie into Phase 3 and GP-007 chronology work. Retain existing validation and length requirements.
+- Evidence: [archived script](scripts/2026-12-07.txt), [source manifest](scripts/2026-12-07-sources.json), [successful production run](https://github.com/alfduck77/GeminiPod/actions/runs/47879921558).
+- Status: confirmed/open. No production code changed; published audio not replaced.
