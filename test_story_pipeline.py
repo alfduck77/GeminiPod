@@ -47,3 +47,57 @@ class StoryPipelineTests(unittest.TestCase):
     def test_slot_ids_do_not_collide(self):
         a=source(1,"news")
         self.assertNotEqual(sp.pack_ids([a],0)[0]["id"],sp.pack_ids([a],11)[0]["id"])
+
+    def test_underlength_recovery(self):
+        def item(category,slot,n):
+            return {"category":category,"slot":slot,"words":n,
+                    "lead":{"title":f"topic{slot}","url":f"https://example.org/{slot}"},
+                    "text":"HOST1: "+"word "*n}
+        def assemble(rows):
+            return "\n".join(x["text"] for x in rows)
+        for initial in (2642,2200):
+            with self.subTest(initial=initial):
+                rows=[item(k,i,initial//12) for i,k in enumerate(
+                    k for k,(n,*_) in sp.PLAN.items() for _ in range(n))]
+                rows[0]=item("business",0,rows[0]["words"]+initial%12)
+                saved=[]
+                events=[]
+                sp.repair_short_script(rows,assemble,
+                    lambda old,target:item(old["category"],old["slot"],target),
+                    lambda *args:self.fail("Expansion should suffice"),saved.append,events)
+                self.assertEqual(word_count(assemble(rows)),3200)
+                self.assertTrue(saved)
+                self.assertEqual(events[-1]["words"],3200)
+
+    def test_extra_story_fallback_and_no_unnecessary_repair(self):
+        def item(category,slot,n):
+            return {"category":category,"slot":slot,"words":n,
+                    "lead":{"title":f"topic{slot}","url":f"https://example.org/{slot}"},
+                    "text":"HOST1: "+"word "*n}
+        rows=[item("business",0,2642)]
+        def assemble(rows):
+            return "\n".join(x["text"] for x in rows)
+        saved=[]
+        events=[]
+        sp.repair_short_script(rows,assemble,lambda *args:None,
+            lambda category,slot,items:item(category,slot,300),saved.append,events)
+        self.assertEqual(word_count(assemble(rows)),3242)
+        self.assertEqual([s["slot"] for s in saved],[12,13])
+        sp.repair_short_script(rows,assemble,lambda *args:self.fail("unexpected expansion"),
+            lambda *args:self.fail("unexpected extra"),saved.append,[])
+
+    def test_unavailable_evidence_keeps_hard_floor(self):
+        rows=[{"category":"business","slot":0,"words":250,"text":"HOST1: "+"word "*250}]
+        events=[]
+        sp.repair_short_script(rows,lambda r:r[0]["text"],lambda *args:None,
+            lambda *args:None,lambda *args:self.fail("unexpected save"),events)
+        self.assertFalse(events[-1]["minimum_met"])
+        with self.assertRaises(ValueError):
+            sp.quality_gate(rows[0]["text"],rows)
+
+    def test_expansion_keeps_original_when_evidence_unavailable(self):
+        item={"category":"business","words":250,"sources":[source(1,"news")]}
+        with patch("story_pipeline.research.extract",return_value=source(1,"news")), \
+             patch("story_pipeline.request_story") as request:
+            self.assertIsNone(sp.expand_story(item,300,[],"gemini"))
+            request.assert_not_called()
