@@ -1,0 +1,127 @@
+HOST1: Welcome to the Gemini Daily Briefing for Monday, December 7, 2026. Let's start with the local weather. In Yorkville, Illinois, it is currently 37 degrees Fahrenheit and it feels like 29 degrees Fahrenheit. Current conditions: clear sky. Winds are blowing at 9 miles per hour.
+
+HOST2: Today, expect overcast, with a high of 40 degrees Fahrenheit and a low of 33 degrees Fahrenheit. The chance of precipitation is 0 percent, with winds up to 22 miles per hour. Tomorrow, expect overcast, with a high of 41 degrees Fahrenheit and a low of 32 degrees Fahrenheit. The chance of precipitation is 0 percent, with winds up to 12 miles per hour.
+
+HOST2: Now let's look at the latest developments in business and the financial markets.
+
+HOST1: Near-round-the-clock trading has officially kicked off across five US stock exchanges, including the Nasdaq, NYSE Arca, CBOE EDGX, MEMX, and 24X. Investors are now able to trade shares in major companies 23 hours a day, five days a week. The schedule starts Sundays at 21:00 ET and runs through Fridays at 20:00 ET, pausing for a one-hour daily maintenance window. 
+
+HOST2: The standard US trading session from 09:30 ET to 16:00 ET remains unchanged. The goal of extending the sessions is to let international investors, especially in Asian hubs like Hong Kong, buy and sell US equities during their own business hours. Nasdaq noted that time and geographic boundaries are disappearing in today's economy. 
+
+HOST1: Looking at prior developments, platforms like Robinhood and Charles Schwab already allowed retail clients to trade select US stocks at any hour five days a week. Because of that existing access, these new exchange-level rules will not significantly change how everyday retail traders operate on those specific platforms. 
+
+HOST2: Proponents believe the expansion will bring more money into the market and minimize overall volatility. NYSE president Lynn Martin argued that longer hours meet growing global demand while improving market liquidity. However, experts distinguish reported benefits from potential downsides, emphasizing that off-hours trading carries distinct operational risks. 
+
+HOST1: Those risks include lower liquidity during off hours due to fewer active buyers and sellers, which can make it harder to determine a share's true price. Dan Ives of Yorkville Ives and Co expressed skepticism, warning that the changes will simply add low liquidity and high volatility outside standard hours. 
+
+HOST2: As for next steps and long-term impact, market observers are watching whether trading habits will actually change. Deutsche Bank chief strategist Shoki Omori pointed out that while markets benefit from added liquidity, main market-moving events still take place during core US hours, leaving the shift in investor behavior unclear.
+
+HOST1: Tesla and SpaceX have officially terminated their merger negotiations after failing to agree on a valuation for the combined entity, according to a Securities and Exchange Commission filing on Monday. The special committees of both trillion-dollar companies were negotiating terms, but SpaceX announced it will now focus on executing its stand-alone strategy and mission. 
+
+HOST2: This proposed deal would have been the largest corporate combination in history, bringing together Tesla’s $1.6 trillion market value and SpaceX’s $1.7 trillion valuation. Elon Musk supported the deal on an October earnings call, citing benefits in robotics, chip design, and software, though conflict of interest rules kept him off the negotiating committees. 
+
+HOST1: The breakdown came as a surprise after reports last week suggested a deal could be announced by Christmas. Wall Street reacted swiftly, with Tesla shares plunging 12% in early trading while SpaceX shares remained flat. SpaceX went public back in June at a $1.77 trillion valuation, but its stock has struggled to stay above its $135 IPO price. 
+
+HOST2: Musk’s personal fortune has also felt the pinch, standing at about $865 billion, down from a peak of $1.3 trillion in June. Meanwhile, these merger talks fell apart during broader market tech headwinds, with the Nasdaq 100 down 15% from its October 6 record high amid growing questions around the timeline for AI returns. 
+
+HOST1: SpaceX itself has become a major player in artificial intelligence through its xAI division, building data centers and renting spare capacity to firms like Google and Anthropic. That business drove sharp revenue growth in its most recent quarter, making the company’s stand-alone path crucial as it navigates both tech and defense sector demands. 
+
+HOST2: While the companies cited valuation disagreements, analysts at William Blair & Co noted that broader issues likely played a central role. They highlighted potential friction from Tesla's China exposure, SpaceX's role as a major defense contractor, recent midterm election results, and intensifying scrutiny surrounding Nvidia's relationship with China.
+
+HOST1: Nvidia shares took another hit, falling as much as 7% on Monday following a nearly 8% drop on Friday. The decline came after the chipmaker revealed that its upcoming quarterly financial filing would be delayed due to a scandal surrounding chief executive Jensen Huang. 
+
+HOST2: The delay stems from an SEC notice filed late Friday, where Nvidia stated it could not submit its 10-Q report because of material weaknesses in its internal controls over financial reporting. According to the company, these weaknesses are directly tied to Huang's affair and other policy violations. 
+
+HOST1: How did these control failures come to light within the company? 
+
+HOST2: Nvidia disclosed that senior management failed to set an appropriate tone at the top, and noted Huang's failure to report his affairs as required by the corporate code of conduct. The firm explained that its policies require individuals to self-report relationships that could create actual or apparent conflicts of interest, allowing a Disclosure Committee to evaluate proper disclosure. 
+
+HOST1: Beyond the internal reporting failures, what other regulatory or compliance issues is the company facing right now? 
+
+HOST2: Nvidia stated it is re-evaluating certain shipments of controlled products in Taiwan to ensure compliance with US regulations and laws. Additionally, the firm is investigating a former executive vice president over a relationship with a former sales leader from Super Micro Computer, and reviewing its overall disclosures following Huang's recent testimony in Washington.
+
+HOST1: Tesla and SpaceX have officially ended their merger negotiations after failing to agree on terms, specifically valuation. In filings submitted to the U.S. Securities and Exchange Commission, both companies confirmed they are dissolving the special committees created to explore the tie-up. Following the announcement on Monday, Tesla's stock dropped by 11.8% in early trading.  
+
+HOST2: These discussions began back in October when Elon Musk announced on earnings calls that both firms formed independent committees to evaluate a potential deal. Combining the two companies, each valued at over $1 trillion, would have created one of the largest corporate mergers in history. Musk recused himself from the committees, describing himself as a conflicted party.  
+
+HOST1: Musk had argued that merging made strategic sense to combine their work on artificial intelligence, chips, electric vehicles, rockets, and satellites. However, DA Davidson analysts noted that SpaceX actually initiated the proposal. Because Musk lacks a controlling stake in Tesla, Tesla's committee was empowered to reject the deal terms to focus on its existing business operations.  
+
+HOST2: Financial analysts noted that agreeing on a price was a huge hurdle given both companies' moonshot valuations. Additionally, a merger faced regulatory scrutiny because SpaceX holds sensitive defense contracts with the U.S. Pentagon, while Tesla operates a major manufacturing footprint in China. Tesla shareholders also faced potential dilution of Tesla's larger revenues.  
+
+HOST1: As for next steps, the SEC filings do not completely rule out future talks, and analysts like Dan Ives suggest questions about a revised deal will persist. Analysts point out that Musk's attention remains split between SpaceX and Tesla without a structural fix, meaning governance debates across both corporate boards will continue.
+
+HOST2: Let's turn to the latest developments in United States politics.
+
+HOST1: Congressional investigators are probing a 2020 agreement between Nvidia and Chinese regulators regarding the chipmaker's acquisition of Mellanox, an Israeli networking firm. Nvidia's chief counsel Tim Teter acknowledged to Congress that the deal included a confidential clause promising not to onshore critical technology to the United States.
+
+HOST2: That purchase required approval from China's anti-monopoly regulator because Mellanox did extensive business there. The regulator imposed seven conditions, keeping two clauses confidential, which included the pledge to restrict moving the technology to America.
+
+HOST1: Reported facts show Chinese companies used Mellanox technology to network lower-grade Nvidia chips together, helping boost artificial intelligence projects and bypass export restrictions. For instance, a filing noted Greattown set up a cluster of approximately 1,000 H800 chips linked by this network in May 2024.
+
+HOST2: Lawmakers and analysts argue these arrangements compromise American national security by letting Beijing leverage agreements to restrict technology transfers. Conversely, Nvidia maintains it has consistently complied with all applicable U.S. export regulations.
+
+HOST1: The disclosures emerged following questioning from House Select Committee on China chairman John Moolenaar, who criticized the chipmaker's compliance transparency. Nvidia, the Chinese government, and involved firms did not respond to recent requests for comment regarding these matters.
+
+HOST1: The Supreme Court is hearing oral arguments in a parental rights dispute over Washington state laws governing runaway youth. The core legal question is whether 5 sets of parents and 2 advocacy groups have legal standing to challenge 2023 updates to state notification rules aimed at protecting runaway transgender teenagers.
+
+HOST2: The dispute arose after Washington expanded its traditional 72-hour shelter notification requirements. Historically, shelters could delay notifying parents for compelling reasons like abuse. The 2023 law added seeking protected health services, including gender-affirming care, requiring shelters to notify the state child welfare agency instead, which must attempt parental contact and offer reconciliation services.
+
+HOST1: The parents argue the policy violates their right to direct their children's upbringing and encourages teens to run away over gender identity disagreements. Lower courts, including the 9th Circuit Court of Appeals, dismissed the lawsuit, finding the parents lacked standing because none of their children had brought them within reach of the statutes.
+
+HOST2: Washington officials maintain the alleged harms are speculative, noting that over 3 years, no shelter has reported a runaway minor seeking gender-affirming medical care. They stress the agency only provides referrals, not treatments like hormone therapy. Conversely, the Trump administration supports the parents, arguing the state improperly inserts itself into family relationships.
+
+HOST1: A decision from the Supreme Court is expected by the end of June. If the justices reverse the lower court rulings, the lawsuit will proceed on its merits. Beyond Washington, legal experts note a ruling for the parents could open doors to challenges against youth welfare and healthcare consent rules operating in more than 30 states.
+
+HOST2: Now let's move to the National Football League and the latest football news.
+
+HOST1: The AFC playoff race tightened up significantly after the top-seed favorite Buffalo Bills suffered their second loss of the year. That defeat opened the door for contenders like the Denver Broncos and Kansas City Chiefs to close in on the conference's number one spot.
+
+HOST2: Buffalo's loss came against the Patriots when coordinator Joe Brady opted for a fourth-down quarterback sneak instead of taking points. Josh Allen was stopped at the goal line, marking the second time this season Buffalo has fallen to New England.
+
+HOST1: Meanwhile, the Broncos capitalized on a favorable stretch of their schedule by crushing the Dolphins 41-10. Denver currently holds the number two seed and maintains a tiebreaker over Kansas City based on win percentage against common opponents.
+
+HOST2: The Chiefs are also right in the mix at 1-1 through a tough stretch of their schedule, backed by the NFL's top scoring defense. They held both the Bills and Rams to a combined 23 points in recent weeks.
+
+HOST1: Further down the standings, the Patriots grabbed the number seven seed by sweeping the Bills and holding a tiebreaker over the Browns. Tommy DeVito has stepped in at 2-0 as a starter, though upcoming games against top defenses pose a major test.
+
+HOST1: As we enter Week 14 of the 2026 regular season, just 5 weeks remain and no team has clinched a playoff berth yet. One of the marquee matchups features Green Bay getting points at home, as the Buffalo Bills open as 2.5-point road favorites at Lambeau Field.
+HOST2: That is a notable spot for Green Bay, which holds a 3-2 against-the-spread record at home this season, including a 2-0 mark as home underdogs. Meanwhile, Josh Allen and the Bills have been strong away from home, posting a 4-2 against-the-spread road record and a 3-2 mark as road favorites.
+HOST1: Another key matchup features the Kansas City Chiefs traveling to face the Cincinnati Bengals as slim 1.5-point road favorites. Both clubs are currently inside the playoff picture, making this a potential postseason preview as the overall playoff race begins to crystallize in early December.
+HOST2: Rest could play a big factor in Cincinnati, where Kansas City has a rest advantage after playing on Thursday. The Chiefs are 1-0 against-the-spread with a rest advantage and 2-2 as road favorites, while the Bengals are 3-2 against-the-spread at home and 2-1 when facing a rest disadvantage.
+HOST2: Oddsmakers are adjusting lines across the slate, including the Chicago Bears expanding to 16.5-point road favorites against Miami. With no team having clinched yet, these early Week 14 odds highlight how sportsbooks view potential contenders as the rush toward Super Bowl LXI heats up.
+
+HOST2: Turning to Major League Baseball, let's look at the latest developments.
+
+HOST1: Major League Baseball owners have locked out players during stalled collective bargaining talks centered on a proposed salary cap. To address spending gaps, the league proposed a payroll cap of $258.3 million alongside a spending floor of $180.2 million, claiming it is required for parity. 
+
+HOST2: However, data from 2022 to 2026 shows payroll explained only 17% of the differences in winning percentages, while market size explained just 1%. Across that period, only 6 of MLB's 30 teams missed the postseason entirely, showing competitive balance is already remarkably solid. 
+
+HOST1: The actual divide is financial. Forbes 2026 estimates show the Los Angeles Dodgers leading the league with $850 million in annual revenue, compared to $239 million for the Chicago White Sox. LA averages $334 million yearly in local broadcast revenue, whereas Miami earns under $50 million. 
+
+HOST2: Rather than a salary cap, fixing this gap could come from media revenue sharing. National deals make up just 26% of MLB revenue, but the players union has accepted a proposal to share all local media revenue equally across clubs, offering a clear path toward financial balance. 
+
+HOST1: Moving forward, MLB owners face a choice. Insisting on a hard cap appears aimed at boosting franchise valuations, but players have historically refused one. Continuing to demand a cap risks a major labor battle that could jeopardize or even extinguish the entire 2027 season.
+
+HOST1: Former managers Bruce Bochy and Dusty Baker earned election via the Era Committee, setting up the release of the upcoming BBWAA Hall of Fame ballot featuring former catcher Buster Posey as a notable newcomer.
+
+HOST2: Posey played parts of 12 seasons, hitting 158 home runs with 729 RBIs and 1,500 hits, finishing about 500 hits shy of the 2,000 mark and well short of typical middle-of-the-order counting stats.
+
+HOST1: Despite light counting totals, he secured three World Series titles, a Rookie of the Year award, and a National League MVP while batting.302 with a 129 OPS+ across 1,371 career games.
+
+HOST2: His peak metrics support the case, as his 7-year peak WAR ranks 10th all-time among catchers and sits above the average enshrined Hall of Fame catcher.
+
+HOST1: He also added 10.1 defensive WAR, framing excellence, and a 32.9% caught-stealing rate, while his JAWS metric places him 14th among catchers just below current Hall of Fame averages.
+
+HOST2: Finally, let's turn our attention to college football.
+
+HOST1: College football's 2026-27 postseason schedule is officially set, with CBS Sports ranking all 42 bowl games from December through mid-January. The slate kicks off on Saturday, December 12 with the Celebration Bowl in Atlanta, where MEAC champions South Carolina State take on Prairie View A&M in a rematch of last year's four-overtime game. 
+
+HOST2: This arrives as the final bowl season under its current structure following heated squabbling over College Football Playoff seeding. Beyond the playoff itself, the Gator Bowl on December 30 stands out, pitting Louisville against a Missouri team that became the only program in college football history to beat both Georgia and Alabama on the road in one season. 
+
+HOST1: How did some of these other matchups take shape? In the Citrus Bowl on December 18, Alabama specifically asked the SEC to move them to a pre-Christmas game after missing the playoff, a request the league granted. Meanwhile, the Alamo Bowl on December 23 features Oregon State battling a rising Stanford squad under Tavita Pritchard. 
+
+HOST2: Factual reporting shows intrigued viewers can expect major roster shifts, such as UCLA meeting SMU in the Sun Bowl after a 10-0 start under coach Bob Chesney. From an analytical perspective, commentators emphasize that transfer portal decisions and coaching shifts will heavily shape game quality, making shell rosters surprisingly captivating for holiday purists. 
+
+HOST1: What are the next steps as the calendar turns? The postseason moves into the College Football Playoff quarterfinals on New Year's Day, highlighted by Wake Forest making its first-ever Rose Bowl appearance. The entire 42-game bowl marathon will finally wrap up with the national championship game on January 14 or 15, 2027.
+
+HOST2: That's our Gemini Daily Briefing. Thanks for listening.

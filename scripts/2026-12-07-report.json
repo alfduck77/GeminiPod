@@ -1,0 +1,398 @@
+{
+  "date": "2026-12-07",
+  "pipeline_version": "story-v1",
+  "provider": "gemini",
+  "sections": {
+    "politics": [
+      {
+        "status": "no_validated_story",
+        "slot": 6
+      },
+      {
+        "title": "Inside Nvidia's \"secret agreement\" with Beijing",
+        "words": 206,
+        "restored": true,
+        "research_body_words": 1469,
+        "source_ids": [
+          "S201"
+        ]
+      },
+      {
+        "title": "Listen Live: Supreme Court arguments on laws for runaway youth",
+        "words": 277,
+        "restored": true,
+        "research_body_words": 1707,
+        "source_ids": [
+          "S251"
+        ]
+      }
+    ],
+    "business": [
+      {
+        "title": "New 23-hour-a-day Wall Street trading kicks off",
+        "words": 307,
+        "restored": true,
+        "research_body_words": 524,
+        "source_ids": [
+          "S001"
+        ]
+      },
+      {
+        "title": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
+        "words": 320,
+        "restored": true,
+        "research_body_words": 567,
+        "source_ids": [
+          "S051"
+        ]
+      },
+      {
+        "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+        "words": 230,
+        "restored": true,
+        "research_body_words": 438,
+        "source_ids": [
+          "S101"
+        ]
+      },
+      {
+        "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+        "words": 271,
+        "restored": true,
+        "research_body_words": 819,
+        "source_ids": [
+          "S151",
+          "S152"
+        ]
+      }
+    ],
+    "nfl": [
+      {
+        "title": "NFL playoff picture, standings: Broncos, Chiefs inch closer to AFC's No. 1 seed as Bills give ground",
+        "words": 212,
+        "restored": false,
+        "research_body_words": 1948,
+        "source_ids": [
+          "S351"
+        ]
+      },
+      {
+        "title": "NFL Week 14 early odds: Packers home underdogs vs. Bills, Chiefs favored at Bengals",
+        "words": 243,
+        "restored": true,
+        "research_body_words": 1320,
+        "source_ids": [
+          "S401"
+        ]
+      }
+    ],
+    "mlb": [
+      {
+        "title": "Salary cap or die? There's another solution to fix MLB's parity problem that doesn't really exist anyway",
+        "words": 225,
+        "restored": true,
+        "research_body_words": 2215,
+        "source_ids": [
+          "S451"
+        ]
+      },
+      {
+        "title": "Buster Posey's Hall of Fame case: Ballot newcomer had the peak, if not the counting stats",
+        "words": 159,
+        "restored": true,
+        "research_body_words": 1396,
+        "source_ids": [
+          "S501"
+        ]
+      }
+    ],
+    "college": [
+      {
+        "title": "Ranking all 42 college football bowl games for 2026-27: CFP matchups shine along with Gator, Alamo, more",
+        "words": 271,
+        "restored": true,
+        "research_body_words": 2824,
+        "source_ids": [
+          "S551"
+        ]
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "category": "politics",
+      "story": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1345,
+      "output_tokens": 272,
+      "thinking_tokens": null,
+      "total_tokens": 1617,
+      "rejected_turns": [],
+      "words": 181,
+      "errors": [
+        "Word count 181; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 9.9
+    },
+    {
+      "category": "politics",
+      "story": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 62.53
+    },
+    {
+      "category": "politics",
+      "story": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
+      "model": "gemini-3.6-flash",
+      "target": 267,
+      "minimum": 205,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 62.16
+    },
+    {
+      "category": "politics",
+      "story": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1631,
+      "output_tokens": 316,
+      "thinking_tokens": null,
+      "total_tokens": 1947,
+      "rejected_turns": [],
+      "words": 201,
+      "errors": [
+        "Word count 201; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 1.38
+    },
+    {
+      "category": "nfl",
+      "story": "NFL playoff picture, standings: Broncos, Chiefs inch closer to AFC's No. 1 seed as Bills give ground",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2906,
+      "output_tokens": 312,
+      "thinking_tokens": null,
+      "total_tokens": 3218,
+      "words": 212,
+      "errors": [],
+      "status": "validated",
+      "seconds": 9.97
+    },
+    {
+      "category": "nfl",
+      "story": "NFL playoff picture, standings: Broncos, Chiefs inch closer to AFC's No. 1 seed as Bills give ground",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 3.77
+    },
+    {
+      "category": "nfl",
+      "story": "NFL playoff picture, standings: Broncos, Chiefs inch closer to AFC's No. 1 seed as Bills give ground",
+      "model": "gemini-3.6-flash",
+      "target": 250,
+      "minimum": 190,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 62.26
+    },
+    {
+      "category": "nfl",
+      "story": "NFL playoff picture, standings: Broncos, Chiefs inch closer to AFC's No. 1 seed as Bills give ground",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3233,
+      "output_tokens": 271,
+      "thinking_tokens": null,
+      "total_tokens": 3504,
+      "rejected_turns": [],
+      "words": 185,
+      "errors": [
+        "Word count 185; required 190-320"
+      ],
+      "status": "rejected",
+      "seconds": 7.67
+    }
+  ],
+  "research": [
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 18
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 3
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 54,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 6,
+      "body_words": 5559,
+      "extraction_status": {
+        "extracted": 6,
+        "empty_article": 3,
+        "error": 13,
+        "summary_only": 20
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 19694,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "politics",
+      "story": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
+      "stage": "targeted_direct_search",
+      "query": "White House uses settlement",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
+      "source_count": 1,
+      "article_words": 728,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "story": "NFL playoff picture, standings: Broncos, Chiefs inch closer to AFC's No. 1 seed as Bills give ground",
+      "stage": "targeted_direct_search",
+      "query": "NFL playoff picture standings",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "NFL playoff picture, standings: Broncos, Chiefs inch closer to AFC's No. 1 seed as Bills give ground",
+      "source_count": 1,
+      "article_words": 1948,
+      "status": "ready"
+    }
+  ],
+  "draft_validated": true,
+  "length_recovery": [],
+  "spoken_words": 2844,
+  "story_count": 11,
+  "target_words": [
+    3100,
+    3500
+  ],
+  "target_center": 3200,
+  "target_met": false,
+  "script_sha256": "a9cd081edb073a64b94c6d9d8e0acc1c118d8fc74a89ad4610f9b5d9bcadbd8e",
+  "draft_seconds": 238.98,
+  "audio_seconds": 1293.47,
+  "audio_bytes": 20696876,
+  "audio_sha256": "466864ff0088ce519c2e88cecac6f27d3f080c7103049fd0b894b3f33009b0c8",
+  "render_seconds": 662.6,
+  "audio_validated": true
+}

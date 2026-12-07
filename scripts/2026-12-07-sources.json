@@ -1,0 +1,326 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "New 23-hour-a-day Wall Street trading kicks off",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-07T11:56:44+00:00",
+      "age_hours": 5.07,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.today.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "0146d73ea51c048403ae282b8b2e98f7618d8ed5d982f6d14f34b8568984576d"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
+      "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248",
+      "publisher": "www.nbcnews.com",
+      "published": "2026-12-07T12:03:13+00:00",
+      "age_hours": 4.96,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "46157ade5d1af093acec780dee773d34e095b790c70e6902dc2730f1e0a1d727"
+    },
+    {
+      "id": "S101",
+      "category": "business",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-07T16:46:39+00:00",
+      "age_hours": 0.24,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "7a4d2ea4dd982d43251a7e3a70489496089e4be6aad2c7febfca3bd4950786ed"
+    },
+    {
+      "id": "S151",
+      "category": "business",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-07T14:50:45+00:00",
+      "age_hours": 2.17,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "a6583cb402dfa36fe9be5e33db2a1c9a1b8eb510a72277982591f52169bdb41c"
+    },
+    {
+      "id": "S152",
+      "category": "business",
+      "title": "Tesla and SpaceX call off a merger — at least for now",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+      "publisher": "www.npr.org",
+      "published": "2026-12-07T15:38:23+00:00",
+      "age_hours": 1.38,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "f265f2a05f20dcc6a8f3ec79226cdb20c1ddc3ce5e7b65bd65a5d883068b2d7c"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "Inside Nvidia's \"secret agreement\" with Beijing",
+      "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-07T16:22:19+00:00",
+      "age_hours": 0.64,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "46c11edc08b5d92a0a03c655881e7fe473c1fe09af34613244b36f2ddad831fd"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "Listen Live: Supreme Court arguments on laws for runaway youth",
+      "url": "https://www.cbsnews.com/news/parental-rights-dispute-supreme-court-washington-transgender-teenagers-runaway",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-07T15:19:09+00:00",
+      "age_hours": 1.7,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "e05fd9d8ad674a058d724c517c846317054316d5e3fd41e19dd4c429bc808a75"
+    },
+    {
+      "id": "S351",
+      "category": "nfl",
+      "title": "NFL playoff picture, standings: Broncos, Chiefs inch closer to AFC's No. 1 seed as Bills give ground",
+      "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-07T12:45:58+00:00",
+      "age_hours": 4.85,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "bf37c3a916d0760fb4af48116f2b564f8bd8704a5de84f8645d65e9d8d0086e8"
+    },
+    {
+      "id": "S401",
+      "category": "nfl",
+      "title": "NFL Week 14 early odds: Packers home underdogs vs. Bills, Chiefs favored at Bengals",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-early-odds-packers-bills-chiefs-bengals-2026",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-07T12:16:05+00:00",
+      "age_hours": 4.75,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "23ae004b211afdeb74a47a80c498d952d48e75d1b39a888078d0a0b8d2b219ce"
+    },
+    {
+      "id": "S451",
+      "category": "mlb",
+      "title": "Salary cap or die? There's another solution to fix MLB's parity problem that doesn't really exist anyway",
+      "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-salary-cap-local-revenue-sharing-parity",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-07T16:02:55+00:00",
+      "age_hours": 0.97,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "cc3fe0d65276019499b0ad3acc9111e4d748c8871d31439bc63d09e0ffe8397b"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "Buster Posey's Hall of Fame case: Ballot newcomer had the peak, if not the counting stats",
+      "url": "https://www.cbssports.com/mlb/news/buster-posey-baseball-hall-of-fame-case",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-07T14:01:07+00:00",
+      "age_hours": 3.0,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "8a5f2a04812c7a87d389ee70331a54cf84b476215ce0ef863cae98fad28f5e28"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "Ranking all 42 college football bowl games for 2026-27: CFP matchups shine along with Gator, Alamo, more",
+      "url": "https://www.cbssports.com/college-football/news/college-football-bowl-game-rankings-2026-27-every-postseason-matchup",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-07T15:54:50+00:00",
+      "age_hours": 1.1,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "5d10ffd5d8c9c1642115009b2a062f04ba9f8d2da21f154dbcb94835bacee547"
+    }
+  ],
+  "research": [
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 18
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 3
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 54,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 6,
+      "body_words": 5559,
+      "extraction_status": {
+        "extracted": 6,
+        "empty_article": 3,
+        "error": 13,
+        "summary_only": 20
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 19694,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "politics",
+      "story": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
+      "stage": "targeted_direct_search",
+      "query": "White House uses settlement",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
+      "source_count": 1,
+      "article_words": 728,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "story": "NFL playoff picture, standings: Broncos, Chiefs inch closer to AFC's No. 1 seed as Bills give ground",
+      "stage": "targeted_direct_search",
+      "query": "NFL playoff picture standings",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "NFL playoff picture, standings: Broncos, Chiefs inch closer to AFC's No. 1 seed as Bills give ground",
+      "source_count": 1,
+      "article_words": 1948,
+      "status": "ready"
+    }
+  ]
+}
