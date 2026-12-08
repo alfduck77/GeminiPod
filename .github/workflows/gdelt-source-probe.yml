@@ -14,6 +14,7 @@ jobs:
         run: |
           import hashlib
           import io
+          import re
           import json
           import time
           import urllib.request
@@ -80,12 +81,25 @@ jobs:
                   try:
                       parser = Article()
                       parser.feed(get(url).decode("utf8", errors="replace"))
-                      samples.append({"title": item.findtext("title"), "date": item.findtext("pubDate"), "article_paragraph_words": parser.words})
+                      feed_body = item.findtext("{http://purl.org/rss/1.0/modules/content/}encoded", "")
+                          samples.append({"feed_body_words": len(re.sub("<[^>]*>", " ", feed_body).split()), "title": item.findtext("title"), "date": item.findtext("pubDate"), "article_paragraph_words": parser.words})
                   except Exception as exc:
                       samples.append({"error": str(exc)})
               return {"feed_items": len(items), "sample": samples}
           
-          for name, probe in [("DOC search", search), ("GKG bulk", bulk), ("KFF direct RSS", kff)]:
+          def fixed(url):
+              data = get(url)
+              with zipfile.ZipFile(io.BytesIO(data)) as archive:
+                  urls = {row.decode(errors="replace").split("\t")[4] for row in archive.open(archive.namelist()[0])}
+              return {"urls": len(urls), "compressed_bytes": len(data)}
+          
+          for name, probe in [
+              ("HTTPS manifest", lambda: get("https://data.gdeltproject.org/gdeltv2/lastupdate.txt").decode()),
+              ("HTTP manifest", lambda: get("http://data.gdeltproject.org/gdeltv2/lastupdate.txt").decode()),
+              ("HTTPS fixed GKG", lambda: fixed("https://data.gdeltproject.org/gdeltv2/20261208110000.gkg.csv.zip")),
+              ("HTTP fixed GKG", lambda: fixed("http://data.gdeltproject.org/gdeltv2/20261208110000.gkg.csv.zip")),
+              ("KFF direct RSS", kff),
+          ]:
               start = time.monotonic()
               try:
                   result = probe()
