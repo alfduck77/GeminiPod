@@ -1,0 +1,94 @@
+name: GDELT and publisher discovery probe
+on:
+  push:
+    branches: ['research/gdelt-source-probe-2026-12-08']
+    paths: ['.github/workflows/gdelt-source-probe.yml']
+permissions: {}
+jobs:
+  discovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Compare live discovery routes
+        shell: python
+        run: |
+          import hashlib
+          import io
+          import json
+          import time
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          import zipfile
+          from html.parser import HTMLParser
+          from urllib.parse import urlsplit
+          
+          def get(url):
+              req = urllib.request.Request(url, headers={"User-Agent": "PodcastDiscoveryResearch/1.0"})
+              with urllib.request.urlopen(req, timeout=20) as response:
+                  data = response.read(25_000_001)
+              if len(data) > 25_000_000:
+                  raise ValueError("response exceeds probe limit")
+              return data
+          
+          def search():
+              url = "https://api.gdeltproject.org/api/v2/doc/doc?query=%22public%20health%22%20sourcelang%3Aenglish&mode=artlist&format=json&maxrecords=10&timespan=24h"
+              articles = json.loads(get(url))["articles"]
+              return {"urls": len(articles)}
+          
+          def bulk():
+              manifest = get("https://data.gdeltproject.org/gdeltv2/lastupdate.txt").decode().splitlines()
+              size, checksum, url = next(line.split() for line in manifest if line.endswith(".gkg.csv.zip"))
+              if not url.startswith(("http://data.gdeltproject.org/gdeltv2/", "https://data.gdeltproject.org/gdeltv2/")):
+                  raise ValueError("unexpected manifest URL")
+              data = get(url.replace("http://", "https://", 1))
+              if len(data) != int(size) or hashlib.md5(data).hexdigest() != checksum:
+                  raise ValueError("incomplete file")
+              with zipfile.ZipFile(io.BytesIO(data)) as archive:
+                  rows = [line.decode("utf8", errors="replace").split("\t") for line in archive.open(archive.namelist()[0])]
+              urls = {row[4] for row in rows}
+              health = {row[4] for row in rows if "HEALTH" in row[7]}
+              return {"batch": url.split("/")[-1], "urls": len(urls), "hosts": len({urlsplit(u).hostname for u in urls}), "health_tag_urls": len(health), "health_tag_hosts": len({urlsplit(u).hostname for u in health})}
+          
+          class Article(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.in_article = False
+                  self.paragraph = None
+                  self.words = 0
+              def handle_starttag(self, tag, attrs):
+                  if tag == "article":
+                      self.in_article = True
+                  if tag == "p" and self.in_article:
+                      self.paragraph = []
+              def handle_data(self, data):
+                  if self.paragraph is not None:
+                      self.paragraph.append(data)
+              def handle_endtag(self, tag):
+                  if tag == "p" and self.paragraph is not None:
+                      self.words += len(" ".join(self.paragraph).split())
+                      self.paragraph = None
+                  if tag == "article":
+                      self.in_article = False
+          
+          def kff():
+              items = ET.fromstring(get("https://kffhealthnews.org/feed/")).findall(".//item")
+              samples = []
+              for item in items[:3]:
+                  url = item.findtext("link")
+                  if urlsplit(url).hostname != "kffhealthnews.org":
+                      continue
+                  try:
+                      parser = Article()
+                      parser.feed(get(url).decode("utf8", errors="replace"))
+                      samples.append({"title": item.findtext("title"), "date": item.findtext("pubDate"), "article_paragraph_words": parser.words})
+                  except Exception as exc:
+                      samples.append({"error": str(exc)})
+              return {"feed_items": len(items), "sample": samples}
+          
+          for name, probe in [("DOC search", search), ("GKG bulk", bulk), ("KFF direct RSS", kff)]:
+              start = time.monotonic()
+              try:
+                  result = probe()
+              except Exception as exc:
+                  result = {"error": str(exc)}
+              print("PROBE_RESULT", name, json.dumps(result), "seconds", round(time.monotonic() - start, 1), flush=True)
