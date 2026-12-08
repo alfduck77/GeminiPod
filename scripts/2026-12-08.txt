@@ -1,0 +1,147 @@
+HOST1: Welcome to the Gemini Daily Briefing for Tuesday, December 8, 2026. Let's start with the local weather. In Yorkville, Illinois, it is currently 32 degrees Fahrenheit and it feels like 25 degrees Fahrenheit. Current conditions: clear sky. Winds are blowing at 8 miles per hour.
+
+HOST2: Today, expect overcast, with a high of 44 degrees Fahrenheit and a low of 32 degrees Fahrenheit. The chance of precipitation is 0 percent, with winds up to 12 miles per hour. Tomorrow, expect fog, with a high of 41 degrees Fahrenheit and a low of 32 degrees Fahrenheit. The chance of precipitation is 2 percent, with winds up to 10 miles per hour.
+
+HOST2: Now let's look at the latest developments in business and the financial markets.
+
+HOST1: A newly released transcript from a closed-door congressional hearing reveals that Nvidia's top lawyer, Tim Teter, only learned of CEO Jensen Huang's affair with an alleged Chinese spy when media reports surfaced. Teter testified that he was driving to a meeting when Huang acknowledged the relationship during a communication, leaving Teter feeling not good.
+
+HOST2: The woman at the center of the controversy, Alice Huang, was an executive at Singapore-based Megaspeed. Megaspeed bought billions of dollars worth of Nvidia's most advanced computer chips, but is now suspected of illegally diverting them to China in violation of US export laws. Alice Huang is also suspected of sharing intelligence with Beijing.
+
+HOST1: Teter's testimony directly contradicted Huang's earlier statements regarding security protocols. While Nvidia trains employees traveling to China to use temporary loaner devices, Huang admitted to bringing his personal devices and leaving them unmonitored around Alice Huang. Teter expressed surprise at this, noting that company engineers are typically far more cautious when visiting China.
+
+HOST2: Teter also shed light on how Nvidia handled Megaspeed, revealing that 2 internal teams vetted the customer in 2023 without inspecting financial records, despite Megaspeed showing no revenue. Teter eventually placed Megaspeed and its Malaysian subsidiary, Speedmatrix, on Nvidia's internal block list in October 2025 after a full facility inspection was blocked.
+
+HOST1: That timeline sharply contrasts with Huang's testimony, where the CEO claimed he could not recall basic details about why or when Megaspeed was blocked. Analysts point out that these developments and associated delays in financial filings have added regulatory pressure, weighing on Nvidia's shares as lawmakers prepare for further congressional scrutiny.
+
+HOST1: Starting Wednesday, 26 May, children under 16 in the UK will be barred from accessing social media accounts. The government estimates approximately 200 services fall under this new mandate, including major platforms like YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twitch, Pinterest, and Threads. Tech companies must determine their own compliance by the end of April.
+
+HOST2: The criteria for inclusion are specific: platforms with over one million monthly active users that feature infinite scrolling or user-generated content uploads are in scope. However, gaming platforms, music and podcast streamers, news publishers, and e-commerce sites like Spotify or Vinted are exempt. Messaging apps such as WhatsApp and Signal are also excluded from these specific restrictions.
+
+HOST1: This policy, first announced in June, aims to hold tech companies accountable for the safety of children online. Prime Minister Andy Burnham stated that firms should not shape children's lives without accepting responsibility. While the government is setting these rules, they have placed the onus on companies to implement "highly effective" age verification, such as face estimation or banking checks.
+
+HOST2: Enforcement will fall to the regulator Ofcom, which is receiving £20m in additional funding. Non-compliant companies face penalties mirroring the Online Safety Act, including fines up to £18m or 10% of global revenue, and the potential for a total site block in the UK. Importantly, parents and children will not face criminal penalties for non-compliance.
+
+HOST1: Analysts remain divided on the execution. While Ofcom’s chief executive, Dame Melanie Dawes, has promised clear guidance for industry, critics like Andy Burrows of the Molly Rose Foundation question if the regulator has the capacity for effective enforcement. Meanwhile, legal experts warn that restrictions must be proportionate to avoid infringing on digital literacy and freedom of expression.
+
+HOST2: Looking ahead, the government plans to announce further measures next year, potentially including overnight curfews for 16 and 17-year-olds and age gates for gaming platform messaging. Tech companies are also expected to remain vigilant against users attempting to bypass these restrictions using VPNs, as the government maintains that device-level verification does not absolve platforms of their legal duties.
+
+HOST1: Nvidia’s top lawyer, Tim Teter, recently faced hours of closed-door questioning from House lawmakers regarding CEO Jensen Huang’s security practices. During the testimony, Teter admitted he could not explain why Huang chose to bring personal devices to China, noting that other employees typically use loaner devices to mitigate risks.
+
+HOST2: The hearing also addressed a significant security concern involving Alice Huang, a woman identified by U.S. intelligence as a Chinese asset. Teter confirmed that Jensen Huang had a romantic relationship with her from late 2024 to early 2026. Teter stated he learned of the affair through media reports, after which the CEO acknowledged it.
+
+HOST1: Lawmakers pressed Teter on whether the CEO was targeted by intelligence operations. While Teter said he did not know if Huang was targeted, he characterized the affair as an internal security issue, stating that any employee with access to sensitive Nvidia information who maintains such ties should stop immediately.
+
+HOST2: The committee also scrutinized Megaspeed, a Singapore-based firm accused of diverting Nvidia chips to China. Teter admitted he did not perform due diligence on Megaspeed before they became a customer. He only moved to block the firm internally after media reports raised questions about their business practices and the company’s connection to Alice Huang.
+
+HOST1: Teter further testified about an unusual financial arrangement where Nvidia pays the Trump administration a 25% fee on chip sales allowed into China. Teter recounted warning the White House that such a deal lacked statutory backing or export fee authority, yet the administration proceeded with the percentage after discussions between Huang and the president.
+
+HOST2: These revelations highlight potential gaps in Nvidia’s counterintelligence oversight. Teter noted that beyond basic HR training, the company lacked specific protocols for these risks. As the board continues its probe into the CEO’s conduct, the company faces ongoing pressure regarding its export compliance and its unique, high-stakes financial relationship with the current administration.
+
+HOST1: Major US stock exchanges, including NASDAQ and the New York Stock Exchange, launched new extended trading hours known as 23/5 trading. Regular trading previously ran from 9:30 a.m. to 4 p.m. Eastern time, Monday through Friday, but stocks are now available for trading 23 hours each day of the business week.
+
+HOST2: Finance experts note that this shift was driven by demand from overseas participants, such as Asian traders facing difficult time zones like 2:00 a.m. in Korea, alongside competition from round-the-clock markets like crypto. While limited after-hours trading previously existed with very low volume, exchanges are now pushing into near-round-the-clock weekday operations.
+
+HOST1: The Securities and Exchange Commission approved the move under explicit regulatory rules. Unlike opaque historical after-hours conditions, all trades and quotes will be made public, and automatic trading halts will trigger if prices move beyond specified bands.
+
+HOST2: Analysts point out that removing overnight closures eliminates a vital cooling-off period used by traders to digest financial news and perform technical updates. It also introduces operational pressures for the human personnel who manage backroom compliance, maintenance, and trade settlement.
+
+HOST1: Observers analyze that the impact depends entirely on the investor. Well-informed participants and overseas investors may benefit, whereas passive investors who ignore market developments risk being caught unawares by overnight breaking news.
+
+HOST2: Industry professionals emphasize that proper portfolio management and hedging can mitigate these risks. Next steps involve widespread investor education to ensure market participants understand the new guardrails and trading bands established by regulators.
+
+HOST2: Let's turn to the latest developments in United States politics.
+
+HOST1: A federal jury returned guilty verdicts against two Cleveland Guardians pitchers for rigging pitches between 2023 and 2025. Three-time All-Star closer Emmanuel Clase was found guilty on all charges, while teammate Luis Ortiz was convicted of money laundering and acquitted on other counts. Prosecutors stated this marks the first time MLB players have been convicted of sports betting crimes.
+
+HOST2: The federal case focused on prop bets allowing wagers on individual player performances, such as whether a specific pitch was a ball or strike. Officials charged Clase, 28, and Ortiz, 27, in November 2025 in the Eastern District of New York with wire fraud conspiracy, bribery to influence sports contests, and money laundering conspiracy.
+
+HOST1: The scheme arose after sportsbooks and integrity monitors flagged suspicious bets on pitches thrown by the pair. MLB placed both players on non-disciplinary leave without pay in July 2025 before formal charges were announced. Prosecutors alleged the pitchers agreed in advance to throw specific pitches in exchange for kickbacks.
+
+HOST2: According to the superseding indictment, bettors made over $450,000 on fixed pitches over the two-year period, with text messages using code words like chickens or roosters to hide discussions. The trial lasted about a month, and defense attorneys argued during closing arguments that the government failed to prove the players guaranteed success.
+
+HOST1: This case follows other recent sports betting scandals, including the guilty plea by the former interpreter for Dodgers star Shohei Ohtani regarding illegal sports betting debts. Additionally, the Justice Department charged dozens of individuals in October 2025, including basketball players and a coach, in connection with another sports betting scheme.
+
+HOST2: Regarding next steps, no sentencing date was provided by a spokesperson for the Eastern District of New York. Meanwhile, MLB stated it reported the matter to federal law enforcement and enacted new restrictions on prop bets to protect the game's integrity.
+
+HOST1: US Defence Secretary Pete Hegseth has drafted a directive that would halt American military support to Ukraine and begin withdrawing troops from European nations if the federal government shuts down. The measure is intended to pressure lawmakers to reach a budget agreement before government funding runs out on the 11 December deadline. 
+
+HOST2: The draft memo directs the US European Command, which covers about 50 countries and territories, to suspend all activities supporting Ukraine and start redeploying certain troops. While the document does not specify how many service members would move, the US currently maintains roughly 80,000 to 100,000 military personnel across Europe. 
+
+HOST1: This directive follows threats from President Donald Trump on Truth Social, where he warned that a shutdown would force troop movements from Europe, Asia, and Africa, while ending foreign assistance. Although Republicans control both congressional chambers, they still need Democratic votes to pass a funding bill before Democrats take control in January. 
+
+HOST2: Historically, active-duty military personnel remain on duty during federal shutdowns as essential workers, though their pay can be delayed. Trump previously led the country through the 3 longest shutdowns in US history, including a 43-day lapse last year, and this potential shutdown comes right before the busy holiday travel season. 
+
+HOST1: While the president possesses authority to direct troop withdrawals, it remains unclear whether these redeployments might violate existing bilateral agreements or impact NATO commitments. The Trump administration has consistently pushed European allies to shoulder more defense burdens under its proposed NATO 3.0 vision. 
+
+HOST2: With federal government funding running until Friday, unapproved spending would temporarily shut down almost all federal agencies, including airport security and aviation administration. As the 11 December deadline approaches, Congress faces intense pressure to pass a funding bill to avoid leaving federal employees without pay over the holidays.
+
+HOST1: Two House committees recently released a 183-page transcript from an hourslong interview with Nvidia general counsel Tim Teter. The session focused on the company’s oversight of Megaspeed, a Singapore-based cloud firm suspected of diverting advanced chips to China in violation of U.S. export controls. Lawmakers stated the testimony left them with significant concerns.
+
+HOST2: A key point of contention involves the timing of internal actions. Teter testified he informed CEO Jensen Huang "right away" when Megaspeed was placed on an internal no-sell list in 2025. However, Huang previously told lawmakers he did not learn about that specific restriction until much later, highlighting a potential disconnect in company leadership.
+
+HOST1: The scrutiny stems from broader questions regarding Nvidia’s due diligence. Teter admitted he was unfamiliar with Megaspeed when it became a cloud partner in 2023. He only became aware of executive Alice Huang—who had a personal relationship with Jensen Huang—after Singaporean authorities questioned her in 2025, prompting Teter to contact the U.S. Commerce Department.
+
+HOST2: Teter also disclosed details regarding Nvidia’s 2020 acquisition of Mellanox. He confirmed a confidential clause required maintaining Mellanox staffing in Israel, which China demanded to prevent the onshoring of critical networking technology to the United States. House members criticized this as a secret agreement that prioritized Chinese regulatory approval over U.S. interests.
+
+HOST1: While Teter defended Nvidia’s compliance efforts, lawmakers expressed frustration with the CEO’s own testimony, noting Huang frequently claimed he could not recall key details. The committees are now investigating whether Nvidia’s leadership took improper actions to benefit Alice Huang or if the company’s export control systems were fundamentally compromised.
+
+HOST2: Now let's move to the National Football League and the latest football news.
+
+HOST1: The Seattle Seahawks closed out Week 13 with a decisive victory over the Dallas Cowboys, creating a complex three-team tie for the final NFC wild card spot. Despite the win, Seattle remains on the outside looking in at the playoff bracket due to tiebreaker disadvantages against the Green Bay Packers and Los Angeles Rams.
+
+HOST2: It is a crowded field, but Seattle’s 7-5 record keeps them firmly in the hunt. They have a clear path to improve their standing, as they are scheduled to face the Rams twice during the final three weeks of the regular season, which will be critical for settling those tiebreaker scenarios.
+
+HOST1: Meanwhile, the AFC playoff picture shifted significantly after the Buffalo Bills suffered their second loss of the season against the New England Patriots. This defeat was particularly costly, as it allowed other top contenders to gain ground in the race for the conference’s coveted No. 1 seed and the associated first-round bye.
+
+HOST2: The Denver Broncos took full advantage of the situation by routing the Miami Dolphins 41-10. This win keeps Denver in the No. 2 spot, and they currently hold a vital tiebreaker over the Kansas City Chiefs based on their superior win percentage against common opponents, keeping both teams within striking distance of the top.
+
+HOST1: Both the Broncos and Chiefs are now positioned right on the doorstep of that top seed. With the regular season entering its final stretch, the margins remain incredibly slim, and the outcome of these remaining games will determine which team earns the advantage of a week off during the postseason.
+
+HOST1: Washington Commanders quarterback Jayden Daniels is aiming to suit up in Week 14 against the Houston Texans after medical tests revealed no structural ankle damage. Head coach Dan Quinn confirmed that a subsequent MRI came back clean following initial X-rays that showed no fractures, after Daniels left Sunday's loss to the Tennessee Titans.
+
+HOST2: The injury occurred on Washington's second play from scrimmage when Daniels appeared to get stepped on or clipped by left tackle Brandon Coleman during a pass attempt. Although he initially stayed in for one more play, he was clearly in pain, hobbled off to take a knee on the sideline, visited the medical tent, and was eventually carted off before being ruled out.
+
+HOST1: Backup quarterback Marcus Mariota finished out the contest, but Washington ultimately fell 27-20 to Tennessee. That disappointing defeat snapped the Commanders' three-game win streak, dropped their record to 5-6-1, and left them trailing the Giants by two games while sitting on the edge of the NFC playoff picture.
+
+HOST2: This latest scare highlights ongoing durability questions for Daniels, who has dealt with multiple health setbacks since his rookie campaign. He appeared in just 7 games last year due to knee, hamstring, and elbow injuries, and he already missed 2 games earlier this season after dislocating his elbow.
+
+HOST1: Despite previously playing through an arm brace, Daniels has now avoided a major long-term absence regarding his ankle. Coach Quinn stated that the operational plan for this week is to have Daniels practice and prepare to play against Houston, which remains crucial as Washington fights to keep its postseason hopes alive.
+
+HOST2: Turning to Major League Baseball, let's look at the latest developments.
+
+HOST1: MLB beat reporters recently ranked the top five catchers in Royals history based on their career performance with the club. Salvador Perez takes the top spot, a selection that reflects his status as a franchise icon who has spent his entire career in Kansas City since debuting in 2011.
+
+HOST2: Perez’s resume is extensive, featuring nine All-Star selections, five Gold Gloves, and five Silver Sluggers. He was the 2015 World Series MVP and, as of 2026, holds the franchise record for career home runs with 324. He remains under contract through 2027, continuing his role as the team’s primary backstop.
+
+HOST1: Darrell Porter ranks second, having played for the Royals from 1977 to 1980. He earned three All-Star nods during his tenure and led all of MLB in 1979 by drawing 121 walks and hitting 13 sacrifice flies, serving as a key contributor during the team's 1980 World Series run.
+
+HOST2: John Wathan, known as "Duke," sits at number three. He brought unique speed to the position, stealing 80 bases as a catcher. His standout 1980 season included a.305 batting average and 17 stolen bases, cementing his legacy as a vital component of the team’s rise to prominence.
+
+HOST1: Mike Macfarlane and Jim Sundberg round out the top five. Macfarlane was noted for his toughness, recording 78 hit-by-pitches, while Sundberg provided defensive stability during his two-year stint, notably contributing to the 1985 championship team with a strong performance in the ALCS victory over the Toronto Blue Jays.
+
+HOST1: A federal jury in New York has convicted Cleveland Guardians pitcher Emmanuel Clase on all four counts in a pitch-rigging scheme, including wire fraud and bribery conspiracy. Teammate Luis Ortiz was cleared of three counts but found guilty of money laundering conspiracy.
+
+HOST2: Prosecutors alleged Clase rigged 18 pitches over three seasons, while Ortiz rigged two in 2025, helping gamblers win at least $400,000. Although defense lawyers pointed to millions in career earnings, bank records revealed heavy debts, with Clase having under $4,000 and Ortiz holding between $32,000 and $36,000.
+
+HOST1: Both pitchers have been on leave since July 2025 prior to their November 2025 federal indictments. While Major League Baseball previously issued gambling bans to players like Tucupita Marcano in 2024, Clase and Ortiz are the first MLB players ever convicted of sports betting crimes.
+
+HOST2: Across 12 days of trial testimony, federal prosecutors presented text messages showing Clase threatened to go on strike from rigging pitches over delayed payments, while Ortiz's wife told him to delete evidence. Key intermediary Enoc Pena allegedly routed gambling profits back through Dominican Republic accounts.
+
+HOST1: With a sentencing date to be set soon, Clase faces up to 65 years in prison and Ortiz faces up to 20 years, though both defense teams plan to appeal. Meanwhile, Major League Baseball is monitoring sentencing and could consider potential punishments like lengthy suspensions or lifetime bans.
+
+HOST2: Finally, let's turn our attention to college football.
+
+HOST1: Alabama head coach Kalen DeBoer issued a formal statement on Monday to address swirling rumors linking him to the vacant head coaching position at Michigan. DeBoer explicitly denied any interest in leaving Tuscaloosa, stating he has not engaged in conversations with other schools and remains fully committed to the Crimson Tide program.
+
+HOST2: This development follows Michigan’s decision to fire coach Kyle Whittingham on Monday. Reports immediately identified DeBoer as the Wolverines' top target, which created significant speculation. This marks the second consecutive season that DeBoer has had to publicly push back against rumors connecting him to the job opening in Ann Arbor.
+
+HOST1: The timing of these rumors was particularly sensitive for Alabama. The program is coming off a disappointing season, highlighted by an Iron Bowl loss that eliminated the team from College Football Playoff contention. Some analysts suggested this environment might have prompted DeBoer to seek a fresh start elsewhere, but he has chosen to stay.
+
+HOST2: Despite his public commitment, DeBoer faces a challenging road ahead. He has recorded five losses to unranked teams during his tenure, and the program’s 2027 recruiting class is currently ranked number 23. Fans have expressed growing frustration, meaning the coach will need to demonstrate clear progress to regain support heading into the 2027 season.
+
+HOST1: With DeBoer officially off the table, Michigan is now forced to pivot its search. Sources indicate that Wake Forest coach Jake Dickert is expected to become a primary target for the Wolverines. Other names, including Mike Tomlin and Josh Heupel, have also been mentioned as potential candidates of interest to the university.
+
+HOST2: The central question for Michigan now involves their hiring timeline. Because some potential candidates are currently coaching teams competing in the College Football Playoff, the Wolverines must decide if they are willing to wait. The program is looking for stability, as this hire will mark their third head coach in the last three years.
+
+HOST2: That's our Gemini Daily Briefing. Thanks for listening.

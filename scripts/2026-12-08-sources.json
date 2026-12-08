@@ -1,0 +1,688 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-08T01:09:29+00:00",
+      "age_hours": 4.97,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "2393f339111bf09f6c65caa1450a62f4b2b1acb6946d5fa61e27dd5dcdcbfeaa"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "Social media to be banned for under-16s from May",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-07T22:30:03+00:00",
+      "age_hours": 7.63,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "9de7f8f3f3ae397b15634509009179db85ac35d95526b66ae7b9785193b282b0"
+    },
+    {
+      "id": "S101",
+      "category": "business",
+      "title": "Nvidia’s top lawyer told lawmakers he can’t explain why Jensen Huang took personal devices to China",
+      "url": "https://www.nbcnews.com/business/corporations/nvidias-top-lawyer-dont-know-jensen-was-thinking-taking-devices-china-rcna613331",
+      "publisher": "www.nbcnews.com",
+      "published": "2026-12-07T21:28:13+00:00",
+      "age_hours": 8.66,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "27d41d1a5dc0d340144abfef58fa150c2e8db1b673439ff4cd5777b5a10d4995"
+    },
+    {
+      "id": "S151",
+      "category": "business",
+      "title": "How 23/5 stock trading could change the markets",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
+      "publisher": "www.npr.org",
+      "published": "2026-12-07T21:13:50+00:00",
+      "age_hours": 8.9,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "bf242512f8c13994c0bae1d5a011075bf3e552cf366cf1c93639f3feada350e2"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "2 Guardians pitchers convicted in gambling conspiracy case",
+      "url": "https://www.cbsnews.com/news/cleveland-guardians-pitcher-emmanuel-clase-bribes-luiz-ortiz",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-07T23:54:09+00:00",
+      "age_hours": 6.22,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "3b5ab89307a2afbdc8d2e95ea0abc792e589f85a78e2e4b6f02f5ba826dc5e60"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-08T03:23:34+00:00",
+      "age_hours": 2.73,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "82f94b76f34d7e33698e4feb9cd3fd5c4b6c436803f97bc1e01923e8f956b933"
+    },
+    {
+      "id": "S301",
+      "category": "politics",
+      "title": "Takeaways from Nvidia general counsel Tim Teter's House interview",
+      "url": "https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-house-transcript-jensen-huang-china",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-08T02:04:00+00:00",
+      "age_hours": 4.06,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "ac45671f8f6a7c1efd6e78f76ced5006f1b9174c89af9a65856d8c63d903abfa"
+    },
+    {
+      "id": "S351",
+      "category": "nfl",
+      "title": "NFL playoff picture, standings: Seahawks gets huge win; Broncos, Chiefs inch closer to AFC's No. 1 seed",
+      "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-08T04:20:03+00:00",
+      "age_hours": 1.79,
+      "previously_covered": true,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "f11a7c2303fe1edc99f82afe9dff0123b5f177574c1b364ed98ef7d64d53acdb"
+    },
+    {
+      "id": "S401",
+      "category": "nfl",
+      "title": "Jayden Daniels injury: Commanders QB aims to play in Week 14 after tests reveal no ankle damage",
+      "url": "https://www.cbssports.com/nfl/news/jayden-daniels-injury-update-commanders-titans",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-07T20:25:49+00:00",
+      "age_hours": 9.7,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "b9d960f40ccb0f911789f51f7b5fa6e27a4110ac9ad8aed4ae6ae7c8a8b34685"
+    },
+    {
+      "id": "S451",
+      "category": "mlb",
+      "title": "The top 5 catchers in Royals history",
+      "url": "https://www.mlb.com/royals/news/royals-catchers-all-time-ranking",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-07T17:02:00+00:00",
+      "age_hours": 13.09,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "MLB.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "cb338456017b2804e60c2bd80ce1be46efeb4fa7f0f36514df3e93e468d96f13"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "Emmanuel Clase found guilty on all counts in pitch-rigging case; Luis L. Ortiz cleared on all but one count",
+      "url": "https://www.cbssports.com/mlb/news/emmanuel-clase-luis-l-ortiz-pitch-rigging-gambling-verdict",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-07T20:39:10+00:00",
+      "age_hours": 9.47,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "344053bb0b3454c44ccef7d8a7a0db0bf593599d80894579605dd9d5da886998"
+    },
+    {
+      "id": "S502",
+      "category": "mlb",
+      "title": "Clase found guilty on all counts in betting scheme",
+      "url": "https://www.mlb.com/news/emmanuel-clase-luis-ortiz-trial-verdict",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-07T19:16:24+00:00",
+      "age_hours": 10.85,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "f7ddc1fd06a2d701ab49b78de3e8fa9f2aa38046628236dcff77e530555ca341"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "Alabama's Kalen DeBoer, reported top target in Michigan search, says 'no interest' in other jobs",
+      "url": "https://www.cbssports.com/college-football/news/alabamas-kalen-deboer-reported-top-target-in-michigan-search-says-no-interest-in-other-jobs",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-08T01:08:22+00:00",
+      "age_hours": 4.99,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "a1d3eb278bf95fc3f218ac6f8ebcdc76241dd66c0e21f2fefd029d5eed72974a"
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 2
+    },
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "empty_or_stale",
+      "entries": 20,
+      "eligible": 0
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 7
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 51,
+      "eligible": 18
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 2
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 14
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 9
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 2
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 9,
+      "eligible": 2
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 16
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 7
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 34,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 53,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 5,
+      "body_words": 5704,
+      "extraction_status": {
+        "extracted": 5,
+        "error": 3,
+        "summary_only": 14
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 6,
+      "body_words": 5062,
+      "extraction_status": {
+        "extracted": 6,
+        "summary_only": 20,
+        "empty_article": 6,
+        "error": 10
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 19805,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 21317,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 18585,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "story": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "stage": "targeted_direct_search",
+      "query": "Not good",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "source_count": 1,
+      "article_words": 810,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "Social media to be banned for under-16s from May",
+      "stage": "targeted_direct_search",
+      "query": "Social media banned under-16s",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Social media to be banned for under-16s from May",
+      "source_count": 1,
+      "article_words": 1012,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "Nvidia’s top lawyer told lawmakers he can’t explain why Jensen Huang took personal devices to China",
+      "stage": "targeted_direct_search",
+      "query": "Nvidia top lawyer told",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Nvidia’s top lawyer told lawmakers he can’t explain why Jensen Huang took personal devices to China",
+      "source_count": 1,
+      "article_words": 1007,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "How 23/5 stock trading could change the markets",
+      "stage": "targeted_direct_search",
+      "query": "stock trading change markets",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "How 23/5 stock trading could change the markets",
+      "source_count": 1,
+      "article_words": 2764,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "2 Guardians pitchers convicted in gambling conspiracy case",
+      "stage": "targeted_direct_search",
+      "query": "Guardians pitchers convicted gambling",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "2 Guardians pitchers convicted in gambling conspiracy case",
+      "source_count": 1,
+      "article_words": 706,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "stage": "targeted_direct_search",
+      "query": "Pentagon prepares pull troops",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "source_count": 1,
+      "article_words": 546,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "Takeaways from Nvidia general counsel Tim Teter's House interview",
+      "stage": "targeted_direct_search",
+      "query": "Takeaways Nvidia general counsel",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Takeaways from Nvidia general counsel Tim Teter's House interview",
+      "source_count": 1,
+      "article_words": 1392,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "story": "NFL playoff picture, standings: Seahawks gets huge win; Broncos, Chiefs inch closer to AFC's No. 1 seed",
+      "stage": "targeted_direct_search",
+      "query": "NFL playoff picture standings",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "NFL playoff picture, standings: Seahawks gets huge win; Broncos, Chiefs inch closer to AFC's No. 1 seed",
+      "source_count": 1,
+      "article_words": 1959,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "story": "Jayden Daniels injury: Commanders QB aims to play in Week 14 after tests reveal no ankle damage",
+      "stage": "targeted_direct_search",
+      "query": "Jayden Daniels injury Commanders",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Jayden Daniels injury: Commanders QB aims to play in Week 14 after tests reveal no ankle damage",
+      "source_count": 1,
+      "article_words": 400,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "story": "The top 5 catchers in Royals history",
+      "stage": "targeted_direct_search",
+      "query": "top catchers Royals history",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "The top 5 catchers in Royals history",
+      "source_count": 1,
+      "article_words": 826,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "story": "Emmanuel Clase found guilty on all counts in pitch-rigging case; Luis L. Ortiz cleared on all but one count",
+      "stage": "targeted_direct_search",
+      "query": "Emmanuel Clase found guilty",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Emmanuel Clase found guilty on all counts in pitch-rigging case; Luis L. Ortiz cleared on all but one count",
+      "source_count": 2,
+      "article_words": 1086,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "story": "Alabama's Kalen DeBoer, reported top target in Michigan search, says 'no interest' in other jobs",
+      "stage": "targeted_direct_search",
+      "query": "Alabama Kalen DeBoer reported",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "Alabama's Kalen DeBoer, reported top target in Michigan search, says 'no interest' in other jobs",
+      "source_count": 1,
+      "article_words": 763,
+      "status": "ready"
+    }
+  ]
+}
