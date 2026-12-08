@@ -34,7 +34,7 @@ FEEDS = {
 FALLBACK = {"business":"business+markets+economy","politics":"US+government+Congress",
  "nfl":"NFL+Kansas+City+Chiefs","mlb":"MLB+Kansas+City+Royals+baseball","college":"NCAA+college+football"}
 HEADERS = {"User-Agent":"Mozilla/5.0 (compatible; GeminiPod/2.0)"}
-ALLOWED_DOMAINS=("npr.org","cnbc.com","bbc.co.uk","bbc.com","wsj.com","thehill.com","espn.com","federalreserve.gov","sec.gov","news.google.com","feeds.content.dowjones.io","bbci.co.uk","theguardian.com","cbsnews.com","nbcnews.com","apnews.com","reuters.com","pbs.org","bls.gov","bea.gov","census.gov","mlb.com","nfl.com","chiefs.com","cbssports.com","ncaa.com","api.gdeltproject.org","nytimes.com")
+ALLOWED_DOMAINS=("npr.org","cnbc.com","bbc.co.uk","bbc.com","wsj.com","thehill.com","espn.com","federalreserve.gov","sec.gov","news.google.com","feeds.content.dowjones.io","bbci.co.uk","theguardian.com","cbsnews.com","nbcnews.com","apnews.com","reuters.com","pbs.org","bls.gov","bea.gov","census.gov","mlb.com","nfl.com","chiefs.com","cbssports.com","ncaa.com","nytimes.com")
 
 
 def allowed_url(url):

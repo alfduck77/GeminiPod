@@ -132,11 +132,10 @@ def draft(slug):
         if missing_categories:
             pools,feed_reports,now=stories.collect_pools(missing_categories)
             report["research"].extend(feed_reports)
-        search_budget=[16]
         for category,slot in slots:
             item=restored.get(slot)
             if not item:
-                lead,pack=stories.build_pack(category,pools[category],excluded,now,report["research"],search_budget)
+                lead,pack=stories.build_pack(category,pools[category],excluded,now,report["research"])
                 if lead:
                     excluded.append(lead)
                     pack=stories.pack_ids(pack,slot)
