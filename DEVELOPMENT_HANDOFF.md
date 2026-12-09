@@ -24,5 +24,20 @@ Read this file and open [issue #1](https://github.com/alfduck77/GeminiPod/issues
 3. Improve research and accuracy together: duplicate-topic detection across categories, prioritize Chiefs/Royals and substantive business/US politics, replace prediction/betting/filler, independent chronology/status and score checks, precise event vs publication dates, market timestamps and geography. Review actual scripts, not just automated validation results. Validate in isolated branch. Avoid weakening gates simply to pass.
 4. Later: Phase 4 natural presentation and intro/outro; Phase 5 efficiency (dependency/model caching, avoid reinstalling/recomputation, segment reuse, benchmark resource use); Phase 6 longer-term reliability, targeted recovery and watchdog. Maintain working main, test independently, obtain explicit approval before merging. User wants to learn GitHub and design decisions along the way.
 
+## Proposed editorial change — select the whole episode before drafting
+
+Build one rundown from the collected reporting before Gemini writes any stories. Group articles about the same event across publishers and categories, assign the event to one category, and reserve alternate stories with enough readable evidence. Compare the rundown against recent **published** episodes. Keep coverage of a recurring subject only when the reporting establishes a material new development.
+
+Keep GeminiPod's existing story-level drafting, validation, and same-day recovery. Save the rundown alongside those checkpoints so an interrupted run keeps approved stories and fills only missing slots from its alternates. Use existing search and source records as inputs. Try URL and headline/event checks first, with no mandatory extra Gemini review call. Rerank or replace a duplicate before the writer sees it.
+
+### Verification
+
+- Replay the [December 7 script and sources](scripts/2026-12-07.txt): the Tesla/SpaceX merger talks ending should receive one assignment, even when covered by different outlets.
+- Replay the [December 8 script](scripts/2026-12-08.txt): the Guardians pitch-rigging verdict should be assigned once across Politics and MLB. Merge overlapping coverage of the Nvidia counsel's testimony into one story, allowing a separately sourced material development if it warrants its own slot.
+- Use a prior-day story with a fresh source link but no material development as a negative control. Use a genuine follow-up as a positive control.
+- Confirm a saved same-day rundown can resume without rewriting approved stories. Run a script-only pilot and review coverage, repetition, source support, length, and Gemini call count before considering production changes.
+
+This proposal borrows BTH's episode-wide story assignment and prior-episode comparison. [BTH draft PR #4](https://github.com/alfduck77/beyond-the-headlines/pull/4) also shows why the completed script still needs a read for missed repeats. This is separate from news discovery research in [Phase 3 #1](https://github.com/alfduck77/GeminiPod/issues/1).
+
 ## Operating preferences
 Free or low-cost APIs, substantial factually supported daily news, nonpartisan politics, Yorkville weather, Chiefs/Royals focus, college football, no gambling promotions or padding. Aim for meaningful 20–30 minute episodes without rigidly sacrificing reliability or accuracy. Private/unlisted feed, retain eight episodes. Never promise assistant work between chats; GitHub workflows can run independently. Report real outcomes and blockers. Update this handoff and issue #1 as investigation progresses.
