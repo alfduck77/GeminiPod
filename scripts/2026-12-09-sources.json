@@ -1,0 +1,722 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
+      "publisher": "www.npr.org",
+      "published": "2026-12-09T16:20:13+00:00",
+      "age_hours": 0.66,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "f15cf63e1ba293cce929b32a177023b9c317d37bc52494ccd03ddf89c8a24fd7"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-09T16:08:16+00:00",
+      "age_hours": 0.86,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "ce805304680023f55a9bba6d3a96fc8c3fa5774490631e95448e75883229fac6"
+    },
+    {
+      "id": "S101",
+      "category": "business",
+      "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-09T16:08:33+00:00",
+      "age_hours": 0.86,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "1fc4f1bebe0b7b0d911ea9a21860442c9120ab70d8df21e2000dd84c0d5d2ae1"
+    },
+    {
+      "id": "S151",
+      "category": "business",
+      "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+      "url": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-09T14:44:10+00:00",
+      "age_hours": 2.26,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "9972f596ecedc07c81f41859511a8dcada70c1f8740b2a2a45c9fe13943efd6b"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "Alexandria Ocasio-Cortez announces plans for 2028 Senate bid",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid",
+      "publisher": "www.npr.org",
+      "published": "2026-12-08T20:58:31+00:00",
+      "age_hours": 20.02,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.cbsnews.com",
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "0ad665a38ee7ce96cc5a0e2ed0c9d3614cb4834fa9c8f78d56a649d8f85739e7"
+    },
+    {
+      "id": "S202",
+      "category": "politics",
+      "title": "Ocasio-Cortez announces Senate bid to replace Schumer",
+      "url": "https://www.cbsnews.com/news/alexandria-ocasio-cortez-aoc-senate-race-chuck-schumer",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-09T01:08:49+00:00",
+      "age_hours": 15.85,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.npr.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "9679613efb2e97b0bfa969ac07c97604d411698d98577ea52d97139f49d84d46"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "Steven Cheung, Trump communications director, to depart White House",
+      "url": "https://www.cbsnews.com/news/steven-cheung-leaving-trump-white-house",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-09T01:03:20+00:00",
+      "age_hours": 15.94,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.bbc.co.uk"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "126b914746cb2aaacc47a726c2b0e5202d8de257a4f22608070ae56ce743ed4b"
+    },
+    {
+      "id": "S252",
+      "category": "politics",
+      "title": "Steven Cheung to step down as Trump's White House communications director",
+      "url": "https://www.bbc.co.uk/news/articles/c6e3dp9qpqjlo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-08T22:03:43+00:00",
+      "age_hours": 18.94,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.cbsnews.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "5f5ce26d2248e941878d3696f98fee187c6f5b3f50a8ac8824cd9ad07dbeef9b"
+    },
+    {
+      "id": "S301",
+      "category": "politics",
+      "title": "Supreme Court hears case over Trump's third-country deportations",
+      "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-09T16:55:34+00:00",
+      "age_hours": 0.07,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "e80c13a611757ec0d75c65587bb6e52c3050bd7e48f998ad71fe0dbd38beb2be"
+    },
+    {
+      "id": "S351",
+      "category": "nfl",
+      "title": "Logan Minnick Named Chiefs Eric Driskell High School Coach of the Year for the 2026 Season",
+      "url": "https://www.chiefs.com/news/logan-minnick-named-chiefs-eric-driskell-high-school-coach-of-the-year-for-the-2026-season",
+      "publisher": "News",
+      "published": "2026-12-08T21:45:08+00:00",
+      "age_hours": 19.25,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "Kansas City Chiefs"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "2fd6895f632347fe1aeefc5f8d77e7849f8a472e22235d05a2bbf0458f7f2c98"
+    },
+    {
+      "id": "S401",
+      "category": "nfl",
+      "title": "Bengals vs. Chiefs: Historic NFL trend favors Joe Burrow over Patrick Mahomes",
+      "url": "https://www.cbssports.com/nfl/news/bengals-vs-chiefs-nfl-joe-burrow-patrick-mahomes-2026",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-09T15:56:30+00:00",
+      "age_hours": 1.06,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "95373f358f3387131d85bd668d50b601266641f39f1a7a71388e909d1f7f3dec"
+    },
+    {
+      "id": "S451",
+      "category": "mlb",
+      "title": "MLB players united against salary cap, but lockout threatens to test union solidarity",
+      "url": "https://www.cbssports.com/mlb/news/mlb-players-united-salary-cap-lockout-mlbpa-solidarity",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-09T15:30:19+00:00",
+      "age_hours": 1.49,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "b3673f1155573b77484358af40283926d29e6fcfa18432c52ff72665645a20b7"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "The Minor League phase of the Rule 5 Draft is today -- here’s what to know",
+      "url": "https://www.mlb.com/royals/news/rule-5-draft-2026-minor-league-phase-preview",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-09T05:00:00+00:00",
+      "age_hours": 12.0,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "5ffaead214c13e46b4ac151a960486fbc7d65bf96389e7971df9fada05d329f0"
+    },
+    {
+      "id": "S502",
+      "category": "mlb",
+      "title": "Everything to know about the 2026 minor-league Rule 5 Draft",
+      "url": "https://www.cbssports.com/mlb/news/2026-minor-league-rule-5-draft",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-09T13:34:02+00:00",
+      "age_hours": 3.43,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "74e0c8c69218def51aa6ef25b425c0f10c629e83f35a9edef2454e7815f5949c"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "Which CFP teams fit the championship-winning mold? Five traits that narrow the field",
+      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-national-champion-traits",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-09T14:22:13+00:00",
+      "age_hours": 2.63,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "fe66eccd6350684864bdc74a14f1a157bbd222934273889ba5e06391c311f303"
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 4
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 8
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 49,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 10
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 22,
+      "eligible": 18
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 45,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 5
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 89,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 11,
+      "eligible": 3
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 18
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 13
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 49,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 42,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "empty_or_stale",
+      "entries": 20,
+      "eligible": 0
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 8,
+      "body_words": 4936,
+      "extraction_status": {
+        "extracted": 8,
+        "summary_only": 14
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 5,
+      "body_words": 4729,
+      "extraction_status": {
+        "extracted": 5,
+        "empty_article": 4,
+        "error": 13,
+        "summary_only": 20
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 17109,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 18880,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 16087,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "story": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
+      "stage": "targeted_direct_search",
+      "query": "Jensen Huang didn start",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
+      "source_count": 1,
+      "article_words": 759,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "UK government drops JCB from event after claims it sold diggers to Russia",
+      "stage": "targeted_direct_search",
+      "query": "government drops JCB event",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=government+drops+JCB+event+sourcelang%3Aeng&mode=artlist&format=json&maxrecords=30&timespan=7d&sort=HybridRel (Caused by ConnectTimeoutEr"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "UK government drops JCB from event after claims it sold diggers to Russia",
+      "source_count": 1,
+      "article_words": 666,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+      "stage": "targeted_direct_search",
+      "query": "Fed expected raise rates",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+      "source_count": 1,
+      "article_words": 961,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "story": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+      "stage": "targeted_direct_search",
+      "query": "Man City scandal been",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+      "source_count": 1,
+      "article_words": 719,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "Ocasio-Cortez announces Senate bid to replace Schumer",
+      "stage": "targeted_direct_search",
+      "query": "Ocasio-Cortez announces Senate bid",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Ocasio-Cortez announces Senate bid to replace Schumer",
+      "source_count": 2,
+      "article_words": 3355,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "Steven Cheung, Trump communications director, to depart White House",
+      "stage": "targeted_direct_search",
+      "query": "Steven Cheung Trump communications",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Steven Cheung, Trump communications director, to depart White House",
+      "source_count": 2,
+      "article_words": 837,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "story": "Supreme Court hears case over Trump's third-country deportations",
+      "stage": "targeted_direct_search",
+      "query": "Supreme Court hears case",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Supreme Court hears case over Trump's third-country deportations",
+      "source_count": 1,
+      "article_words": 537,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "story": "Logan Minnick Named Chiefs Eric Driskell High School Coach of the Year for the 2026 Season",
+      "stage": "targeted_direct_search",
+      "query": "Logan Minnick Named Chiefs",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Logan Minnick Named Chiefs Eric Driskell High School Coach of the Year for the 2026 Season",
+      "source_count": 1,
+      "article_words": 591,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "story": "Bengals vs. Chiefs: Historic NFL trend favors Joe Burrow over Patrick Mahomes",
+      "stage": "targeted_direct_search",
+      "query": "Bengals Chiefs Historic NFL",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Bengals vs. Chiefs: Historic NFL trend favors Joe Burrow over Patrick Mahomes",
+      "source_count": 1,
+      "article_words": 486,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "story": "MLB players united against salary cap, but lockout threatens to test union solidarity",
+      "stage": "targeted_direct_search",
+      "query": "MLB players united against",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "MLB players united against salary cap, but lockout threatens to test union solidarity",
+      "source_count": 1,
+      "article_words": 884,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "story": "Everything to know about the 2026 minor-league Rule 5 Draft",
+      "stage": "targeted_direct_search",
+      "query": "Everything know minor-league Rule",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Everything to know about the 2026 minor-league Rule 5 Draft",
+      "source_count": 2,
+      "article_words": 2684,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "story": "Which CFP teams fit the championship-winning mold? Five traits that narrow the field",
+      "stage": "targeted_direct_search",
+      "query": "Which CFP teams fit",
+      "status": "error",
+      "eligible": 0,
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "Which CFP teams fit the championship-winning mold? Five traits that narrow the field",
+      "source_count": 1,
+      "article_words": 1293,
+      "status": "ready"
+    }
+  ]
+}
