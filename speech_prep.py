@@ -105,7 +105,7 @@ def prepare_speech(text, overrides=None):
     text = re.sub(r"(?<=\d)\s*mph\b", " miles per hour", text, flags=re.I)
     text = re.sub(r"(?<=\d)\s*%", " percent", text)
     text = re.sub(r"\bERA\b", "earned run average", text)
-    text = re.sub(r"\b(NFL|MLB|GDP|CPI|CEO|FBI|SEC|AI|UAW)\b", lambda m: " ".join(m[0]), text)
+    text = re.sub(r"\b(NFL|MLB|GDP|CPI|CEO|FBI|SEC|UAW)\b", lambda m: " ".join(m[0]), text)
     text = re.sub(r"\$(\d[\d,.]*)\s*(billion|million|trillion|[BMT]\b)", lambda m: m[1]+" "+{"b":"billion","m":"million","t":"trillion"}.get(m[2].lower(),m[2].lower())+" dollars", text, flags=re.I)
     text = re.sub(r"\$(\d[\d,]*(?:\.\d+)?)", r"\1 dollars", text)
     text = re.sub(r"\b(\d+)-(\d+)(?:-(\d+))?(\s+(?:overall\s+)?record\b)", lambda m: "record of "+m[1]+" wins and "+m[2]+" losses"+(" and "+m[3]+" ties" if m[3] else ""), text, flags=re.I)
@@ -122,6 +122,8 @@ def prepare_speech(text, overrides=None):
         pattern = r"(?<!\w)(?:" + "|".join(re.escape(n) for n in names) + r")(?!\w)"
         lookup = {k.casefold():v for k,v in overrides.items()}
         text = re.sub(pattern, lambda m: "["+m[0]+"](/"+lookup[m[0].casefold()]["phonemes"]+"/)", text, flags=re.I)
+    # Explicit letter-name phonemes prevent the tagger from reading A as an article.
+    text = re.sub(r"\bAI\b", "[AI](/ˌA ˈI/)", text)
     return text
 
 def transition(category):

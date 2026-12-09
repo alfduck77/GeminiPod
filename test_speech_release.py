@@ -3,6 +3,12 @@ from generate_podcast import weather_sentences
 from speech_prep import prepare_speech, transition
 
 class SpeechReleaseTests(unittest.TestCase):
+    def test_ai_uses_both_letter_names_in_narration(self):
+        self.assertEqual(
+            prepare_speech("An AI tool, AI's uses, OpenAI, and a daily update.", overrides={}),
+            "An [AI](/ˌA ˈI/) tool, [AI](/ˌA ˈI/)'s uses, OpenAI, and a daily update.",
+        )
+
     def test_python_weather(self):
         data={"current":{"temperature_2m":32,"apparent_temperature":19,"weather_code":3,"wind_speed_10m":15},"daily":{"weather_code":[3,71],"temperature_2m_max":[32,28],"temperature_2m_min":[19,15],"precipitation_probability_max":[20,80],"wind_speed_10m_max":[15,18]}}
         text=weather_sentences(data)
