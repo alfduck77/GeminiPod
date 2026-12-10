@@ -1,6 +1,6 @@
 """Story-level research and generation for a substantive daily briefing.
 
-Public feeds and GDELT discover direct links. No paywall bypass; unsupported or
+Public publisher feeds discover direct links. No paywall bypass; unsupported or
 inaccessible stories are replaced rather than padded. Article text is transient.
 """
 import concurrent.futures as cf
@@ -12,7 +12,7 @@ import os
 import re
 import time
 from collections import Counter
-from urllib.parse import urlencode, urlsplit
+from urllib.parse import urlsplit
 import research_pipeline as research
 from model_pipeline import (validate_section, salvage_section, canonical_refs,
     normalized_numbers, evidence, word_count)
@@ -40,9 +40,7 @@ EXTRA_FEEDS={
  "mlb":["https://www.mlb.com/royals/feeds/news/rss.xml","https://www.mlb.com/feeds/news/rss.xml",
         "https://www.cbssports.com/rss/headlines/mlb/"],
  "college":["https://www.cbssports.com/rss/headlines/college-football/"]}
-GDELT="https://api.gdeltproject.org/api/v2/doc/doc"
 SEARCH_STOP={"live","updates","update","latest","news","what","why","how","today","watch","says","could","would","after","before","report","reports"}
-_last_search=0.0
 
 
 def body_words(a):
@@ -88,63 +86,6 @@ def select_pack(lead,candidates):
     return chosen
 
 
-def query_for(lead):
-    title=lead["title"].rsplit(" - ",1)[0]
-    words=[x for x in re.findall(r"[A-Za-z][A-Za-z0-9-]{2,}",title) if x.lower() not in research.STOP|SEARCH_STOP]
-    return " ".join(words[:4])
-
-
-def targeted_search(category,lead,now):
-    global _last_search
-    q=query_for(lead)
-    report={"category":category,"story":lead["title"],"stage":"targeted_direct_search","query":q}
-    if len(q.split())<2:
-        return [],dict(report,status="query_too_short",eligible=0)
-    # GDELT is a discovery index, not the source of factual claims. Throttle.
-    time.sleep(max(0,5.2-(time.monotonic()-_last_search)))
-    _last_search=time.monotonic()
-    try:
-        params={"query":q+" sourcelang:eng","mode":"artlist","format":"json",
-                "maxrecords":30,"timespan":"7d","sort":"HybridRel"}
-        import requests
-        # Single request per throttle interval; do not retry 429s immediately.
-        with requests.get(GDELT,params=params,headers=research.HEADERS,timeout=(5,15),
-                          allow_redirects=False,stream=True) as response:
-            response.raise_for_status()
-            if response.is_redirect:
-                raise ValueError("Unexpected discovery API redirect")
-            content=bytearray()
-            for chunk in response.iter_content(65536):
-                content.extend(chunk)
-                if len(content)>2_000_000:
-                    raise ValueError("Discovery response exceeds 2 MB")
-            data=json.loads(content)
-        rows=[]
-        for a in data.get("articles",[]):
-            url=research.canonical(a.get("url",""))
-            title=a.get("title","").strip()
-            if not url or not title or not research.allowed_url(url):
-                continue
-            if urlsplit(url).hostname=="api.gdeltproject.org":
-                continue
-            try:
-                seen=dt.datetime.strptime(a["seendate"],"%Y%m%dT%H%M%SZ").replace(tzinfo=dt.timezone.utc)
-            except (ValueError,KeyError):
-                continue
-            age=(now-seen).total_seconds()/3600
-            if not -2<=age<=168:
-                continue
-            row={"category":category,"title":title,"url":url,"published":seen.isoformat(),
-                 "date_kind":"indexed_at_not_publication","age_hours":round(age,2),
-                 "publisher":a.get("domain") or urlsplit(url).hostname,"summary":"",
-                 "previously_covered":False,"corroborating_publishers":[],"priority":0}
-            if related(lead,row):
-                rows.append(row)
-        return rows[:8],dict(report,status="ok",eligible=len(rows))
-    except Exception as exc:
-        return [],dict(report,status="error",eligible=0,error=str(exc)[:250])
-
-
 def collect_pools(categories):
     now=dt.datetime.now(dt.timezone.utc)
     prior=research.previous_titles()
@@ -174,7 +115,7 @@ def collect_pools(categories):
     return rows,reports,now
 
 
-def build_pack(category,candidates,excluded,now,reports,search_budget):
+def build_pack(category,candidates,excluded,now,reports):
     # Replace inaccessible stories with better-researched ones. Do not endlessly
     # research the same blocked story. One pass through a bounded candidate pool.
     tried=[]
@@ -183,13 +124,6 @@ def build_pack(category,candidates,excluded,now,reports,search_budget):
             continue
         tried.append(lead)
         pack=select_pack(lead,candidates)
-        if search_budget[0]>0:
-            search_budget[0]-=1
-            found,report=targeted_search(category,lead,now)
-            reports.append(report)
-            with cf.ThreadPoolExecutor(max_workers=4) as pool:
-                extra=list(pool.map(research.extract,found))
-            pack=select_pack(lead,candidates+extra)
         words=sum(body_words(a) for a in pack)
         reports.append({"category":category,"stage":"story_evidence","story":lead["title"],
             "source_count":len(pack),"article_words":words,"status":"ready" if words>=MIN_EVIDENCE_WORDS else "insufficient"})

@@ -13,7 +13,7 @@ Persistent incident and improvement register. All times Central (America/Chicago
 | GP-003 | Dec 7 | Intermittent Gemini API 503/504 errors | Open; model-selection changes deferred by Steven |
 | GP-004 | Dec 7 | Dependency installation and audio rendering slow despite cache hit | Open; efficiency investigation |
 | GP-005 | Dec 6–7 | Duplicate topics, weak editorial coverage, betting/prediction/filler | Open; Phase 3 |
-| GP-006 | Dec 6 | GDELT discovery 429/timeouts, inadequate source discovery | Open; GitHub issue #1 |
+| GP-006 | Dec 6 | GDELT discovery 429/timeouts, inadequate source discovery | GDELT removed Dec 8 (pending merge); source discovery still open, GitHub issue #1 |
 | GP-007 | Dec 4–6 | Speech pronunciation and transition problems; temporal wording | Speech fix released; listen for regressions; chronology work remains open |
 | GP-008 | Dec 4 | Podcast duration missing until playback | Previously addressed; monitor retained feed metadata |
 
@@ -80,6 +80,8 @@ Persistent incident and improvement register. All times Central (America/Chicago
 
 ### GP-006 — News discovery (open)
 GDELT returned 429 on its first targeted request in Dec 6 integration run 47666910819; earlier timeouts reported. Experimental circuit breaker is not a production discovery fix. Keep [Phase 3 issue #1](https://github.com/alfduck77/GeminiPod/issues/1) open until alternatives demonstrate better source yield, relevance, reliability, and cost. Dec 6 integration run failed with no college football; experimental recovery generated 3,031 words/11 stories but editorial quality still needed work.
+
+**Dec 8, GDELT removed.** Production records for Dec 4 to Dec 8 (`scripts/2026-12-0*-report.json`) show 53 GDELT targeted searches and zero successes; every request timed out. Each attempt also waited on a 5.2-second throttle, so the searches only added run time. GDELT is removed from `story_pipeline.py`, `production.py` and the allowed-domain list in `research_pipeline.py`; stories now come only from the publisher feeds. Do not re-add GDELT. Better source discovery remains open under issue #1: prefer additional publisher RSS feeds that GitHub runners can read and that serve full article text.
 
 ### GP-007 — Speech and chronology (partially addressed)
 Earlier listener reports: Kelce mispronounced, ERA spoken incorrectly, stretched category transitions, temperatures spoken as "F" rather than Fahrenheit, and a Chiefs game described as upcoming after it had occurred. Speech-only release [PR #2](https://github.com/alfduck77/GeminiPod/pull/2) merged Dec 6 with listener approval. Pronunciation and transition tests passed; ongoing listening is necessary. Chronology/score validation and research improvements remain separate, experimental work. Do not imply speech changes fixed stale news.
