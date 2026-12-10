@@ -1263,10 +1263,5 @@
   "target_center": 3200,
   "target_met": false,
   "script_sha256": "ec9a40ee8dc629b212786c390cb92985d748ab9478be18392f7f1b98ecf55ca0",
-  "draft_seconds": 263.2,
-  "audio_seconds": 1586.75,
-  "audio_bytes": 25389356,
-  "audio_sha256": "d374f1087241d21ece9006e0cce6b7b3b89a31ec7edad1d925ea3479583145bb",
-  "render_seconds": 1053.53,
-  "audio_validated": true
+  "draft_seconds": 263.2
 }
