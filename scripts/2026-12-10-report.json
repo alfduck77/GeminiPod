@@ -1,0 +1,1201 @@
+{
+  "date": "2026-12-10",
+  "pipeline_version": "story-v1",
+  "provider": "gemini",
+  "sections": {
+    "business": [
+      {
+        "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+        "words": 340,
+        "restored": false,
+        "research_body_words": 888,
+        "source_ids": [
+          "S001"
+        ]
+      },
+      {
+        "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+        "words": 289,
+        "restored": false,
+        "research_body_words": 1099,
+        "source_ids": [
+          "S051"
+        ]
+      },
+      {
+        "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+        "words": 314,
+        "restored": false,
+        "research_body_words": 618,
+        "source_ids": [
+          "S101"
+        ]
+      },
+      {
+        "title": "Can $34,000 buy you a decent job in China? This family thought so",
+        "words": 304,
+        "restored": false,
+        "research_body_words": 2449,
+        "source_ids": [
+          "S151"
+        ]
+      }
+    ],
+    "politics": [
+      {
+        "title": "House passes bill to limit stock trading by presidents, lawmakers",
+        "words": 269,
+        "restored": false,
+        "research_body_words": 622,
+        "source_ids": [
+          "S201"
+        ]
+      },
+      {
+        "title": "Supreme Court grapples with Trump's third-country deportation policy",
+        "words": 282,
+        "restored": false,
+        "research_body_words": 1159,
+        "source_ids": [
+          "S251"
+        ]
+      },
+      {
+        "title": "House passes bill to avoid shutdown as broader Senate deal stalls",
+        "words": 268,
+        "restored": false,
+        "research_body_words": 701,
+        "source_ids": [
+          "S301"
+        ]
+      }
+    ],
+    "nfl": [
+      {
+        "title": "NFL Week 14 injuries: Updates on Jahmyr Gibbs, Joe Burrow, Cam Skattebo, Carnell Tate, more",
+        "words": 274,
+        "restored": false,
+        "research_body_words": 1700,
+        "source_ids": [
+          "S351"
+        ]
+      },
+      {
+        "title": "Matt Hightower Named Inaugural Kansas High School Girls Flag Football Coach of the Year",
+        "words": 261,
+        "restored": false,
+        "research_body_words": 736,
+        "source_ids": [
+          "S401"
+        ]
+      }
+    ],
+    "mlb": [
+      {
+        "title": "Guardians trade for Minor Leaguer Knorr, select 3 in Minors phase of Rule 5 Draft",
+        "words": 249,
+        "restored": false,
+        "research_body_words": 951,
+        "source_ids": [
+          "S451"
+        ]
+      },
+      {
+        "title": "2026 minor-league Rule 5 Draft: Five picks to know, including a former top Yankees prospect",
+        "words": 256,
+        "restored": false,
+        "research_body_words": 2201,
+        "source_ids": [
+          "S501",
+          "S502"
+        ]
+      }
+    ],
+    "college": [
+      {
+        "title": "College Football Playoff expansion was sold as the ultimate prize, but coaches aren't buying it",
+        "words": 317,
+        "restored": false,
+        "research_body_words": 658,
+        "source_ids": [
+          "S551"
+        ]
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "category": "business",
+      "story": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1583,
+      "output_tokens": 458,
+      "thinking_tokens": null,
+      "total_tokens": 2041,
+      "words": 282,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.02
+    },
+    {
+      "category": "business",
+      "story": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2056,
+      "output_tokens": 506,
+      "thinking_tokens": null,
+      "total_tokens": 2562,
+      "words": 340,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.02
+    },
+    {
+      "category": "business",
+      "story": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1834,
+      "output_tokens": 368,
+      "thinking_tokens": null,
+      "total_tokens": 2202,
+      "rejected_turns": [],
+      "words": 228,
+      "errors": [
+        "Word count 228; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 1.5
+    },
+    {
+      "category": "business",
+      "story": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2216,
+      "output_tokens": 448,
+      "thinking_tokens": null,
+      "total_tokens": 2664,
+      "rejected_turns": [
+        {
+          "line": 1,
+          "reason": "numeric literals absent from cited evidence: ['money:USD:357000000']",
+          "rejected_turn": "HOST1: California’s wine industry is currently navigating a perfect storm of international trade friction and a significant domestic downturn in alcohol consumption. Industry data reveals that the Canadian ban on American wine, implemented in March 2025 following US tariffs, resulted in $357 million of lost sales for the sector last year [S051].",
+          "cited_sources": [
+            {
+              "id": "S051",
+              "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+              "normalized_numbers": [
+                "literal:275",
+                "literal:357",
+                "literal:74.3",
+                "literal:94",
+                "num:1",
+                "num:120000",
+                "num:1939",
+                "num:2",
+                "num:2014",
+                "num:2020",
+                "num:2025",
+                "num:2026",
+                "num:29",
+                "num:30",
+                "num:45",
+                "num:60",
+                "num:60000",
+                "num:62",
+                "num:70",
+                "pct:10",
+                "pct:54",
+                "pct:80"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "money:USD:357000000"
+          ]
+        },
+        {
+          "line": 4,
+          "reason": "numeric literals absent from cited evidence: ['money:USD:74300000000', 'money:USD:94000000000']",
+          "rejected_turn": "HOST2: Consequently, total US spending on wine has plummeted from a peak of $94 billion in 2020 to $74.3 billion last year. The State of the US Wine Industry 2026 report attributes this decline to older adults reducing intake for health reasons, while younger consumers are increasingly opting for beer or alternative beverages [S051].",
+          "cited_sources": [
+            {
+              "id": "S051",
+              "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+              "normalized_numbers": [
+                "literal:275",
+                "literal:357",
+                "literal:74.3",
+                "literal:94",
+                "num:1",
+                "num:120000",
+                "num:1939",
+                "num:2",
+                "num:2014",
+                "num:2020",
+                "num:2025",
+                "num:2026",
+                "num:29",
+                "num:30",
+                "num:45",
+                "num:60",
+                "num:60000",
+                "num:62",
+                "num:70",
+                "pct:10",
+                "pct:54",
+                "pct:80"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "money:USD:74300000000",
+            "money:USD:94000000000"
+          ]
+        }
+      ],
+      "words": 215,
+      "errors": [
+        "Word count 215; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 5.11
+    },
+    {
+      "category": "business",
+      "story": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "model": "gemini-3.6-flash",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2145,
+      "output_tokens": 444,
+      "thinking_tokens": 3252,
+      "total_tokens": 5841,
+      "words": 289,
+      "errors": [],
+      "status": "validated",
+      "seconds": 14.01
+    },
+    {
+      "category": "business",
+      "story": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2293,
+      "output_tokens": 289,
+      "thinking_tokens": null,
+      "total_tokens": 2582,
+      "rejected_turns": [],
+      "words": 169,
+      "errors": [
+        "Word count 169; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 1.76
+    },
+    {
+      "category": "business",
+      "story": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1258,
+      "output_tokens": 339,
+      "thinking_tokens": null,
+      "total_tokens": 1597,
+      "rejected_turns": [],
+      "words": 213,
+      "errors": [
+        "Word count 213; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 1.2
+    },
+    {
+      "category": "business",
+      "story": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1611,
+      "output_tokens": 447,
+      "thinking_tokens": null,
+      "total_tokens": 2058,
+      "words": 314,
+      "errors": [],
+      "status": "validated",
+      "seconds": 6.78
+    },
+    {
+      "category": "business",
+      "story": "Can $34,000 buy you a decent job in China? This family thought so",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3617,
+      "output_tokens": 257,
+      "thinking_tokens": null,
+      "total_tokens": 3874,
+      "rejected_turns": [],
+      "words": 157,
+      "errors": [
+        "Word count 157; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 1.53
+    },
+    {
+      "category": "business",
+      "story": "Can $34,000 buy you a decent job in China? This family thought so",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 5.21
+    },
+    {
+      "category": "business",
+      "story": "Can $34,000 buy you a decent job in China? This family thought so",
+      "model": "gemini-3.6-flash",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3886,
+      "output_tokens": 452,
+      "thinking_tokens": 2296,
+      "total_tokens": 6634,
+      "words": 304,
+      "errors": [],
+      "status": "validated",
+      "seconds": 17.96
+    },
+    {
+      "category": "politics",
+      "story": "House passes bill to limit stock trading by presidents, lawmakers",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1212,
+      "output_tokens": 390,
+      "thinking_tokens": null,
+      "total_tokens": 1602,
+      "words": 269,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.55
+    },
+    {
+      "category": "politics",
+      "story": "Supreme Court grapples with Trump's third-country deportation policy",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1890,
+      "output_tokens": 511,
+      "thinking_tokens": null,
+      "total_tokens": 2401,
+      "rejected_turns": [],
+      "words": 364,
+      "errors": [
+        "Word count 364; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 2.29
+    },
+    {
+      "category": "politics",
+      "story": "Supreme Court grapples with Trump's third-country deportation policy",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2410,
+      "output_tokens": 386,
+      "thinking_tokens": null,
+      "total_tokens": 2796,
+      "words": 282,
+      "errors": [],
+      "status": "validated",
+      "seconds": 5.2
+    },
+    {
+      "category": "politics",
+      "story": "House passes bill to avoid shutdown as broader Senate deal stalls",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1266,
+      "output_tokens": 251,
+      "thinking_tokens": null,
+      "total_tokens": 1517,
+      "rejected_turns": [],
+      "words": 181,
+      "errors": [
+        "Word count 181; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 1.31
+    },
+    {
+      "category": "politics",
+      "story": "House passes bill to avoid shutdown as broader Senate deal stalls",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1531,
+      "output_tokens": 350,
+      "thinking_tokens": null,
+      "total_tokens": 1881,
+      "words": 268,
+      "errors": [],
+      "status": "validated",
+      "seconds": 4.91
+    },
+    {
+      "category": "nfl",
+      "story": "NFL Week 14 injuries: Updates on Jahmyr Gibbs, Joe Burrow, Cam Skattebo, Carnell Tate, more",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3116,
+      "output_tokens": 278,
+      "thinking_tokens": null,
+      "total_tokens": 3394,
+      "rejected_turns": [],
+      "words": 188,
+      "errors": [
+        "Word count 188; required 190-320"
+      ],
+      "status": "rejected",
+      "seconds": 1.29
+    },
+    {
+      "category": "nfl",
+      "story": "NFL Week 14 injuries: Updates on Jahmyr Gibbs, Joe Burrow, Cam Skattebo, Carnell Tate, more",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3404,
+      "output_tokens": 361,
+      "thinking_tokens": null,
+      "total_tokens": 3765,
+      "words": 274,
+      "errors": [],
+      "status": "validated",
+      "seconds": 5.04
+    },
+    {
+      "category": "nfl",
+      "story": "Matt Hightower Named Inaugural Kansas High School Girls Flag Football Coach of the Year",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1399,
+      "output_tokens": 346,
+      "thinking_tokens": null,
+      "total_tokens": 1745,
+      "words": 205,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.43
+    },
+    {
+      "category": "nfl",
+      "story": "Matt Hightower Named Inaugural Kansas High School Girls Flag Football Coach of the Year",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1760,
+      "output_tokens": 388,
+      "thinking_tokens": null,
+      "total_tokens": 2148,
+      "words": 261,
+      "errors": [],
+      "status": "validated",
+      "seconds": 4.42
+    },
+    {
+      "category": "mlb",
+      "story": "Guardians trade for Minor Leaguer Knorr, select 3 in Minors phase of Rule 5 Draft",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2085,
+      "output_tokens": 176,
+      "thinking_tokens": null,
+      "total_tokens": 2261,
+      "rejected_turns": [],
+      "words": 105,
+      "errors": [
+        "Word count 105; required 150-270"
+      ],
+      "status": "rejected",
+      "seconds": 1.2
+    },
+    {
+      "category": "mlb",
+      "story": "Guardians trade for Minor Leaguer Knorr, select 3 in Minors phase of Rule 5 Draft",
+      "model": "gemini-3.1-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2275,
+      "output_tokens": 368,
+      "thinking_tokens": null,
+      "total_tokens": 2643,
+      "words": 249,
+      "errors": [],
+      "status": "validated",
+      "seconds": 9.52
+    },
+    {
+      "category": "mlb",
+      "story": "2026 minor-league Rule 5 Draft: Five picks to know, including a former top Yankees prospect",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4022,
+      "output_tokens": 251,
+      "thinking_tokens": null,
+      "total_tokens": 4273,
+      "rejected_turns": [
+        {
+          "line": 6,
+          "reason": "numeric literals absent from cited evidence: ['num:24000']",
+          "rejected_turn": "HOST2: Drafting teams paid a 24,000-dollar fee per player to acquire these talents with no roster restrictions, allowing assignments to any minor league level [S501] [S502].",
+          "cited_sources": [
+            {
+              "id": "S501",
+              "title": "2026 minor-league Rule 5 Draft: Five picks to know, including a former top Yankees prospect",
+              "normalized_numbers": [
+                "date:12-09",
+                "literal:1",
+                "literal:207",
+                "literal:318",
+                "literal:420",
+                "literal:90",
+                "money:USD:100000",
+                "money:USD:24500",
+                "money:USD:50000",
+                "num:1",
+                "num:1.99",
+                "num:109",
+                "num:11",
+                "num:137",
+                "num:157",
+                "num:19",
+                "num:2",
+                "num:2013",
+                "num:2014",
+                "num:2015",
+                "num:2018",
+                "num:2020",
+                "num:2021",
+                "num:2022",
+                "num:2023",
+                "num:2024",
+                "num:2026",
+                "num:22",
+                "num:23",
+                "num:24",
+                "num:25",
+                "num:27",
+                "num:282",
+                "num:3",
+                "num:3.34",
+                "num:3.67",
+                "num:3.87",
+                "num:30",
+                "num:38",
+                "num:4",
+                "num:4.41",
+                "num:40",
+                "num:42",
+                "num:5",
+                "num:53",
+                "num:559",
+                "num:59",
+                "num:6",
+                "num:70",
+                "num:72",
+                "num:74",
+                "num:90",
+                "num:92",
+                "num:97",
+                "pct:34.4",
+                "pct:75"
+              ]
+            },
+            {
+              "id": "S502",
+              "title": "Breaking down the results from the Minor League phase of the Rule 5 Draft",
+              "normalized_numbers": [
+                "literal:2",
+                "money:USD:24000",
+                "num:1",
+                "num:10",
+                "num:100",
+                "num:11",
+                "num:12",
+                "num:13",
+                "num:14",
+                "num:15",
+                "num:16",
+                "num:17",
+                "num:18",
+                "num:19",
+                "num:2",
+                "num:20",
+                "num:2022",
+                "num:2023",
+                "num:2024",
+                "num:2026",
+                "num:2027",
+                "num:21",
+                "num:22",
+                "num:23",
+                "num:24",
+                "num:25",
+                "num:26",
+                "num:27",
+                "num:28",
+                "num:29",
+                "num:3",
+                "num:30",
+                "num:31",
+                "num:32",
+                "num:33",
+                "num:34",
+                "num:35",
+                "num:36",
+                "num:37",
+                "num:38",
+                "num:39",
+                "num:4",
+                "num:40",
+                "num:41",
+                "num:42",
+                "num:43",
+                "num:44",
+                "num:45",
+                "num:46",
+                "num:47",
+                "num:48",
+                "num:49",
+                "num:5",
+                "num:50",
+                "num:51",
+                "num:52",
+                "num:53",
+                "num:54",
+                "num:55",
+                "num:56",
+                "num:57",
+                "num:58",
+                "num:59",
+                "num:6",
+                "num:60",
+                "num:61",
+                "num:68",
+                "num:7",
+                "num:8",
+                "num:9"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:24000"
+          ]
+        }
+      ],
+      "words": 124,
+      "errors": [
+        "Word count 124; required 150-270"
+      ],
+      "status": "rejected",
+      "seconds": 1.34
+    },
+    {
+      "category": "mlb",
+      "story": "2026 minor-league Rule 5 Draft: Five picks to know, including a former top Yankees prospect",
+      "model": "gemini-3.1-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4234,
+      "output_tokens": 404,
+      "thinking_tokens": null,
+      "total_tokens": 4638,
+      "words": 256,
+      "errors": [],
+      "status": "validated",
+      "seconds": 9.53
+    },
+    {
+      "category": "college",
+      "story": "College Football Playoff expansion was sold as the ultimate prize, but coaches aren't buying it",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1239,
+      "output_tokens": 273,
+      "thinking_tokens": null,
+      "total_tokens": 1512,
+      "rejected_turns": [],
+      "words": 193,
+      "errors": [
+        "Word count 193; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 2.47
+    },
+    {
+      "category": "college",
+      "story": "College Football Playoff expansion was sold as the ultimate prize, but coaches aren't buying it",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1526,
+      "output_tokens": 422,
+      "thinking_tokens": null,
+      "total_tokens": 1948,
+      "words": 317,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.64
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 2
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 4
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 11
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 26,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 14
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 69,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 7
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 11
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 18
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 12,
+      "eligible": 4
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 47,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 10,
+      "body_words": 7764,
+      "extraction_status": {
+        "extracted": 10,
+        "summary_only": 12
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 8,
+      "body_words": 6635,
+      "extraction_status": {
+        "extracted": 8,
+        "summary_only": 20,
+        "empty_article": 3,
+        "error": 11
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 21,
+      "body_words": 19980,
+      "extraction_status": {
+        "extracted": 21,
+        "summary_only": 22,
+        "empty_article": 1
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 17559,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 17982,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "source_count": 1,
+      "article_words": 888,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "source_count": 1,
+      "article_words": 1099,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "source_count": 1,
+      "article_words": 618,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Can $34,000 buy you a decent job in China? This family thought so",
+      "source_count": 1,
+      "article_words": 2449,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "House passes bill to limit stock trading by presidents, lawmakers",
+      "source_count": 1,
+      "article_words": 622,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Supreme Court grapples with Trump's third-country deportation policy",
+      "source_count": 1,
+      "article_words": 1159,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "House passes bill to avoid shutdown as broader Senate deal stalls",
+      "source_count": 1,
+      "article_words": 701,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "NFL Week 14 injuries: Updates on Jahmyr Gibbs, Joe Burrow, Cam Skattebo, Carnell Tate, more",
+      "source_count": 1,
+      "article_words": 1700,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Matt Hightower Named Inaugural Kansas High School Girls Flag Football Coach of the Year",
+      "source_count": 1,
+      "article_words": 736,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Guardians trade for Minor Leaguer Knorr, select 3 in Minors phase of Rule 5 Draft",
+      "source_count": 1,
+      "article_words": 951,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "2026 minor-league Rule 5 Draft: Five picks to know, including a former top Yankees prospect",
+      "source_count": 2,
+      "article_words": 2201,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "College Football Playoff expansion was sold as the ultimate prize, but coaches aren't buying it",
+      "source_count": 1,
+      "article_words": 658,
+      "status": "ready"
+    }
+  ],
+  "draft_validated": true,
+  "length_recovery": [],
+  "spoken_words": 3542,
+  "story_count": 12,
+  "target_words": [
+    3100,
+    3500
+  ],
+  "target_center": 3200,
+  "target_met": false,
+  "script_sha256": "34abb4b2ab72b41d87bbe32fdfed2232c37ea86f7a0b9ff95e0b947d04ab58ef",
+  "draft_seconds": 125.52,
+  "audio_seconds": 1562.3,
+  "audio_bytes": 24998060,
+  "audio_sha256": "104415ce5811651f8b9a3ac8d0d41cba76cfb77788ea310f4cec889bd9ba500a",
+  "render_seconds": 818.28,
+  "audio_validated": true
+}

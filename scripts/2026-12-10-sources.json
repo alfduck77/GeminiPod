@@ -1,0 +1,588 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-10T03:59:52+00:00",
+      "age_hours": 2.52,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "702109d3d71dfedaaff2f95b50f6bbac2fad5b873bcdcdb4e8afd37f046c5b63"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-10T00:00:10+00:00",
+      "age_hours": 6.51,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "056b9f3365d1fd0909430b368439fbe5ba4d6be7baf211ff7ac3c58d728e3969"
+    },
+    {
+      "id": "S101",
+      "category": "business",
+      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+      "publisher": "www.cnbc.com",
+      "published": "2026-12-09T23:24:09+00:00",
+      "age_hours": 7.11,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "c3ab449748be868f244251d2522942b6473698b682356fe8cfe7213ebe5008a1"
+    },
+    {
+      "id": "S151",
+      "category": "business",
+      "title": "Can $34,000 buy you a decent job in China? This family thought so",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-09T23:05:22+00:00",
+      "age_hours": 7.42,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "c64450e7fe528b8bb5a093b9163cff266c22da9f57fe01cd58b7f6cfd51c6c9e"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "House passes bill to limit stock trading by presidents, lawmakers",
+      "url": "https://www.cbsnews.com/news/house-passes-limits-stock-purchases",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-09T23:11:22+00:00",
+      "age_hours": 7.32,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "The Guardian"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "50f572b3582d9a2549904b28541eaa1654b7806ab495950519b9c33c9383e7f9"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "Supreme Court grapples with Trump's third-country deportation policy",
+      "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-09T18:12:33+00:00",
+      "age_hours": 12.3,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "bfe76120f8e4566cd38d3be62921c1a9e42a1764c0250b78d975779e8ac18be8"
+    },
+    {
+      "id": "S301",
+      "category": "politics",
+      "title": "House passes bill to avoid shutdown as broader Senate deal stalls",
+      "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-10T05:45:35+00:00",
+      "age_hours": 0.75,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "b38fdf10aca8417a0df744c4430794f06c68604a56ac82de39be1227d110f2f2"
+    },
+    {
+      "id": "S351",
+      "category": "nfl",
+      "title": "NFL Week 14 injuries: Updates on Jahmyr Gibbs, Joe Burrow, Cam Skattebo, Carnell Tate, more",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-injuries-update-on-jahmyr-gibbs-joe-burrow-cam-skattebo-more",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-10T00:43:20+00:00",
+      "age_hours": 5.79,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "7477e3b3da0dddef5d9c6a435d3f40812b48b912120f084daa2c9319159a5fa0"
+    },
+    {
+      "id": "S401",
+      "category": "nfl",
+      "title": "Matt Hightower Named Inaugural Kansas High School Girls Flag Football Coach of the Year",
+      "url": "https://www.chiefs.com/news/matt-hightower-named-inaugural-kansas-high-school-girls-flag-football-coach-of-the-year",
+      "publisher": "News",
+      "published": "2026-12-09T20:46:50+00:00",
+      "age_hours": 9.73,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "Kansas City Chiefs"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "25b489094ce8efab2a686bbf0fd7356e95ff145a79dd94dc472b8fba845c7b44"
+    },
+    {
+      "id": "S451",
+      "category": "mlb",
+      "title": "Breaking down the results from the Minor League phase of the Rule 5 Draft",
+      "url": "https://www.mlb.com/news/2026-rule-5-draft-minor-league-phase",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-09T20:58:00+00:00",
+      "age_hours": 9.55,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "MLB Trade Rumors",
+        "MLB.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "defdbded6484e955dd8c0bee109bb5d06ee0b8e86bf56d3bd42b9d0cd432f130"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "2026 minor-league Rule 5 Draft: Five picks to know, including a former top Yankees prospect",
+      "url": "https://www.cbssports.com/mlb/news/2026-minor-league-rule-5-draft",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-09T20:06:44+00:00",
+      "age_hours": 10.4,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "24fbef21aced925c6d1148806b0d70ca08386d7885715e04e3c4d2475624a328"
+    },
+    {
+      "id": "S502",
+      "category": "mlb",
+      "title": "Breaking down the results from the Minor League phase of the Rule 5 Draft",
+      "url": "https://www.mlb.com/news/2026-rule-5-draft-minor-league-phase",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-09T20:58:00+00:00",
+      "age_hours": 9.55,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "MLB Trade Rumors",
+        "MLB.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "defdbded6484e955dd8c0bee109bb5d06ee0b8e86bf56d3bd42b9d0cd432f130"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "College Football Playoff expansion was sold as the ultimate prize, but coaches aren't buying it",
+      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-expansion-coaches-not-buying-ultimate-prize",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-09T20:35:10+00:00",
+      "age_hours": 9.93,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "74a2b3c6c7fded2722d67bb0580f6cfc4094d91208d8cd887595022cf9aa57f5"
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 2
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 4
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 11
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 26,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 14
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 69,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 7
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 11
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 18
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 12,
+      "eligible": 4
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 47,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 10,
+      "body_words": 7764,
+      "extraction_status": {
+        "extracted": 10,
+        "summary_only": 12
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 8,
+      "body_words": 6635,
+      "extraction_status": {
+        "extracted": 8,
+        "summary_only": 20,
+        "empty_article": 3,
+        "error": 11
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 21,
+      "body_words": 19980,
+      "extraction_status": {
+        "extracted": 21,
+        "summary_only": 22,
+        "empty_article": 1
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 17559,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 17982,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "source_count": 1,
+      "article_words": 888,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "source_count": 1,
+      "article_words": 1099,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "source_count": 1,
+      "article_words": 618,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Can $34,000 buy you a decent job in China? This family thought so",
+      "source_count": 1,
+      "article_words": 2449,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "House passes bill to limit stock trading by presidents, lawmakers",
+      "source_count": 1,
+      "article_words": 622,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Supreme Court grapples with Trump's third-country deportation policy",
+      "source_count": 1,
+      "article_words": 1159,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "House passes bill to avoid shutdown as broader Senate deal stalls",
+      "source_count": 1,
+      "article_words": 701,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "NFL Week 14 injuries: Updates on Jahmyr Gibbs, Joe Burrow, Cam Skattebo, Carnell Tate, more",
+      "source_count": 1,
+      "article_words": 1700,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Matt Hightower Named Inaugural Kansas High School Girls Flag Football Coach of the Year",
+      "source_count": 1,
+      "article_words": 736,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Guardians trade for Minor Leaguer Knorr, select 3 in Minors phase of Rule 5 Draft",
+      "source_count": 1,
+      "article_words": 951,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "2026 minor-league Rule 5 Draft: Five picks to know, including a former top Yankees prospect",
+      "source_count": 2,
+      "article_words": 2201,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "College Football Playoff expansion was sold as the ultimate prize, but coaches aren't buying it",
+      "source_count": 1,
+      "article_words": 658,
+      "status": "ready"
+    }
+  ]
+}
