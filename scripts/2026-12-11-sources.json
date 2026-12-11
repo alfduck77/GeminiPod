@@ -1,0 +1,553 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "publisher": "www.federalreserve.gov",
+      "published": "2026-12-10T16:45:00+00:00",
+      "age_hours": 15.53,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "3173b93a29c3d337250403f81de5b681f0ea36cf4f162cecd5e9c931d215f261"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "What GWR renationalisation means for passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-11T06:20:05+00:00",
+      "age_hours": 1.95,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "adb8d844e81562317abe801813a358fcbc808f1ca746149904cccdfe4ed4dcbc"
+    },
+    {
+      "id": "S151",
+      "category": "business",
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-11T02:42:20+00:00",
+      "age_hours": 5.58,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "229a45d0695fd89f66bf3773468ca1141cf2ff3e7a44524a94e4fb2cbec1b345"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "Don McLean, singer of American Pie, dies at 81",
+      "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-11T01:06:31+00:00",
+      "age_hours": 7.17,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "2e95fa701018a883382bea0271e0849d40c737e610bf5e8aa08fcb1c0a402b3d"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "What to know about the new US ban on popular hemp products",
+      "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-11T00:50:27+00:00",
+      "age_hours": 7.44,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "83eeddc902f93ee2e62f64ef9fcde92f2d5263a2f9474521ec36f9ddb28c778a"
+    },
+    {
+      "id": "S301",
+      "category": "politics",
+      "title": "Jensen Huang faces House Intel Committee in classified hearing",
+      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-11T00:43:56+00:00",
+      "age_hours": 7.55,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "7402fea70ec4a56de521d847a83767e28a86aa14a6f3e1613f9e3b31356007f0"
+    },
+    {
+      "id": "S351",
+      "category": "nfl",
+      "title": "Trey Smith Named Kansas City Chiefs Club Winner For Walter Payton NFL Man of the Year Award Presented by Nationwide",
+      "url": "https://www.chiefs.com/news/trey-smith-named-kansas-city-chiefs-club-winner-for-walter-payton-nfl-man-of-the-year-award-presented-by-nationwide",
+      "publisher": "News",
+      "published": "2026-12-10T15:05:02+00:00",
+      "age_hours": 17.2,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "Kansas City Chiefs"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "9b852ec4963aa03caa75ab046a6504fdc30c4dbc97bd3d8c8087959d6f6b0309"
+    },
+    {
+      "id": "S451",
+      "category": "mlb",
+      "title": "Best debut season in each team's history",
+      "url": "https://www.mlb.com/news/best-debut-season-in-each-mlb-team-s-history",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-10T15:31:00+00:00",
+      "age_hours": 16.77,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "bcdd913b5496acade826bd8f00128984cf7a8a2dca6b3c4a86c2e9060bfafbd3"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "MLB CBA negotiations timeline: MLBPA rejects league's proposal to shorten regular season, expand playoffs",
+      "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-10T21:43:28+00:00",
+      "age_hours": 10.56,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "0f927b52d247bf2aaf0346fac9f1093f389ae9d50ab04d39558028092c551d5a"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "Wake Forest built a winner, then college football's food chain swallowed it whole",
+      "url": "https://www.cbssports.com/college-football/news/wake-forest-michigan-jake-dickert-college-football-playoff",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-10T22:41:17+00:00",
+      "age_hours": 9.59,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "ff7e0d64d83e2842457341f08621759136dfaf317eaaa77ee6f0e77fc8397ccf"
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 3
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 52,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 3
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 13
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 13
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 92,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 9
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 13,
+      "eligible": 4
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 16
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 12
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 45,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 46,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 8,
+      "body_words": 5957,
+      "extraction_status": {
+        "extracted": 8,
+        "summary_only": 13,
+        "error": 1
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 6,
+      "body_words": 5361,
+      "extraction_status": {
+        "extracted": 7,
+        "summary_only": 20,
+        "error": 8,
+        "empty_article": 7
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 21,
+      "body_words": 16769,
+      "extraction_status": {
+        "extracted": 21,
+        "summary_only": 22,
+        "empty_article": 1
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 24447,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 19164,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "source_count": 1,
+      "article_words": 394,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "What GWR renationalisation means for passengers",
+      "source_count": 1,
+      "article_words": 1167,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Who is Time Person of The Year Dario Amodei?",
+      "source_count": 1,
+      "article_words": 789,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "source_count": 1,
+      "article_words": 806,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Don McLean, singer of American Pie, dies at 81",
+      "source_count": 1,
+      "article_words": 1492,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Another measure to end Iran war clears the House with 4 GOP votes",
+      "source_count": 1,
+      "article_words": 318,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "What to know about the new US ban on popular hemp products",
+      "source_count": 1,
+      "article_words": 808,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Another measure to end Iran war clears the House with 4 GOP votes",
+      "source_count": 1,
+      "article_words": 318,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Jensen Huang faces House Intel Committee in classified hearing",
+      "source_count": 1,
+      "article_words": 1211,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Trey Smith Named Kansas City Chiefs Club Winner For Walter Payton NFL Man of the Year Award Presented by Nationwide",
+      "source_count": 1,
+      "article_words": 1431,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Prisco's Week 14 NFL picks: Packers upset Bills, Chiefs over Bengals and more",
+      "source_count": 1,
+      "article_words": 1011,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "The best debut seasons in Royals history",
+      "source_count": 1,
+      "article_words": 2820,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "MLB CBA negotiations timeline: MLBPA rejects league's proposal to shorten regular season, expand playoffs",
+      "source_count": 1,
+      "article_words": 2648,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "Wake Forest built a winner, then college football's food chain swallowed it whole",
+      "source_count": 1,
+      "article_words": 1085,
+      "status": "ready"
+    }
+  ]
+}

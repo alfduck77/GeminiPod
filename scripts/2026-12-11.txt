@@ -1,0 +1,124 @@
+HOST1: Welcome to the Gemini Daily Briefing for Friday, December 11, 2026. Let's start with the local weather. In Yorkville, Illinois, it is currently 31 degrees Fahrenheit and it feels like 24 degrees Fahrenheit. Current conditions: clear sky. Winds are blowing at 6 miles per hour.
+
+HOST2: Today, expect overcast, with a high of 43 degrees Fahrenheit and a low of 31 degrees Fahrenheit. The chance of precipitation is 3 percent, with winds up to 14 miles per hour. Tomorrow, expect light drizzle, with a high of 54 degrees Fahrenheit and a low of 35 degrees Fahrenheit. The chance of precipitation is 74 percent, with winds up to 22 miles per hour.
+
+HOST2: Now let's look at the latest developments in business and the financial markets.
+
+HOST1: Federal bank regulatory agencies issued a finalized rule designed to modernize the regulatory capital framework for financial institutions of all sizes. The updated policy streamlines existing requirements and aligns them more closely with risk while maintaining the overall safety and soundness of the banking system. 
+
+HOST2: This new framework implements the final components of the Basel III standards. It improves risk sensitivity, reduces complexity, and enhances transparency and consistency across banks. For the largest and most internationally active institutions, the rule simplifies risk-based calculations by requiring just one set rather than two. 
+
+HOST1: The policy also improves how the framework calibrates credit, market, and operational risks, and it reduces disincentives for mortgage lending by modifying requirements for originating and servicing mortgages. For institutions holding $100 billion or more in assets, the rule requires unrealized gains and losses on certain securities to be included in regulatory capital, subject to a transition period for newly covered banks. 
+
+HOST2: Alongside that primary policy, the Federal Reserve Board issued a second final rule to refine the measurement of systemic risk used to determine additional capital requirements for the largest and most complex bank holding companies. This second rule is substantially similar to the proposal originally issued in March. 
+
+HOST1: To provide broader context, large banks have more than doubled their pre-crisis capital levels since the financial crisis, adding an increase of more than $1 trillion. Following these finalized updates, the agencies anticipate that capital requirements will modestly decrease for large banks and moderately decrease for smaller banks, reflecting the traditional lending activities of smaller institutions. 
+
+HOST2: Looking ahead to next steps, the finalized rules are scheduled to take effect on January 1, 2028, with specific transition periods established for certain provisions. Complete details have been published through official Federal Register notices outlining the expanded standards and updated systemic risk report requirements.
+
+HOST1: Swindon-based Great Western Railway is returning to public ownership this weekend as part of the new Great British Railways structure, connecting London to the south-west of England and Wales. Transport Secretary Heidi Alexander called it a significant moment to put people first, though passengers traveling on Monday will not see immediate changes to staff, timetables, or green trains.
+
+HOST2: While the government has frozen train fares in England until March to save regular customers about £300 a year, Alexander could not commit to permanent price cuts. Rail engineer Gareth Dennis noted that government subsidies already reach £2bn annually, and significant Treasury investment in track capacity is required to truly lower ticket prices.
+
+HOST1: Passengers like David Jenkins and local commuters have expressed frustration with high costs and reliability issues, noting that driving is frequently cheaper. More than 1 in 5 GWR trains are delayed by 3 minutes or more, with the network facing additional seasonal strains from winter flooding and summer heatwaves.
+
+HOST2: Bruce Williamson of the passenger group Railfuture suggested that public ownership could create economies of scale and a unified perspective after decades of post-1990s fragmentation. Dennis added that integrating operations under Great British Railways should help the network respond more effectively to climate pressures, major events, and daily disruptions.
+
+HOST1: Physical updates across the network will be gradual, as GWR's remaining 250 trains will only be repainted during scheduled maintenance, while rolling stock will continue to be leased. Meanwhile, ministers have announced upgraded GBR Smart Wifi using satellite, 4G, and 5G connections.
+
+HOST2: Looking ahead, the government aims to bring all remaining private train operators into public ownership by 2027. Legislation to formally establish Great British Railways is expected to pass towards the end of next year.
+
+HOST1: Nvidia CEO Jensen Huang has announced a major shift in the company’s sales model to address concerns over national security. Testifying before the House Intelligence Committee, Huang pledged that Nvidia will now retain ownership of its AI systems throughout their entire useful life, rather than selling them outright to overseas customers.
+
+HOST2: This overhaul is a direct response to the unauthorized diversion of Nvidia’s advanced chips into China. While the US government has barred direct sales of these high-end chips to Chinese entities, Huang admitted that intermediary companies have been smuggling them into the country, fueling significant scrutiny from lawmakers regarding the firm's supply chain.
+
+HOST1: The new model aims to provide Nvidia with constant visibility into where every system is located and who is operating it. Huang also promised that the company will share intelligence with the US government to detect unauthorized end-use. This follows ongoing investigations into firms like Megaspeed, which has been under suspicion since 2024.
+
+HOST2: The context here is quite volatile. Huang recently returned to his CEO role just 11 days after stepping down amid a scandal involving an affair with a woman suspected of being a Chinese spy. He apologized to lawmakers for his poor judgment in leaving electronic devices unmonitored while traveling in China.
+
+HOST1: Lawmakers remain skeptical despite these proposed changes. Republican Congressman Pat Fallon questioned whether the situation stemmed from criminal activity or gross negligence, while Democrat Ami Bera noted the testimony raised more questions than answers. Both parties are signaling that further testimony from Nvidia leadership is likely required in the coming weeks.
+
+HOST2: Looking ahead, the pressure on the company is set to intensify. Congressional scrutiny is expected to continue, with Commerce Secretary Howard Lutnick scheduled to testify before the Senate Banking Committee next week. Lawmakers are also reportedly considering issuing subpoenas to Nvidia’s board of directors as they investigate how these security breaches occurred.
+
+HOST2: Let's turn to the latest developments in United States politics.
+
+HOST1: Official statements on Don McLean's Instagram account and website confirmed the legendary folk singer-songwriter passed away at a hospital in California on Thursday at age 81. According to the announcement, his cause of death was cardiac arrest brought on by complications of heart disease.
+
+HOST2: McLean was best known for his 1971 anthem American Pie, written when he was 24 years old. The eight-minute song reflected on the loss of innocence in American culture, centering on the 1959 plane crash that killed musicians Buddy Holly, Ritchie Valens, and JP Richardson.
+
+HOST1: The single topped US charts in 1972 and entered the National Recording Registry in 2017. Beyond American Pie, McLean achieved UK number-one hits with Vincent and his cover of Roy Orbison's Crying, eventually earning a 2004 induction into the Songwriters Hall of Fame.
+
+HOST2: His musical career began after overcoming severe childhood asthma in New Rochelle, New York, self-funding his 1970 debut album Tapestry. Remarkably, a 1971 concert performance by McLean at the Troubadour also inspired Lori Lieberman to write the feelings that became the classic hit Killing Me Softly.
+
+HOST1: While McLean performed as recently as October on his American Pie 55th Anniversary Tour and made his Grand Ole Opry debut in March 2024, his later years included public domestic abuse allegations from his ex-wife and daughter, which McLean consistently denied.
+
+HOST2: Following the announcement, tributes emerged from across the music industry, including Dave Davies of The Kinks, while his longtime girlfriend Paris Dylan shared on social media that she was beyond devastated. His enduring musical catalog remains preserved for posterity through his vast recordings and hall of fame honors.
+
+HOST1: A federal ban taking effect this Friday is set to clear most store-bought hemp gummies, drinks, and vapes off shelves nationwide. Congress restricted total THC levels to a maximum of 0.4mg per package inside a 2025 spending package, far below standard servings that typically contain up to 10mg of THC.
+
+HOST2: This market exploded after the 2018 Farm Bill removed low-THC hemp from the controlled substances list. While lawmakers originally focused on industrial applications like textiles, the law created a loophole allowing producers to synthesize cannabinoids into intoxicating products sold at grocery stores, petrol stations, liquor stores, and online.
+
+HOST1: The economic impact is staggering. US Hemp Roundtable lawyer Jonathan Miller warns that 95% of hemp products will become illegal, treating them like Schedule 1 narcotics and effectively shutting down a $30bn industry overnight. Up to 300,000 jobs are at risk, forcing businesses into immediate layoffs and fire sales.
+
+HOST2: Enforcement faces massive friction because 41 states permit medical marijuana and 24 allow recreational use. Paul Armentano of NORML notes that state officials likely will not reverse course to enforce the new federal restriction, while the federal government lacks the political will and manpower to police it locally.
+
+HOST1: Regarding next steps, high-profile lobbying efforts are underway to avert the shutdown. Donald Trump and podcaster Joe Rogan have reportedly called lawmakers directly to press them to stop the ban. Furthermore, industry observers note the restriction could reignite full cannabis legalization efforts when Democrats take control of Congress next year.
+
+HOST2: With just hours left before implementation, companies shipping products out of state via the US Postal Service face imminent closure. However, industry representatives emphasize that decisions are still being made behind closed doors, leaving open the slight possibility that lawmakers could act at the last minute to reverse course.
+
+HOST1: Nvidia CEO Jensen Huang returned to Capitol Hill for a classified hearing before the House Intelligence Committee. Huang admitted in his prepared remarks that his affair with Alice Huang, a suspected Chinese intelligence asset, was a serious personal mistake and reflected poor security judgment. He also stated he should have been more careful with personal devices in China.
+
+HOST2: Lawmakers expressed deep concerns following the session. The committee's top Democrat, Representative Jim Himes, called the matter a counterintelligence catastrophe and a massive government failure to protect sensitive equities. Republican Chairman Rick Crawford noted that while Huang was cooperative, he was disappointed by the CEO's inability to answer certain questions.
+
+HOST1: Republican Representative Dan Crenshaw highlighted that the fundamental question of whether Alice Huang was a Chinese asset remains unanswered, noting that Jensen Huang responded that he did not recall things numerous times. Representative Jason Crow criticized the administration for a stunning lack of response and investigation.
+
+HOST2: This appearance follows approximately 15 hours of questioning last week with the House Foreign Affairs Committee, the House China Committee, and the Senate Banking Committee. Lawmakers remain largely dissatisfied with responses regarding chip smuggling allegations involving Megaspeed, an affair with Alice Huang, and device security risks.
+
+HOST1: Huang testified that he did not think Alice Huang was a Chinese asset during their interactions, did not believe he passed sensitive information, and never received a defensive briefing from U.S. intelligence. China has denied that she was a spy, while the Justice Department continues its investigation.
+
+HOST2: Additionally, sources reported that Huang's Q-level security clearance was revoked after he resigned from Nvidia last month and was not restored when the company rehired him less than two weeks later. Huang stated he is working with his team to understand and strengthen the clearance processes.
+
+HOST2: Now let's move to the National Football League and the latest football news.
+
+HOST1: Guard Trey Smith has been named the Kansas City Chiefs’ club winner for the Walter Payton NFL Man of the Year Award. This honor recognizes players who excel on the field while demonstrating a steadfast commitment to creating a positive impact in their communities, both in Kansas City and his hometown of Jackson, Tennessee.
+
+HOST2: Smith’s philanthropic efforts are extensive, ranging from his work with the Smith Legacy Foundation to his annual football camp in Jackson. He has also been a dedicated advocate for food insecurity initiatives, including his "Trey’s Turkeys" program, and serves as the team’s ambassador for the American Heart Association’s CPR education efforts.
+
+HOST1: This nomination highlights a career defined by both performance and service. Since being drafted in 2021, Smith has started every game he has played. His advocacy is deeply personal, as he has used his platform to raise awareness for the National Blood Clot Alliance following his own health journey during his time at the University of Tennessee.
+
+HOST2: The significance of this award is underscored by the Chiefs' history, as the franchise is tied for the most winners in league history with five. As a club winner, Smith will wear a special helmet decal for the remainder of the season, and his designated nonprofit will receive a $40,000 donation.
+
+HOST1: Looking ahead, Smith is now in the running for the national honor, which will be announced at the NFL Honors ceremony on Saturday, February 13. Additionally, fans can participate in the Nationwide Charity Challenge by voting online or on social media, with the winner’s nonprofit receiving an extra $35,000 donation.
+
+HOST2: Turning to Major League Baseball, let's look at the latest developments.
+
+HOST1: When we look back at the most impactful debut seasons in Kansas City Royals history, Danny Tartabull’s 1987 campaign stands out as a truly monster performance. He arrived in Kansas City following a trade with the Seattle Mariners the previous December, and he immediately provided a massive boost to the lineup.
+HOST2: It really was a remarkable start for him. Tartabull played in 158 games that year, racking up 27 doubles, 34 home runs, and 101 RBIs. He finished the season with a.931 OPS, which highlights just how productive he was throughout his first year with the club.
+HOST1: What makes those numbers even more impressive is the context of the ballpark at the time. Back in 1987, Royals Stadium featured much more cavernous dimensions than it did in later years. The team didn't move the fences in by 10 feet until the period between 1995 and 2003.
+HOST2: That context is crucial for understanding his offensive output. It suggests that Tartabull was hitting in a much tougher environment than modern players, making his 34 homers even more significant. He proved his consistency by delivering a strong five-year stint with the Royals, totaling 124 home runs during that span.
+
+HOST1: Major League Baseball and the Players Association remain deadlocked as the 10th work stoppage in the sport’s history continues. During their first meeting since the lockout began, the union officially rejected a league proposal from October 8 that would have implemented a 154-game regular season and an expanded Division Series.
+
+HOST2: That proposal was contingent on the players accepting a salary cap and floor system, which the union views as a non-starter. While the league withdrew a previous escrow proposal, the players argue that the current cap-based framework still aims to suppress salaries and restrict player movement across the league.
+
+HOST1: Despite the impasse on core economic issues, there was some movement on non-economic matters. Both parties made progress regarding disciplinary procedures and official investigations. However, these discussions are overshadowed by the broader conflict over how league revenues are divided between team owners and the players’ union.
+
+HOST2: The stakes are high, as the lockout has already halted all major-league trades and signings. If a new collective bargaining agreement is not reached by mid-March 2027, there is a significant risk that the upcoming season will be delayed or abbreviated, which would impact both player compensation and national broadcast revenue.
+
+HOST1: The league maintains that a salary cap is essential for competitive balance and franchise values, while the union remains committed to its current bargaining position. With no immediate resolution in sight, the process remains defined by public posturing and the looming threat of further disruptions to the 2027 baseball calendar.
+
+HOST2: Finally, let's turn our attention to college football.
+
+HOST1: Wake Forest is currently enjoying its most successful season in school history, securing a third conference championship and setting a record for single-season wins. Yet, the program’s historic run is being overshadowed by the sudden departure of head coach Jake Dickert, who is leaving for Michigan just before the College Football Playoff begins.
+
+HOST2: This situation highlights the rigid, ingrained pecking order of college football. Despite signing a contract extension on November 12 and publicly committing to building the program together, Dickert chose to leave. While the timing of the coaching carousel is a factor, analysts emphasize that Dickert exercised his own agency in making this decision.
+
+HOST1: The disparity between these programs is stark. Wake Forest’s roster cost is under $15 million, the lowest among non-Boise State teams in the playoff. In contrast, Michigan’s roster investment is comfortably double that amount. For a coach, the move represents a shift toward a brand with deeper history and more consistent financial resources.
+
+HOST2: This isn't just about one coach; it reflects a broader reality where might makes right in the job market. While parity can exist on the field for a single season, the financial gap between programs remains a constant. Dickert’s choice serves as a cold reminder that even within Power Four conferences, clear stratas exist.
+
+HOST1: The implications for the team are immediate and difficult. What should have been a celebratory Heisman weekend for quarterback Gio Lopez will now be dominated by questions regarding the coaching staff. The focus has shifted from the team's historic playoff run to the uncertainty surrounding their leader’s exit before the postseason even concludes.
+
+HOST2: Looking ahead, this trend of coaches leaving teams with legitimate title hopes is likely to persist. As long as the sport maintains this specific food chain, the coaching carousel will continue to disrupt programs. Wake Forest is now effectively being sent back to its traditional station, illustrating the sport's harsh, bottom-line business model.
+
+HOST2: That's our Gemini Daily Briefing. Thanks for listening.

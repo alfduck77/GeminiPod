@@ -1,0 +1,1447 @@
+{
+  "date": "2026-12-11",
+  "pipeline_version": "story-v1",
+  "provider": "gemini",
+  "sections": {
+    "business": [
+      {
+        "status": "no_validated_story",
+        "slot": 2
+      },
+      {
+        "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+        "words": 302,
+        "restored": false,
+        "research_body_words": 394,
+        "source_ids": [
+          "S001"
+        ]
+      },
+      {
+        "title": "What GWR renationalisation means for passengers",
+        "words": 297,
+        "restored": false,
+        "research_body_words": 1167,
+        "source_ids": [
+          "S051"
+        ]
+      },
+      {
+        "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+        "words": 317,
+        "restored": false,
+        "research_body_words": 806,
+        "source_ids": [
+          "S151"
+        ]
+      }
+    ],
+    "nfl": [
+      {
+        "status": "no_validated_story",
+        "slot": 8
+      },
+      {
+        "title": "Trey Smith Named Kansas City Chiefs Club Winner For Walter Payton NFL Man of the Year Award Presented by Nationwide",
+        "words": 268,
+        "restored": false,
+        "research_body_words": 1431,
+        "source_ids": [
+          "S351"
+        ]
+      }
+    ],
+    "politics": [
+      {
+        "title": "Don McLean, singer of American Pie, dies at 81",
+        "words": 273,
+        "restored": false,
+        "research_body_words": 1492,
+        "source_ids": [
+          "S201"
+        ]
+      },
+      {
+        "title": "What to know about the new US ban on popular hemp products",
+        "words": 300,
+        "restored": false,
+        "research_body_words": 808,
+        "source_ids": [
+          "S251"
+        ]
+      },
+      {
+        "title": "Jensen Huang faces House Intel Committee in classified hearing",
+        "words": 307,
+        "restored": false,
+        "research_body_words": 1211,
+        "source_ids": [
+          "S301"
+        ]
+      }
+    ],
+    "mlb": [
+      {
+        "title": "The best debut seasons in Royals history",
+        "words": 201,
+        "restored": false,
+        "research_body_words": 2820,
+        "source_ids": [
+          "S451"
+        ]
+      },
+      {
+        "title": "MLB CBA negotiations timeline: MLBPA rejects league's proposal to shorten regular season, expand playoffs",
+        "words": 251,
+        "restored": false,
+        "research_body_words": 2648,
+        "source_ids": [
+          "S501"
+        ]
+      }
+    ],
+    "college": [
+      {
+        "title": "Wake Forest built a winner, then college football's food chain swallowed it whole",
+        "words": 325,
+        "restored": false,
+        "research_body_words": 1085,
+        "source_ids": [
+          "S551"
+        ]
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "category": "business",
+      "story": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 925,
+      "output_tokens": 284,
+      "thinking_tokens": null,
+      "total_tokens": 1209,
+      "rejected_turns": [],
+      "words": 207,
+      "errors": [
+        "Word count 207; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 1.7
+    },
+    {
+      "category": "business",
+      "story": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 60.17
+    },
+    {
+      "category": "business",
+      "story": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "model": "gemini-3.6-flash",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1223,
+      "output_tokens": 423,
+      "thinking_tokens": 5137,
+      "total_tokens": 6783,
+      "rejected_turns": [
+        {
+          "line": 5,
+          "reason": "missing or unknown source ID",
+          "rejected_turn": "HOST1: Regarding the rollout, when do these new regulations officially take effect for financial institutions?",
+          "cited_sources": [],
+          "unknown_source_ids": [],
+          "unsupported_numbers": []
+        }
+      ],
+      "words": 295,
+      "errors": [],
+      "status": "validated",
+      "seconds": 28.03
+    },
+    {
+      "category": "business",
+      "story": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1343,
+      "output_tokens": 407,
+      "thinking_tokens": null,
+      "total_tokens": 1750,
+      "words": 302,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.69
+    },
+    {
+      "category": "business",
+      "story": "What GWR renationalisation means for passengers",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1880,
+      "output_tokens": 338,
+      "thinking_tokens": null,
+      "total_tokens": 2218,
+      "words": 231,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.8
+    },
+    {
+      "category": "business",
+      "story": "What GWR renationalisation means for passengers",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 62.5
+    },
+    {
+      "category": "business",
+      "story": "What GWR renationalisation means for passengers",
+      "model": "gemini-3.6-flash",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2233,
+      "output_tokens": 413,
+      "thinking_tokens": 2807,
+      "total_tokens": 5453,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['money:GBP:150000000', 'money:GBP:2000000000']",
+          "rejected_turn": "HOST2: This move follows recent nationalizations of Greater Anglia and South Western Railway after 1990s privatization fragmented the network. Ending payments to private operators is expected to save £150 million a year. While English fares are frozen until March, saving some commuters around £300 annually, Alexander cautioned prices won't drop further because the network already receives £2 billion in yearly state subsidies [S051].",
+          "cited_sources": [
+            {
+              "id": "S051",
+              "title": "What GWR renationalisation means for passengers",
+              "normalized_numbers": [
+                "literal:150",
+                "literal:1990",
+                "literal:2",
+                "literal:4",
+                "literal:5",
+                "money:GBP:12",
+                "money:GBP:300",
+                "num:1",
+                "num:150",
+                "num:18",
+                "num:2027",
+                "num:250",
+                "num:3",
+                "num:313",
+                "num:43",
+                "num:4630",
+                "num:5",
+                "num:64",
+                "num:800"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "money:GBP:150000000",
+            "money:GBP:2000000000"
+          ]
+        }
+      ],
+      "words": 236,
+      "errors": [],
+      "status": "validated",
+      "seconds": 26.55
+    },
+    {
+      "category": "business",
+      "story": "What GWR renationalisation means for passengers",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2218,
+      "output_tokens": 434,
+      "thinking_tokens": null,
+      "total_tokens": 2652,
+      "words": 297,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.77
+    },
+    {
+      "category": "business",
+      "story": "Who is Time Person of The Year Dario Amodei?",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 4.31
+    },
+    {
+      "category": "business",
+      "story": "Who is Time Person of The Year Dario Amodei?",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1421,
+      "output_tokens": 472,
+      "thinking_tokens": null,
+      "total_tokens": 1893,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['num:2021']",
+          "rejected_turn": "HOST2: Amodei’s background is rooted in academia and major tech firms, including Google Brain and OpenAI, where he led the development of GPT-2 and GPT-3. In 2021, he co-founded Anthropic after leaving OpenAI due to disagreements with Sam Altman regarding AI safety. He is now a prominent voice advocating for stronger guardrails. [S101]",
+          "cited_sources": [
+            {
+              "id": "S101",
+              "title": "Who is Time Person of The Year Dario Amodei?",
+              "normalized_numbers": [
+                "literal:1.16",
+                "literal:1.5",
+                "literal:27",
+                "num:1",
+                "num:2",
+                "num:2020",
+                "num:2026",
+                "num:2027",
+                "num:3",
+                "num:43",
+                "num:5",
+                "pct:40"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2021"
+          ]
+        },
+        {
+          "line": 3,
+          "reason": "numeric literals absent from cited evidence: ['money:USD:1500000000000', 'money:USD:27000000000']",
+          "rejected_turn": "HOST1: His influence has grown alongside Anthropic’s market success. Since its IPO in November, the company’s value has surged to over $1.5 trillion, pushing Amodei’s net worth above $27 billion. However, this financial rise coincides with escalating concerns about the technology’s potential to break encryption or fuel cyber-attacks against critical infrastructure. [S101]",
+          "cited_sources": [
+            {
+              "id": "S101",
+              "title": "Who is Time Person of The Year Dario Amodei?",
+              "normalized_numbers": [
+                "literal:1.16",
+                "literal:1.5",
+                "literal:27",
+                "num:1",
+                "num:2",
+                "num:2020",
+                "num:2026",
+                "num:2027",
+                "num:3",
+                "num:43",
+                "num:5",
+                "pct:40"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "money:USD:1500000000000",
+            "money:USD:27000000000"
+          ]
+        }
+      ],
+      "words": 215,
+      "errors": [
+        "Word count 215; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 29.73
+    },
+    {
+      "category": "business",
+      "story": "Who is Time Person of The Year Dario Amodei?",
+      "model": "gemini-3.6-flash",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1740,
+      "output_tokens": 436,
+      "thinking_tokens": 2692,
+      "total_tokens": 4868,
+      "rejected_turns": [
+        {
+          "line": 1,
+          "reason": "numeric literals absent from cited evidence: ['money:USD:1500000000000', 'money:USD:27000000000']",
+          "rejected_turn": "HOST1: Time magazine has named Anthropic Chief Executive Dario Amodei as its 2026 Person of the Year, highlighting his central role in the rapid growth of artificial intelligence. This comes after Anthropic went public in November, with its shares currently trading around 40% above their initial public offering price, pushing the firm's market value past $1.5 trillion and Amodei's net worth above $27 billion. [S101]",
+          "cited_sources": [
+            {
+              "id": "S101",
+              "title": "Who is Time Person of The Year Dario Amodei?",
+              "normalized_numbers": [
+                "literal:1.16",
+                "literal:1.5",
+                "literal:27",
+                "num:1",
+                "num:2",
+                "num:2020",
+                "num:2026",
+                "num:2027",
+                "num:3",
+                "num:43",
+                "num:5",
+                "pct:40"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "money:USD:1500000000000",
+            "money:USD:27000000000"
+          ]
+        },
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['num:2021']",
+          "rejected_turn": "HOST2: Before co-founding Anthropic, the 43-year-old biophysics PhD from Princeton worked at Baidu, Google Brain, and OpenAI, where he led research on models like GPT-2 and GPT-3. He left OpenAI in 2020 following disagreements with chief executive Sam Altman over AI safety, eventually launching Anthropic in 2021 alongside his sister Daniela and five other former OpenAI employees. [S101]",
+          "cited_sources": [
+            {
+              "id": "S101",
+              "title": "Who is Time Person of The Year Dario Amodei?",
+              "normalized_numbers": [
+                "literal:1.16",
+                "literal:1.5",
+                "literal:27",
+                "num:1",
+                "num:2",
+                "num:2020",
+                "num:2026",
+                "num:2027",
+                "num:3",
+                "num:43",
+                "num:5",
+                "pct:40"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2021"
+          ]
+        }
+      ],
+      "words": 180,
+      "errors": [
+        "Word count 180; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 23.02
+    },
+    {
+      "category": "business",
+      "story": "Who is Time Person of The Year Dario Amodei?",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1674,
+      "output_tokens": 389,
+      "thinking_tokens": null,
+      "total_tokens": 2063,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['num:2021']",
+          "rejected_turn": "HOST2: Amodei studied at the California Institute of Technology, earned a biophysics doctorate from Princeton, and worked at Baidu, Google Brain, and OpenAI before co-founding Anthropic in 2021 after disagreements over safety [S101]. He has since warned that increasingly powerful systems pose catastrophic risks, urging a slower pace of development [S101]. In a recent interview, he criticized tech leaders like Mark Zuckerberg and Jensen Huang for failing to grasp how unpredictable complex AI is compared to traditional software [S101].",
+          "cited_sources": [
+            {
+              "id": "S101",
+              "title": "Who is Time Person of The Year Dario Amodei?",
+              "normalized_numbers": [
+                "literal:1.16",
+                "literal:1.5",
+                "literal:27",
+                "num:1",
+                "num:2",
+                "num:2020",
+                "num:2026",
+                "num:2027",
+                "num:3",
+                "num:43",
+                "num:5",
+                "pct:40"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2021"
+          ]
+        }
+      ],
+      "words": 193,
+      "errors": [
+        "Word count 193; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 1.75
+    },
+    {
+      "category": "business",
+      "story": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 4.37
+    },
+    {
+      "category": "business",
+      "story": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1399,
+      "output_tokens": 416,
+      "thinking_tokens": null,
+      "total_tokens": 1815,
+      "words": 317,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.96
+    },
+    {
+      "category": "politics",
+      "story": "Don McLean, singer of American Pie, dies at 81",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2394,
+      "output_tokens": 257,
+      "thinking_tokens": null,
+      "total_tokens": 2651,
+      "rejected_turns": [],
+      "words": 153,
+      "errors": [
+        "Word count 153; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 1.59
+    },
+    {
+      "category": "politics",
+      "story": "Don McLean, singer of American Pie, dies at 81",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2665,
+      "output_tokens": 386,
+      "thinking_tokens": null,
+      "total_tokens": 3051,
+      "words": 261,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.42
+    },
+    {
+      "category": "politics",
+      "story": "Don McLean, singer of American Pie, dies at 81",
+      "model": "gemini-3.6-flash",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2795,
+      "output_tokens": 409,
+      "thinking_tokens": 3446,
+      "total_tokens": 6650,
+      "words": 273,
+      "errors": [],
+      "status": "validated",
+      "seconds": 30.85
+    },
+    {
+      "category": "politics",
+      "story": "What to know about the new US ban on popular hemp products",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1414,
+      "output_tokens": 411,
+      "thinking_tokens": null,
+      "total_tokens": 1825,
+      "rejected_turns": [
+        {
+          "line": 5,
+          "reason": "numeric literals absent from cited evidence: ['money:USD:30000000000']",
+          "rejected_turn": "HOST1: Miller also projects that this will virtually shut down a 30 billion dollar industry overnight and put up to 300,000 jobs at risk [S251]. Businesses are already executing fire sales and laying off workers as they navigate the impending enforcement [S251].",
+          "cited_sources": [
+            {
+              "id": "S251",
+              "title": "What to know about the new US ban on popular hemp products",
+              "normalized_numbers": [
+                "literal:0.4",
+                "literal:10",
+                "literal:23",
+                "literal:30",
+                "num:1",
+                "num:2018",
+                "num:2025",
+                "num:24",
+                "num:300000",
+                "num:41",
+                "pct:0.3",
+                "pct:95"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "money:USD:30000000000"
+          ]
+        }
+      ],
+      "words": 225,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.55
+    },
+    {
+      "category": "politics",
+      "story": "What to know about the new US ban on popular hemp products",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1771,
+      "output_tokens": 374,
+      "thinking_tokens": null,
+      "total_tokens": 2145,
+      "rejected_turns": [
+        {
+          "line": 4,
+          "reason": "numeric literals absent from cited evidence: ['money:USD:30000000000']",
+          "rejected_turn": "HOST2: The implications are severe. Jonathan Miller of the US Hemp Roundtable warns that roughly 95% of current hemp products will become illegal, potentially being classified as Schedule 1 narcotics. This could effectively shut down a $30 billion industry and threaten up to 300,000 jobs as businesses scramble to clear inventory [S251].",
+          "cited_sources": [
+            {
+              "id": "S251",
+              "title": "What to know about the new US ban on popular hemp products",
+              "normalized_numbers": [
+                "literal:0.4",
+                "literal:10",
+                "literal:23",
+                "literal:30",
+                "num:1",
+                "num:2018",
+                "num:2025",
+                "num:24",
+                "num:300000",
+                "num:41",
+                "pct:0.3",
+                "pct:95"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "money:USD:30000000000"
+          ]
+        }
+      ],
+      "words": 202,
+      "errors": [
+        "Word count 202; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 27.54
+    },
+    {
+      "category": "politics",
+      "story": "What to know about the new US ban on popular hemp products",
+      "model": "gemini-3.6-flash",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1726,
+      "output_tokens": 423,
+      "thinking_tokens": 4388,
+      "total_tokens": 6537,
+      "words": 300,
+      "errors": [],
+      "status": "validated",
+      "seconds": 24.29
+    },
+    {
+      "category": "politics",
+      "story": "Jensen Huang faces House Intel Committee in classified hearing",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1902,
+      "output_tokens": 435,
+      "thinking_tokens": null,
+      "total_tokens": 2337,
+      "words": 307,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.74
+    },
+    {
+      "category": "nfl",
+      "story": "Trey Smith Named Kansas City Chiefs Club Winner For Walter Payton NFL Man of the Year Award Presented by Nationwide",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2348,
+      "output_tokens": 239,
+      "thinking_tokens": null,
+      "total_tokens": 2587,
+      "rejected_turns": [],
+      "words": 155,
+      "errors": [
+        "Word count 155; required 190-320"
+      ],
+      "status": "rejected",
+      "seconds": 1.16
+    },
+    {
+      "category": "nfl",
+      "story": "Trey Smith Named Kansas City Chiefs Club Winner For Walter Payton NFL Man of the Year Award Presented by Nationwide",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2601,
+      "output_tokens": 368,
+      "thinking_tokens": null,
+      "total_tokens": 2969,
+      "words": 268,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.78
+    },
+    {
+      "category": "nfl",
+      "story": "Prisco's Week 14 NFL picks: Packers upset Bills, Chiefs over Bengals and more",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1645,
+      "output_tokens": 247,
+      "thinking_tokens": null,
+      "total_tokens": 1892,
+      "rejected_turns": [],
+      "words": 145,
+      "errors": [
+        "Word count 145; required 190-320"
+      ],
+      "status": "rejected",
+      "seconds": 1.31
+    },
+    {
+      "category": "nfl",
+      "story": "Prisco's Week 14 NFL picks: Packers upset Bills, Chiefs over Bengals and more",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1906,
+      "output_tokens": 462,
+      "thinking_tokens": null,
+      "total_tokens": 2368,
+      "rejected_turns": [],
+      "words": 324,
+      "errors": [
+        "Word count 324; required 190-320"
+      ],
+      "status": "rejected",
+      "seconds": 2.53
+    },
+    {
+      "category": "nfl",
+      "story": "Prisco's Week 14 NFL picks: Packers upset Bills, Chiefs over Bengals and more",
+      "model": "gemini-3.6-flash",
+      "target": 250,
+      "minimum": 190,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 62.14
+    },
+    {
+      "category": "nfl",
+      "story": "Prisco's Week 14 NFL picks: Packers upset Bills, Chiefs over Bengals and more",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2121,
+      "output_tokens": 230,
+      "thinking_tokens": null,
+      "total_tokens": 2351,
+      "rejected_turns": [],
+      "words": 142,
+      "errors": [
+        "Word count 142; required 190-320"
+      ],
+      "status": "rejected",
+      "seconds": 1.05
+    },
+    {
+      "category": "mlb",
+      "story": "The best debut seasons in Royals history",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4555,
+      "output_tokens": 198,
+      "thinking_tokens": null,
+      "total_tokens": 4753,
+      "rejected_turns": [],
+      "words": 113,
+      "errors": [
+        "Word count 113; required 150-270"
+      ],
+      "status": "rejected",
+      "seconds": 1.13
+    },
+    {
+      "category": "mlb",
+      "story": "The best debut seasons in Royals history",
+      "model": "gemini-3.1-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4767,
+      "output_tokens": 380,
+      "thinking_tokens": null,
+      "total_tokens": 5147,
+      "rejected_turns": [
+        {
+          "line": 5,
+          "reason": "numeric literals absent from cited evidence: ['num:1991']",
+          "rejected_turn": "HOST1: His success didn't stop after that debut, either. He continued to evolve as a hitter, eventually leading all of Major League Baseball with a .593 slugging percentage during his 1991 season. That year also saw him earn a well-deserved selection to the All-Star team, cementing his legacy in Kansas City [S451].",
+          "cited_sources": [
+            {
+              "id": "S451",
+              "title": "Best debut season in each team's history",
+              "normalized_numbers": [
+                "date:01-02",
+                "date:01-03",
+                "date:02-03",
+                "date:04-25",
+                "date:05-05",
+                "date:06-01",
+                "date:06-17",
+                "date:07-31",
+                "literal:10",
+                "literal:167",
+                "literal:21",
+                "literal:265",
+                "literal:270",
+                "literal:316",
+                "literal:317",
+                "literal:323",
+                "literal:327",
+                "literal:337",
+                "literal:350",
+                "literal:351",
+                "literal:353",
+                "literal:359",
+                "literal:371",
+                "literal:376",
+                "literal:381",
+                "literal:391",
+                "literal:406",
+                "literal:410",
+                "literal:436",
+                "literal:453",
+                "literal:457",
+                "literal:500",
+                "literal:530",
+                "literal:532",
+                "literal:545",
+                "literal:557",
+                "literal:581",
+                "literal:593",
+                "literal:598",
+                "literal:609",
+                "literal:627",
+                "literal:637",
+                "literal:847",
+                "literal:884",
+                "literal:931",
+                "literal:939",
+                "money:USD:14000000",
+                "money:USD:28000000",
+                "money:USD:500000",
+                "money:USD:68000000",
+                "money:USD:70000000",
+                "num:0",
+                "num:0.55",
+                "num:0.83",
+                "num:0.98",
+                "num:1",
+                "num:1.1",
+                "num:1.44",
+                "num:1.5",
+                "num:1.52",
+                "num:1.53",
+                "num:1.55",
+                "num:1.583",
+                "num:10",
+                "num:101",
+                "num:107",
+                "num:11",
+                "num:11.8",
+                "num:114",
+                "num:116",
+                "num:12",
+                "num:120",
+                "num:1200000",
+                "num:121",
+                "num:122",
+                "num:123",
+                "num:124",
+                "num:126",
+                "num:127",
+                "num:13",
+                "num:130",
+                "num:135",
+                "num:137",
+                "num:14",
+                "num:142",
+                "num:144",
+                "num:145",
+                "num:150",
+                "num:156",
+                "num:158",
+                "num:17",
+                "num:172",
+                "num:176",
+                "num:18",
+                "num:1920",
+                "num:1939",
+                "num:1951",
+                "num:1960",
+                "num:1964",
+                "num:1965"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:1991"
+          ]
+        }
+      ],
+      "words": 201,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.71
+    },
+    {
+      "category": "mlb",
+      "story": "MLB CBA negotiations timeline: MLBPA rejects league's proposal to shorten regular season, expand playoffs",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3779,
+      "output_tokens": 275,
+      "thinking_tokens": null,
+      "total_tokens": 4054,
+      "words": 190,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.5
+    },
+    {
+      "category": "mlb",
+      "story": "MLB CBA negotiations timeline: MLBPA rejects league's proposal to shorten regular season, expand playoffs",
+      "model": "gemini-3.1-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4069,
+      "output_tokens": 343,
+      "thinking_tokens": null,
+      "total_tokens": 4412,
+      "words": 251,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.58
+    },
+    {
+      "category": "college",
+      "story": "Wake Forest built a winner, then college football's food chain swallowed it whole",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1828,
+      "output_tokens": 287,
+      "thinking_tokens": null,
+      "total_tokens": 2115,
+      "rejected_turns": [],
+      "words": 196,
+      "errors": [
+        "Word count 196; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 1.54
+    },
+    {
+      "category": "college",
+      "story": "Wake Forest built a winner, then college football's food chain swallowed it whole",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2125,
+      "output_tokens": 441,
+      "thinking_tokens": null,
+      "total_tokens": 2566,
+      "words": 325,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.05
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 3
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 52,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 3
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 13
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 13
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 92,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 9
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 13,
+      "eligible": 4
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 16
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 12
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 45,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 46,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 8,
+      "body_words": 5957,
+      "extraction_status": {
+        "extracted": 8,
+        "summary_only": 13,
+        "error": 1
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 6,
+      "body_words": 5361,
+      "extraction_status": {
+        "extracted": 7,
+        "summary_only": 20,
+        "error": 8,
+        "empty_article": 7
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 21,
+      "body_words": 16769,
+      "extraction_status": {
+        "extracted": 21,
+        "summary_only": 22,
+        "empty_article": 1
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 24447,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 19164,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "source_count": 1,
+      "article_words": 394,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "What GWR renationalisation means for passengers",
+      "source_count": 1,
+      "article_words": 1167,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Who is Time Person of The Year Dario Amodei?",
+      "source_count": 1,
+      "article_words": 789,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "source_count": 1,
+      "article_words": 806,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Don McLean, singer of American Pie, dies at 81",
+      "source_count": 1,
+      "article_words": 1492,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Another measure to end Iran war clears the House with 4 GOP votes",
+      "source_count": 1,
+      "article_words": 318,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "What to know about the new US ban on popular hemp products",
+      "source_count": 1,
+      "article_words": 808,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Another measure to end Iran war clears the House with 4 GOP votes",
+      "source_count": 1,
+      "article_words": 318,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Jensen Huang faces House Intel Committee in classified hearing",
+      "source_count": 1,
+      "article_words": 1211,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Trey Smith Named Kansas City Chiefs Club Winner For Walter Payton NFL Man of the Year Award Presented by Nationwide",
+      "source_count": 1,
+      "article_words": 1431,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Prisco's Week 14 NFL picks: Packers upset Bills, Chiefs over Bengals and more",
+      "source_count": 1,
+      "article_words": 1011,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "The best debut seasons in Royals history",
+      "source_count": 1,
+      "article_words": 2820,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "MLB CBA negotiations timeline: MLBPA rejects league's proposal to shorten regular season, expand playoffs",
+      "source_count": 1,
+      "article_words": 2648,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "Wake Forest built a winner, then college football's food chain swallowed it whole",
+      "source_count": 1,
+      "article_words": 1085,
+      "status": "ready"
+    }
+  ],
+  "draft_validated": true,
+  "length_recovery": [],
+  "spoken_words": 2949,
+  "story_count": 10,
+  "target_words": [
+    3100,
+    3500
+  ],
+  "target_center": 3200,
+  "target_met": false,
+  "script_sha256": "85a6f6fd4b7be4dacb121096a99b2d7e07c328cadd6a0d75480cdf82b71ef685",
+  "draft_seconds": 431.32,
+  "audio_seconds": 1324.42,
+  "audio_bytes": 21192236,
+  "audio_sha256": "5d07c2ade3bdc1c387a5d15dfacf2fb7cf7fd165e1f2f92345f83a3234b30678",
+  "render_seconds": 470.91,
+  "audio_validated": true
+}
