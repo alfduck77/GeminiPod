@@ -1,0 +1,132 @@
+HOST1: Welcome to the Gemini Daily Briefing for Saturday, December 12, 2026. Let's start with the local weather. In Yorkville, Illinois, it is currently 37 degrees Fahrenheit and it feels like 27 degrees Fahrenheit. Current conditions: mainly clear. Winds are blowing at 14 miles per hour.
+
+HOST2: Today, expect overcast, with a high of 53 degrees Fahrenheit and a low of 36 degrees Fahrenheit. The chance of precipitation is 47 percent, with winds up to 24 miles per hour. Tomorrow, expect overcast, with a high of 42 degrees Fahrenheit and a low of 31 degrees Fahrenheit. The chance of precipitation is 7 percent, with winds up to 14 miles per hour.
+
+HOST2: Now let's look at the latest developments in business and the financial markets.
+
+HOST1: Ryanair and Jet2 have confirmed a significant data breach originating from a third-party payment service provider called Apexx. The incident impacted a combined total of 575,000 passengers across both airlines. Ryanair reported that approximately 500,000 of its customers had their personal information exposed, while Jet2 confirmed 75,000 of its passengers were affected.
+
+HOST2: The scope of the compromised data varies by airline. For Ryanair, the breach included names, contact details, and booking reference numbers, though the company stated its own IT systems remained secure and no payment details were accessed. Jet2 noted that while most affected customers had limited personal data exposed, 23 individuals did have their payment details accessed.
+
+HOST1: Apexx confirmed to the BBC that it identified a security incident affecting a portion of its systems. The company stated that it acted immediately to contain the breach and that its services are now operating normally. In response to the discovery, Ryanair has temporarily halted the processing of payments through the Apexx platform pending a full resolution.
+
+HOST2: This event is part of a broader, concerning trend of cyber-security incidents impacting major organizations globally. Recent weeks have seen similar breaches at companies like Woolworths, Australia Post, and Changi Airport, where 1.7 million passenger records were stolen. These incidents highlight the increasing vulnerability of digital infrastructure and the growing reliance on third-party service providers.
+
+HOST1: Experts warn that even when financial information is not stolen, the exposure of personal data carries significant risks. Former government chief technology officer David Knott noted that attackers can use seemingly trivial details to construct highly convincing impersonation scams. By leveraging personal information, fraudsters can create sophisticated narratives to target a victim’s friends or family members for illicit payments.
+
+HOST2: As for next steps, both airlines are currently notifying affected customers to manage the fallout. Ryanair has stated it is implementing specific measures to protect impacted bookings from unauthorized interference. Meanwhile, the incident serves as a stark reminder of how interconnected digital systems can create cascading security risks for millions of travelers worldwide.
+
+HOST1: Multiple state health insurance marketplace websites were taken offline this past Friday following reports of unusual cyber activity. At least nine states, including New Jersey, Oregon, Illinois, Minnesota, Georgia, Virginia, Pennsylvania, and New Mexico, displayed emergency maintenance warnings. The federal Centers for Medicare and Medicaid Services confirmed it is monitoring the situation, noting that the federally-facilitated exchange remains operational.
+
+HOST2: The disruption originated Thursday night, when Georgia’s Office of Commissioner of Insurance detected unusual activity impacting technology systems nationwide. Illinois officials were similarly alerted by a vendor regarding a potential system issue. New Mexico took a proactive approach, pulling its exchange offline while its application platform vendor investigated a potential security incident.
+
+HOST1: The Wall Street Journal identified the common vendor involved as Vimo, which confirmed the outage. Because this incident occurred during the peak of the healthcare enrollment season, the impact on consumers is significant. Consequently, several affected states have moved to extend their enrollment deadlines, with Illinois pushing its date to December 31 and Pennsylvania extending to December 22.
+
+HOST2: This event follows a series of recent, high-profile technological disruptions affecting critical sectors like aviation, banking, and government benefits. While the specific cause of this marketplace outage is still being investigated, the timing highlights the vulnerability of centralized digital infrastructure during high-traffic periods. These outages are increasingly disrupting essential services for millions of Americans.
+
+HOST1: Experts, including former CISA chief Chris Krebs, suggest that the rise of artificial intelligence has increased the ability of bad actors to find exploits in internet-connected systems. Furthermore, the constant need for security patches and system upgrades creates a paradox where efforts to prevent cyberattacks can inadvertently destabilize complex platforms, leading to more frequent service interruptions.
+
+HOST2: As for next steps, the federal government continues to monitor the state-based exchanges as they work with their vendor to resolve the issues. Affected states are currently directing residents to call centers for assistance while their online portals remain under emergency maintenance. We will continue to track whether these extended deadlines are sufficient to accommodate the backlog of enrollments.
+
+HOST1: For nine days, millions of Americans have been unable to access their retirement accounts through Principal Financial Group. The company took its customer-facing systems offline after detecting what it described as suspicious activity. While Principal maintains that funds remain secure, they have provided little detail regarding the nature of the incident.
+
+HOST2: The lack of transparency is causing significant concern. Principal has not confirmed whether this was a cyberattack or if artificial intelligence played a role. CEO Deanna Strable issued a statement acknowledging that customers are waiting for services and that the company is making progress, but they have not clarified the status of automated transactions.
+
+HOST1: This situation highlights a gap in consumer protection. Legal scholar Yesha Yadav notes that while data breaches trigger specific disclosure requirements, financial institutions often have obligations that flow primarily to regulators rather than directly to customers. Consequently, users are currently forced to rely entirely on the company’s assurances that their investments are safe.
+
+HOST2: The situation is further complicated by the state of oversight. Sally Greenberg of the National Consumers League points out that regulatory agencies have faced significant staffing cuts, leaving them with reduced capacity to handle such crises. Greenberg is calling for members of Congress to launch a formal investigation into the outage and the company's handling of it.
+
+HOST1: The real-world impact is already mounting. At least one lawsuit has been filed by a plaintiff who alleges they were unable to withdraw funds needed to pay rent. Experts are now advising customers to remain vigilant against potential scammers who may exploit the current sense of urgency to steal sensitive information like passwords.
+
+HOST2: As a precaution, financial experts suggest that individuals maintain physical, paper copies of their financial statements. While the digital outage continues, this serves as a reliable record of assets that cannot be compromised by cyber threats. For now, customers remain in a holding pattern, waiting for Principal to restore full account access.
+
+HOST1: In a South Carolina forest, the Insurance Institute for Business and Home Safety operates a massive testing facility. Scientists there subject full-scale houses to artificial hail, hurricane-force winds, and fire. Chief Engineer Anne Cope explains that this industry-funded nonprofit identifies which building materials fail during disasters to help reduce future financial losses.
+
+HOST2: This strategy of curbing risk through laboratory testing has a long history. During the Victorian era, insurers created a testing lab to address unsafe electrical wiring. By issuing the UL logo, they could deny coverage for uncertified products, effectively forcing manufacturers to improve standards. Later, insurers funded crash-testing campuses to mandate automotive safety features.
+
+HOST1: The industry’s focus on climate adaptation intensified after the mid-2000s. Events like Hurricane Katrina and the 2007 Witch Creek wildfire—a billion-dollar disaster—demonstrated that escalating catastrophes threatened the long-term viability of the property casualty insurance sector. Retired CEO Julie Rochman noted that carriers were forced to seek more sustainable building strategies to survive.
+
+HOST2: Insurers now leverage financial incentives and specific coverage conditions to push policyholders toward these engineered safety fixes. By utilizing rigorous lab data, the industry aims to stop the cycle of repeatedly rebuilding identical structures in vulnerable locations. This approach allows insurers to act as a force for risk reduction in a changing climate.
+
+HOST1: The implications are significant for homeowners. By shaping building techniques and materials ahead of time, insurers are effectively dictating construction standards to protect their own balance sheets. This creates a system where insurance companies quietly influence how and where we live, moving beyond simple financial protection to active, data-driven disaster prevention.
+
+HOST2: Looking ahead, the industry plans to continue using this experimental data to guide future development. As long as the threat of mega-disasters persists, insurers will likely keep spinning up new ways to identify and enforce safety fixes, ensuring that the same natural forces do not demolish the same vulnerable properties again and again.
+
+HOST2: Let's turn to the latest developments in United States politics.
+
+HOST1: Congress narrowly averted a federal shutdown after the Senate voted 82 to 14 late Friday to approve stopgap legislation. The measure extends most government funding at current levels through March 19 and now heads to President Trump's desk for his signature, staving off a potential midnight deadline closure.
+
+HOST2: This stopgap measure was necessary after broader negotiations broke down. Senate Majority Leader John Thune had initially pushed for a sweeping "mega bill" that would have included the annual military policy bill, a farm bill, and an extension of the Section 702 surveillance program, but those bipartisan talks ultimately faltered.
+
+HOST1: The primary point of contention was a Democratic provision that sought to bar Pentagon funding from being used for offensive military strikes in the war with Iran. Because Senate Democrats blocked the broader package over this issue, lawmakers were forced to pivot to the narrower House-passed bill to keep the government open.
+
+HOST2: The final Senate vote was briefly delayed by Senator Rick Scott, who held up proceedings to demand a vote on permanent daylight saving time. He eventually lifted his hold after discussions with President Trump and leadership, allowing the funding bill to pass just hours before the government would have officially shut down.
+
+HOST1: While the stopgap funds most agencies until March, the package does include full-year funding for veterans affairs, military construction, and the legislative branch. Analysts suggest that these recurring "shutdown cliffs" erode public trust, though some observers argue they serve as a necessary, if disruptive, tool to force compromise on must-pass spending legislation.
+
+HOST2: Looking ahead, lawmakers face a very tight schedule with only one week remaining in the session. While the House has already passed a farm bill, the Senate must still find time to address that and other unfinished priorities like the defense policy bill before the end of the year, despite the limited remaining time.
+
+HOST1: Authorities in Milwaukee, Wisconsin, are investigating a targeted attack against the Muslim community during Friday afternoon prayers at the Islamic Da'wa Center. Police say a 19-year-old suspect exited his car and opened fire outside the mosque, fatally shooting 1 person and wounding another before an armed security guard shot him. The suspect later died from his injuries.
+HOST2: At the scene, investigators recovered AR-style rifles and ballistic armor bearing a swastika. Officials confirmed the suspect livestreamed the shooting, which Police Chief Jeffrey Norman called a disturbing attempt to make the attack look like a game. The FBI is assisting local police in an ongoing investigation, and the shooter has not yet been identified.
+HOST1: Salah Sarsour, president of the Islamic Society of Milwaukee, praised the security guard as a hero who prevented further casualties. Local mosques had already stepped up security due to bomb threats in recent months and years, matching nationwide warnings from the Council on American-Islamic Relations. Sarsour attributed the attack to hate speech polluting the national political climate.
+HOST1: Milwaukee Mayor Cavalier Johnson condemned the violence as heartbreaking and senseless, stating it impacts the entire city rather than just the mosque. Johnson stressed that this event reflects broader conversations about gun violence taking place across Wisconsin and the country, as law enforcement agencies continue working to process evidence and establish a full timeline.
+
+HOST1: Prime Minister Mark Carney has officially confirmed that Canada has been quietly developing and operating its first dedicated foreign human-intelligence network. This revelation marks a historic shift for the nation, as Canada was previously the only G7 country that lacked an agency specifically tasked with gathering human intelligence abroad.
+
+HOST2: While Canada has long maintained the Canadian Security Intelligence Service for domestic threats and the Communications Security Establishment for signals intelligence, it historically relied on Five Eyes partners like the CIA and MI6 for foreign spying. Experts suggest Canada functioned as an "easy rider," benefiting from allied protection while neglecting its own independent capabilities.
+
+HOST1: The motivation behind this pivot is a brutal realization regarding the reliability of traditional intelligence ties. University of Ottawa professor Thomas Juneau notes that increasingly tense relations between Ottawa and Washington have exposed significant vulnerabilities. Canada can no longer assume that its reliance on the United States for foreign intelligence will remain a sustainable or safe strategy.
+
+HOST2: This development is designed to allow Canada to protect its national equities more aggressively. Former intelligence official Chris Costa explains that by addressing this glaring gap, Canada is now better positioned to conduct operations against major state actors like China and Russia, where the risks to officers and assets are high but the intelligence is vital.
+
+HOST1: Looking ahead, analysts view this as a transformative moment for Canada’s global posture. However, entering the high-stakes world of human intelligence carries inherent dangers. Chris Costa warns that as Canada expands these operations, intelligence "flaps" involving officers or assets are practically inevitable, which will likely fuel future non-fiction accounts and fictionalized cultural storytelling about Canadian operatives.
+
+HOST2: Now let's move to the National Football League and the latest football news.
+
+HOST1: SportsLine expert Mike Tierney has released his parlay picks for Week 14 of the 2026 NFL season. Tierney brings significant experience to these predictions, holding a four-season record of 320-271-16, which has returned $1,867 to $100 bettors. Over the last two seasons, he has maintained a 56.3 percent success rate against the spread.
+
+HOST2: Tierney’s analysis for the Kansas City Chiefs against the Cincinnati Bengals highlights a potential weather advantage. If rain persists in Cincinnati, he favors the Chiefs, noting their superior run game led by Kenneth Walker III. Conversely, Cincinnati’s rushing attack ranks 30th, and the Chiefs' defense has held every opponent to 14 points or fewer over their last five games.
+
+HOST1: For a longshot play, Tierney looks at the Los Angeles Rams. The 7-5 Rams are currently on the postseason bubble and face an 11-1 San Francisco 49ers team. Tierney’s pick is driven by the Rams' desperation for a win and the recent performance of their defense, which has allowed between 6 and 17 points in each of its last five outings.
+
+HOST2: In the NFC, the Green Bay Packers are also featured in his breakdown. Tierney observes that the Packers are currently walking a tightrope with an imbalanced offensive attack. Despite this, the team has found success by leaning heavily on an aerial approach, largely fueled by quarterback Jordan Love’s ability to connect on deep downfield heaves.
+
+HOST1: These picks reflect Tierney’s strategy of balancing statistical trends with situational incentives, such as playoff positioning. While the data highlights specific defensive strengths for teams like the Rams and Chiefs, the analysis emphasizes that these wagers rely on specific game conditions and the high-stakes nature of the late-season schedule as teams fight for postseason spots.
+
+HOST1: Week 14 brings a busy slate of NFL action, and our experts are busy analyzing the odds and best bets for the upcoming games. One of the most intriguing matchups features the Kansas City Chiefs visiting the Cincinnati Bengals. Despite the Chiefs' status, the Bengals are currently home underdogs by 2.5 points.
+
+HOST2: That spread is interesting given Joe Burrow’s history against Patrick Mahomes. In five career meetings, Burrow has gone 3-2, averaging 302 passing yards per game with 11 touchdowns and only two interceptions. Analyst John Breech notes that Cincinnati tends to save their best performances for Kansas City, though weather could be a significant factor.
+
+HOST1: Breech points out that the Bengals' offense has struggled in the rain recently, and if conditions are wet again, it would mark the fourth consecutive week they have played in such weather. Regardless of the forecast, the Bengals are looking to bounce back after a tough loss in Week 13.
+
+HOST2: Elsewhere on the schedule, the Seattle Seahawks are heavily favored by 7 points against the New York Giants. Analyst Jared Dubin suggests this could get ugly for New York. The Giants rely on explosive plays, but Seattle’s defense has proven effective at preventing those types of gains, as seen against Dallas.
+
+HOST1: Based on that defensive strength, Dubin projects a comfortable 23-10 victory for Seattle. While the Seahawks look to maintain their momentum, bettors are closely monitoring these lines to see if the Giants can find any offensive rhythm against a disciplined Seattle unit. It remains a pivotal week for playoff positioning.
+
+HOST2: Turning to Major League Baseball, let's look at the latest developments.
+
+HOST1: It sounds like a fantasy, but on December 12, 2005, 47-year-old Julio Franco signed a two-year contract with the New York Mets. At the time, GM Omar Minaya justified the move by citing Franco’s consistent production, noting he had known the veteran for a while and valued his career numbers.
+HOST1: His longevity was fueled by legendary discipline. He famously hit the weight room after every single game. When pitcher Collin McHugh once asked if he went to the gym every day, Franco reportedly replied, "Do you eat every day?" It was that level of commitment that allowed him to compete against players born after his debut.
+HOST2: The deal led to several "oldest player" records, including hitting a home run in April 2006 and stealing a base at age 48 in 2007. After being released by the Mets, he signed with the Braves in July 2007, eventually ending his MLB career with an RBI single.
+HOST1: While his MLB tenure concluded shortly after, Franco’s career didn't stop. He continued playing in independent leagues in Japan and the U.S., and later transitioned into coaching roles in the KBO and Mexican League. Even at 61, he was still demonstrating his signature swing, proving his career was truly unique.
+
+HOST1: Mike Maroth's historic 21-loss season for the 2003 Detroit Tigers remains baseball's last 20-loss campaign, a mark that may never be matched under modern pitching deployment. In recent years, no pitcher has lost more than 17 games in a season, and even the historically struggling 2024 White Sox had no pitcher lose more than 15.
+HOST2: That 2003 season was a perfect storm created by a Tigers roster rebuild following general manager Dave Dombrowski's arrival. With veteran starters traded away, Maroth unexpectedly became the staff's most reliable arm, making 33 starts despite having just debuted in June 2002.
+HOST1: While rule changes and reduced workloads have impacted pitcher wins, losses remain accessible because any start can end in defeat if a team falls behind early. Maroth lasted at least five innings in 29 starts and posted 14 quality starts, yet suffered eight losses in those quality outings.
+HOST2: Alongside tough luck, Maroth dealt with significant struggles, finishing with a 5.73 ERA and allowing an American League-high-tying 34 home runs. While the team protected rookie Jeremy Bonderman by skipping a September start after his 19th loss, Maroth had to keep taking the ball to cover innings.
+
+HOST2: Finally, let's turn our attention to college football.
+
+HOST1: Wake Forest has officially parted ways with head coach Jake Dickert, confirming he will not lead the team in the January 1 Rose Bowl. Despite initially intending to finish the season, Dickert’s departure follows his acceptance of a six-year, $64 million deal to become the head coach at Michigan.
+
+HOST2: Athletic director John Currie took full responsibility for the decision, citing an untenable environment. While the school was initially open to Dickert staying through the College Football Playoff, the situation shifted rapidly after he participated in a Zoom call with Michigan players while physically inside the Wake Forest football facility.
+
+HOST1: That unauthorized call, which subsequently leaked on social media, proved to be the point of no return for administrators and key benefactors. It created a distraction that the university felt it could no longer manage, despite the team’s successful 12-1 season and their recent ACC Championship victory under Dickert’s leadership.
+
+HOST2: The locker room atmosphere remains a point of contention. Center Will Way publicly denied that the team’s leadership committee opposed Dickert, yet other sources described a deeply divided squad. Some players wanted him to stay for the playoff run, while others felt hurt by his sudden exit and preferred he leave immediately.
+
+HOST1: Quarterback Gio Lopez noted that the team’s feelings were mixed, with many players willing to accept whatever decision the administration reached. Ultimately, the school prioritized stability, promoting assistant head coach Justin Kramer to interim coach to guide the team through their upcoming matchup against either Texas or Boise State.
+
+HOST2: To maintain continuity, offensive coordinator Rob Ezell and defensive coordinator Scottie Hazelton will remain in their current roles. While Dickert’s tenure ends with a 21-5 record and a lucrative offer from Wake Forest that he ultimately declined, the program is now focused on navigating the transition during the high-stakes playoff period.
+
+HOST2: That's our Gemini Daily Briefing. Thanks for listening.

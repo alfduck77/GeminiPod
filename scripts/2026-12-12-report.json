@@ -1,0 +1,1159 @@
+{
+  "date": "2026-12-12",
+  "pipeline_version": "story-v1",
+  "provider": "gemini",
+  "sections": {
+    "business": [
+      {
+        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+        "words": 339,
+        "restored": false,
+        "research_body_words": 859,
+        "source_ids": [
+          "S001"
+        ]
+      },
+      {
+        "title": "‘Unusual’ cyber activity causes states to take health insurance marketplaces offline",
+        "words": 344,
+        "restored": false,
+        "research_body_words": 597,
+        "source_ids": [
+          "S051"
+        ]
+      },
+      {
+        "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+        "words": 326,
+        "restored": false,
+        "research_body_words": 2661,
+        "source_ids": [
+          "S101"
+        ]
+      },
+      {
+        "title": "How insurance quietly reshapes our homes",
+        "words": 321,
+        "restored": false,
+        "research_body_words": 2623,
+        "source_ids": [
+          "S151"
+        ]
+      }
+    ],
+    "politics": [
+      {
+        "title": "Senate passes House bill to avoid government shutdown",
+        "words": 314,
+        "restored": false,
+        "research_body_words": 1986,
+        "source_ids": [
+          "S201",
+          "S202",
+          "S203"
+        ]
+      },
+      {
+        "title": "What we know about the Milwaukee Islamic center shooting",
+        "words": 227,
+        "restored": false,
+        "research_body_words": 2648,
+        "source_ids": [
+          "S251"
+        ]
+      },
+      {
+        "title": "Move over, James Bond: Canada finally gets its own real-life spies",
+        "words": 277,
+        "restored": false,
+        "research_body_words": 900,
+        "source_ids": [
+          "S301"
+        ]
+      }
+    ],
+    "nfl": [
+      {
+        "title": "NFL odds, picks, predictions: Chiefs, Rams, Packers featured in Week 14 parlays for favorites, underdogs",
+        "words": 288,
+        "restored": false,
+        "research_body_words": 785,
+        "source_ids": [
+          "S351"
+        ]
+      },
+      {
+        "title": "NFL Week 14 expert picks, odds, best bets: Who has edge in Chiefs-Bengals? Will the Seahawks rout the Giants?",
+        "words": 262,
+        "restored": false,
+        "research_body_words": 2721,
+        "source_ids": [
+          "S401"
+        ]
+      }
+    ],
+    "mlb": [
+      {
+        "title": "A multiyear deal for a 47-year-old?!",
+        "words": 208,
+        "restored": false,
+        "research_body_words": 594,
+        "source_ids": [
+          "S451"
+        ]
+      },
+      {
+        "title": "Why Maroth's 21-loss season might never be matched",
+        "words": 200,
+        "restored": false,
+        "research_body_words": 895,
+        "source_ids": [
+          "S501"
+        ]
+      }
+    ],
+    "college": [
+      {
+        "title": "Inside Jake Dickert's messy Wake Forest exit: Divided locker room, Michigan Zoom call trigger CFP departure",
+        "words": 307,
+        "restored": false,
+        "research_body_words": 811,
+        "source_ids": [
+          "S551"
+        ]
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "category": "business",
+      "story": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1537,
+      "output_tokens": 322,
+      "thinking_tokens": null,
+      "total_tokens": 1859,
+      "rejected_turns": [],
+      "words": 216,
+      "errors": [
+        "Word count 216; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 1.99
+    },
+    {
+      "category": "business",
+      "story": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1873,
+      "output_tokens": 463,
+      "thinking_tokens": null,
+      "total_tokens": 2336,
+      "words": 339,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.02
+    },
+    {
+      "category": "business",
+      "story": "‘Unusual’ cyber activity causes states to take health insurance marketplaces offline",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1164,
+      "output_tokens": 313,
+      "thinking_tokens": null,
+      "total_tokens": 1477,
+      "rejected_turns": [],
+      "words": 211,
+      "errors": [
+        "Word count 211; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 3.9
+    },
+    {
+      "category": "business",
+      "story": "‘Unusual’ cyber activity causes states to take health insurance marketplaces offline",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1491,
+      "output_tokens": 455,
+      "thinking_tokens": null,
+      "total_tokens": 1946,
+      "words": 344,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.97
+    },
+    {
+      "category": "business",
+      "story": "For nine days, millions of Americans have been locked out of their retirement accounts",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3995,
+      "output_tokens": 253,
+      "thinking_tokens": null,
+      "total_tokens": 4248,
+      "rejected_turns": [],
+      "words": 185,
+      "errors": [
+        "Word count 185; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 1.32
+    },
+    {
+      "category": "business",
+      "story": "For nine days, millions of Americans have been locked out of their retirement accounts",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4257,
+      "output_tokens": 414,
+      "thinking_tokens": null,
+      "total_tokens": 4671,
+      "words": 326,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.93
+    },
+    {
+      "category": "business",
+      "story": "How insurance quietly reshapes our homes",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3868,
+      "output_tokens": 306,
+      "thinking_tokens": null,
+      "total_tokens": 4174,
+      "rejected_turns": [],
+      "words": 216,
+      "errors": [
+        "Word count 216; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 1.8
+    },
+    {
+      "category": "business",
+      "story": "How insurance quietly reshapes our homes",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4188,
+      "output_tokens": 439,
+      "thinking_tokens": null,
+      "total_tokens": 4627,
+      "words": 321,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.83
+    },
+    {
+      "category": "politics",
+      "story": "Senate passes House bill to avoid government shutdown",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3056,
+      "output_tokens": 332,
+      "thinking_tokens": null,
+      "total_tokens": 3388,
+      "rejected_turns": [],
+      "words": 197,
+      "errors": [
+        "Word count 197; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 1.59
+    },
+    {
+      "category": "politics",
+      "story": "Senate passes House bill to avoid government shutdown",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3402,
+      "output_tokens": 452,
+      "thinking_tokens": null,
+      "total_tokens": 3854,
+      "words": 314,
+      "errors": [],
+      "status": "validated",
+      "seconds": 3.36
+    },
+    {
+      "category": "politics",
+      "story": "What we know about the Milwaukee Islamic center shooting",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3867,
+      "output_tokens": 251,
+      "thinking_tokens": null,
+      "total_tokens": 4118,
+      "rejected_turns": [],
+      "words": 170,
+      "errors": [
+        "Word count 170; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 1.26
+    },
+    {
+      "category": "politics",
+      "story": "What we know about the Milwaukee Islamic center shooting",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4132,
+      "output_tokens": 351,
+      "thinking_tokens": null,
+      "total_tokens": 4483,
+      "rejected_turns": [
+        {
+          "line": 4,
+          "reason": "numeric literals absent from cited evidence: ['num:2024']",
+          "rejected_turn": "HOST2: This incident carries significant weight for the region, which has a history of violence against religious institutions. Local leaders are drawing parallels to the 2012 Sikh temple shooting in Oak Creek and a 2024 attack at a Christian school. Officials are now framing this latest tragedy within a broader, ongoing crisis of gun violence [S251].",
+          "cited_sources": [
+            {
+              "id": "S251",
+              "title": "What we know about the Milwaukee Islamic center shooting",
+              "normalized_numbers": [
+                "num:1",
+                "num:19",
+                "num:2",
+                "num:2012",
+                "num:2026",
+                "num:6"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2024"
+          ]
+        }
+      ],
+      "words": 208,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.48
+    },
+    {
+      "category": "politics",
+      "story": "What we know about the Milwaukee Islamic center shooting",
+      "model": "gemini-3.6-flash",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4157,
+      "output_tokens": 383,
+      "thinking_tokens": 4656,
+      "total_tokens": 9196,
+      "rejected_turns": [
+        {
+          "line": 4,
+          "reason": "numeric literals absent from cited evidence: ['literal:7']",
+          "rejected_turn": "HOST2: This attack reopens deep wounds in the area, which has seen violent attacks on religious institutions before. In 2012, a white supremacist killed 6 people at a Sikh temple in the Milwaukee suburb of Oak Creek, with a 7th victim dying years later. Additionally, 2 years ago, a teenage student opened fire at Abundant Life Christian School [S251].",
+          "cited_sources": [
+            {
+              "id": "S251",
+              "title": "What we know about the Milwaukee Islamic center shooting",
+              "normalized_numbers": [
+                "num:1",
+                "num:19",
+                "num:2",
+                "num:2012",
+                "num:2026",
+                "num:6"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "literal:7"
+          ]
+        }
+      ],
+      "words": 227,
+      "errors": [],
+      "status": "validated",
+      "seconds": 19.53
+    },
+    {
+      "category": "politics",
+      "story": "What we know about the Milwaukee Islamic center shooting",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4181,
+      "output_tokens": 281,
+      "thinking_tokens": null,
+      "total_tokens": 4462,
+      "words": 209,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.34
+    },
+    {
+      "category": "politics",
+      "story": "Move over, James Bond: Canada finally gets its own real-life spies",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1562,
+      "output_tokens": 257,
+      "thinking_tokens": null,
+      "total_tokens": 1819,
+      "rejected_turns": [],
+      "words": 193,
+      "errors": [
+        "Word count 193; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 1.21
+    },
+    {
+      "category": "politics",
+      "story": "Move over, James Bond: Canada finally gets its own real-life spies",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1833,
+      "output_tokens": 353,
+      "thinking_tokens": null,
+      "total_tokens": 2186,
+      "words": 277,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.86
+    },
+    {
+      "category": "nfl",
+      "story": "NFL odds, picks, predictions: Chiefs, Rams, Packers featured in Week 14 parlays for favorites, underdogs",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1535,
+      "output_tokens": 368,
+      "thinking_tokens": null,
+      "total_tokens": 1903,
+      "words": 206,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.57
+    },
+    {
+      "category": "nfl",
+      "story": "NFL odds, picks, predictions: Chiefs, Rams, Packers featured in Week 14 parlays for favorites, underdogs",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1918,
+      "output_tokens": 434,
+      "thinking_tokens": null,
+      "total_tokens": 2352,
+      "words": 288,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.13
+    },
+    {
+      "category": "nfl",
+      "story": "NFL Week 14 expert picks, odds, best bets: Who has edge in Chiefs-Bengals? Will the Seahawks rout the Giants?",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4316,
+      "output_tokens": 257,
+      "thinking_tokens": null,
+      "total_tokens": 4573,
+      "rejected_turns": [],
+      "words": 166,
+      "errors": [
+        "Word count 166; required 190-320"
+      ],
+      "status": "rejected",
+      "seconds": 1.56
+    },
+    {
+      "category": "nfl",
+      "story": "NFL Week 14 expert picks, odds, best bets: Who has edge in Chiefs-Bengals? Will the Seahawks rout the Giants?",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4587,
+      "output_tokens": 360,
+      "thinking_tokens": null,
+      "total_tokens": 4947,
+      "words": 262,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.19
+    },
+    {
+      "category": "mlb",
+      "story": "A multiyear deal for a 47-year-old?!",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1279,
+      "output_tokens": 333,
+      "thinking_tokens": null,
+      "total_tokens": 1612,
+      "words": 179,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.15
+    },
+    {
+      "category": "mlb",
+      "story": "A multiyear deal for a 47-year-old?!",
+      "model": "gemini-3.1-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1627,
+      "output_tokens": 414,
+      "thinking_tokens": null,
+      "total_tokens": 2041,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['num:2005']",
+          "rejected_turn": "HOST2: That signing was truly historic, as Franco had already played 20 seasons, appearing in 2,377 games with 2,521 hits. His resume was stacked with a 1991 batting title, three All-Star appearances, and five Silver Sluggers. He even maintained a .292/.365/.428 slash line between 2001 and 2005 while playing for the Braves [S451].",
+          "cited_sources": [
+            {
+              "id": "S451",
+              "title": "A multiyear deal for a 47-year-old?!",
+              "normalized_numbers": [
+                "date:12-12",
+                "date:2005-12-12",
+                "literal:292",
+                "literal:299",
+                "literal:365",
+                "literal:366",
+                "literal:40",
+                "literal:419",
+                "literal:423",
+                "literal:428",
+                "literal:437",
+                "num:1982",
+                "num:1991",
+                "num:2",
+                "num:20",
+                "num:2001",
+                "num:2006",
+                "num:2007",
+                "num:2008",
+                "num:2014",
+                "num:2016",
+                "num:2377",
+                "num:2521",
+                "num:3",
+                "num:40",
+                "num:47",
+                "num:48",
+                "num:49",
+                "num:5",
+                "num:61",
+                "num:7"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2005"
+          ]
+        }
+      ],
+      "words": 208,
+      "errors": [],
+      "status": "validated",
+      "seconds": 3.26
+    },
+    {
+      "category": "mlb",
+      "story": "Why Maroth's 21-loss season might never be matched",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1677,
+      "output_tokens": 409,
+      "thinking_tokens": null,
+      "total_tokens": 2086,
+      "rejected_turns": [
+        {
+          "line": 5,
+          "reason": "numeric literals absent from cited evidence: ['date:09-05']",
+          "rejected_turn": "HOST1: He suffered his 20th loss on September 5 in Toronto and ultimately finished with 21 defeats, the most in a season since 1974 [S501]. Industry observers note that modern pitching management, fewer complete games, and strict workload limits mean no pitcher is likely to reach the 20-loss threshold again [S501].",
+          "cited_sources": [
+            {
+              "id": "S501",
+              "title": "Why Maroth's 21-loss season might never be matched",
+              "normalized_numbers": [
+                "date:08-30",
+                "literal:19",
+                "literal:20",
+                "num:1",
+                "num:120",
+                "num:121",
+                "num:14",
+                "num:15",
+                "num:17",
+                "num:19",
+                "num:1962",
+                "num:1974",
+                "num:1998",
+                "num:1999",
+                "num:2",
+                "num:20",
+                "num:2002",
+                "num:2003",
+                "num:2022",
+                "num:2023",
+                "num:2024",
+                "num:21",
+                "num:22",
+                "num:23",
+                "num:26",
+                "num:29",
+                "num:3",
+                "num:30",
+                "num:33",
+                "num:34",
+                "num:38",
+                "num:4",
+                "num:5",
+                "num:5.73",
+                "num:6",
+                "num:7",
+                "num:71",
+                "num:8"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "date:09-05"
+          ]
+        }
+      ],
+      "words": 200,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.75
+    },
+    {
+      "category": "college",
+      "story": "Inside Jake Dickert's messy Wake Forest exit: Divided locker room, Michigan Zoom call trigger CFP departure",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1437,
+      "output_tokens": 261,
+      "thinking_tokens": null,
+      "total_tokens": 1698,
+      "rejected_turns": [
+        {
+          "line": 5,
+          "reason": "numeric literals absent from cited evidence: ['num:64']",
+          "rejected_turn": "HOST1: Before leaving for a 6-year, 64-million-dollar deal at Michigan, Dickert went 21-5 in 2 seasons at Wake Forest and turned down a raise exceeding 10 million dollars annually [S551].",
+          "cited_sources": [
+            {
+              "id": "S551",
+              "title": "Inside Jake Dickert's messy Wake Forest exit: Divided locker room, Michigan Zoom call trigger CFP departure",
+              "normalized_numbers": [
+                "date:01-01",
+                "money:USD:10000000",
+                "money:USD:64000000",
+                "num:1",
+                "num:12",
+                "num:2",
+                "num:21",
+                "num:4",
+                "num:5",
+                "num:6",
+                "pct:100"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:64"
+          ]
+        }
+      ],
+      "words": 145,
+      "errors": [
+        "Word count 145; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 1.12
+    },
+    {
+      "category": "college",
+      "story": "Inside Jake Dickert's messy Wake Forest exit: Divided locker room, Michigan Zoom call trigger CFP departure",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1655,
+      "output_tokens": 421,
+      "thinking_tokens": null,
+      "total_tokens": 2076,
+      "words": 307,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.85
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 4
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 5
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 49,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 54,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 16
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 13
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 80,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 5
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 89,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 13,
+      "eligible": 4
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 9
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 16
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 57,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 48,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 9,
+      "body_words": 10076,
+      "extraction_status": {
+        "extracted": 9,
+        "error": 4,
+        "summary_only": 9
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 8,
+      "body_words": 8343,
+      "extraction_status": {
+        "extracted": 8,
+        "error": 6,
+        "summary_only": 20,
+        "empty_article": 8
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 21,
+      "body_words": 20460,
+      "extraction_status": {
+        "extracted": 21,
+        "summary_only": 22,
+        "empty_article": 1
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 23711,
+      "extraction_status": {
+        "summary_only": 22,
+        "extracted": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 18951,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "source_count": 1,
+      "article_words": 859,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "‘Unusual’ cyber activity causes states to take health insurance marketplaces offline",
+      "source_count": 1,
+      "article_words": 597,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "For nine days, millions of Americans have been locked out of their retirement accounts",
+      "source_count": 1,
+      "article_words": 2661,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "How insurance quietly reshapes our homes",
+      "source_count": 1,
+      "article_words": 2623,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Senate passes House bill to avoid government shutdown",
+      "source_count": 3,
+      "article_words": 1986,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "What we know about the Milwaukee Islamic center shooting",
+      "source_count": 1,
+      "article_words": 2648,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Move over, James Bond: Canada finally gets its own real-life spies",
+      "source_count": 1,
+      "article_words": 900,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "NFL odds, picks, predictions: Chiefs, Rams, Packers featured in Week 14 parlays for favorites, underdogs",
+      "source_count": 1,
+      "article_words": 785,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "NFL Week 14 expert picks, odds, best bets: Who has edge in Chiefs-Bengals? Will the Seahawks rout the Giants?",
+      "source_count": 1,
+      "article_words": 2721,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "What moves the Kansas City Royals could make after the lockout | Kansas City Royals Podcast - kare11.com",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "A multiyear deal for a 47-year-old?!",
+      "source_count": 1,
+      "article_words": 594,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "What moves the Kansas City Royals could make after the lockout | Kansas City Royals Podcast - kare11.com",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Why Maroth's 21-loss season might never be matched",
+      "source_count": 1,
+      "article_words": 895,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "Inside Jake Dickert's messy Wake Forest exit: Divided locker room, Michigan Zoom call trigger CFP departure",
+      "source_count": 1,
+      "article_words": 811,
+      "status": "ready"
+    }
+  ],
+  "draft_validated": true,
+  "length_recovery": [],
+  "spoken_words": 3518,
+  "story_count": 12,
+  "target_words": [
+    3100,
+    3500
+  ],
+  "target_center": 3200,
+  "target_met": false,
+  "script_sha256": "0d2bc9bc5ede7b1c502efe054cf393d4bf9a5072d0a23f5e8460aa5b78bd7b00",
+  "draft_seconds": 81.57,
+  "audio_seconds": 1571.78,
+  "audio_bytes": 25149740,
+  "audio_sha256": "d38f8c44ee43e0dcd129a9a1855f234236ef4c47637691c30edd78f81a093376",
+  "render_seconds": 795.01,
+  "audio_validated": true
+}

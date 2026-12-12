@@ -1,0 +1,619 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-12T07:37:42+00:00",
+      "age_hours": 0.88,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "948f69692544c0686f91b32d592839ed04a31de8029d6ac7d1e9d7419dc5ee02"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "‘Unusual’ cyber activity causes states to take health insurance marketplaces offline",
+      "url": "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175",
+      "publisher": "www.nbcnews.com",
+      "published": "2026-12-12T03:33:12+00:00",
+      "age_hours": 4.96,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "ba826640c6d587c8d2b7af20a989bad5e70abe3f4f8f81a2d0af709b7fdc043b"
+    },
+    {
+      "id": "S101",
+      "category": "business",
+      "title": "Millions of Americans locked out of their retirement accounts",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6071905/millions-of-americans-locked-out-of-their-retirement-accounts",
+      "publisher": "www.npr.org",
+      "published": "2026-12-11T21:56:06+00:00",
+      "age_hours": 10.58,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "a32d38741e680f7db7679e05dd097b1aeac407c03cb9b7258df5abaa9bd6c262"
+    },
+    {
+      "id": "S151",
+      "category": "business",
+      "title": "How insurance quietly reshapes our homes",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6069535/how-insurance-quietly-reshapes-our-homes",
+      "publisher": "www.npr.org",
+      "published": "2026-12-11T22:05:06+00:00",
+      "age_hours": 10.43,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "26fd29c24480c8d906649cb16fb532f863122f2097de7eed759473ccd3659f39"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "Senate passes stopgap bill to extend government funding, averting a shutdown",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+      "publisher": "www.npr.org",
+      "published": "2026-12-11T10:00:00+00:00",
+      "age_hours": 22.51,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "NPR",
+        "www.bbc.co.uk"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "14de1ae977d9003e29bf002db4f6c6564a8308a832969d62af4c36cfc5b4cd00"
+    },
+    {
+      "id": "S202",
+      "category": "politics",
+      "title": "Senate passes House bill to avoid government shutdown",
+      "url": "https://www.cbsnews.com/news/government-shutdown-senate-house",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-12T02:13:36+00:00",
+      "age_hours": 6.28,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS News",
+        "thehill.com",
+        "www.bbc.co.uk"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "de09aa6a5c8dec3e9a52af8df4866e973e39db374a366ed928cbe69c4c04692e"
+    },
+    {
+      "id": "S203",
+      "category": "politics",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-12T03:54:14+00:00",
+      "age_hours": 4.61,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "Le Monde.fr",
+        "NPR",
+        "The Guardian",
+        "Yahoo",
+        "www.cbsnews.com",
+        "www.npr.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "d92e2463de81f2b11dbe94f23aa1128656009513aa8f2098cf84a25ab1b50011"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "What we know about the Milwaukee Islamic center shooting",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+      "publisher": "www.npr.org",
+      "published": "2026-12-11T22:58:23+00:00",
+      "age_hours": 9.54,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "thehill.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "6dd9eae65f70f221d3eb872e6f3d801fbca3e7e45b593d72d54378d98b7a1e42"
+    },
+    {
+      "id": "S301",
+      "category": "politics",
+      "title": "Move over, James Bond: Canada finally gets its own real-life spies",
+      "url": "https://www.bbc.co.uk/news/articles/ckx28v2x3vzvo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-12T03:55:33+00:00",
+      "age_hours": 4.59,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "bffff392665ed5dd6fdfb8dd6f0a926b98a5aacb85428d2774c84db55af9107f"
+    },
+    {
+      "id": "S351",
+      "category": "nfl",
+      "title": "NFL odds, picks, predictions: Chiefs, Rams, Packers featured in Week 14 parlays for favorites, underdogs",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-chiefs-rams-packers-featured-in-week-14-parlays-for-favorites-underdogs",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-11T15:46:00+00:00",
+      "age_hours": 16.74,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "8370b49c8f07078e373802d131ee81576c1a35f964d6cfacdad1bad59ae1cf46"
+    },
+    {
+      "id": "S401",
+      "category": "nfl",
+      "title": "NFL Week 14 expert picks, odds, best bets: Who has edge in Chiefs-Bengals? Will the Seahawks rout the Giants?",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-expert-picks-odds-best-bets-teasers-survivor-picks",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-11T12:00:44+00:00",
+      "age_hours": 20.5,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "291703b9c42b8595cb39b0c91910830c84713adf81f3c55180c9473eb9b11cdd"
+    },
+    {
+      "id": "S451",
+      "category": "mlb",
+      "title": "A multiyear deal for a 47-year-old?!",
+      "url": "https://www.mlb.com/news/julio-franco-signs-with-mets",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-12T05:00:00+00:00",
+      "age_hours": 3.51,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "8c08da677475581a6f1c194c39e70a945a2956c17f6f8e43cc1daafd1b1a8e5d"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "Why Maroth's 21-loss season might never be matched",
+      "url": "https://www.mlb.com/news/mike-maroth-baseball-last-20-game-loser",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-11T22:40:52+00:00",
+      "age_hours": 9.83,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "200a698c752eaf981e8b6746c61859f8bcc1a83c8fd1ab4dde6a272178099b90"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "Inside Jake Dickert's messy Wake Forest exit: Divided locker room, Michigan Zoom call trigger CFP departure",
+      "url": "https://www.cbssports.com/college-football/news/jake-dickert-wake-forest-exit-divided-locker-room-michigan-zoom-call",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-12T00:13:05+00:00",
+      "age_hours": 8.29,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "79f51f0c7a4e241343c2ae0c440b6f4201ecc7694b9e074aadeb49346717b84c"
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 4
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 5
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 49,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 54,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 16
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 13
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 80,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 5
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 89,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 13,
+      "eligible": 4
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 9
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 16
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 57,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 48,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 9,
+      "body_words": 10076,
+      "extraction_status": {
+        "extracted": 9,
+        "error": 4,
+        "summary_only": 9
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 8,
+      "body_words": 8343,
+      "extraction_status": {
+        "extracted": 8,
+        "error": 6,
+        "summary_only": 20,
+        "empty_article": 8
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 21,
+      "body_words": 20460,
+      "extraction_status": {
+        "extracted": 21,
+        "summary_only": 22,
+        "empty_article": 1
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 23711,
+      "extraction_status": {
+        "summary_only": 22,
+        "extracted": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 18951,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "source_count": 1,
+      "article_words": 859,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "‘Unusual’ cyber activity causes states to take health insurance marketplaces offline",
+      "source_count": 1,
+      "article_words": 597,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "For nine days, millions of Americans have been locked out of their retirement accounts",
+      "source_count": 1,
+      "article_words": 2661,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "How insurance quietly reshapes our homes",
+      "source_count": 1,
+      "article_words": 2623,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Senate passes House bill to avoid government shutdown",
+      "source_count": 3,
+      "article_words": 1986,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "What we know about the Milwaukee Islamic center shooting",
+      "source_count": 1,
+      "article_words": 2648,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Move over, James Bond: Canada finally gets its own real-life spies",
+      "source_count": 1,
+      "article_words": 900,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "NFL odds, picks, predictions: Chiefs, Rams, Packers featured in Week 14 parlays for favorites, underdogs",
+      "source_count": 1,
+      "article_words": 785,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "NFL Week 14 expert picks, odds, best bets: Who has edge in Chiefs-Bengals? Will the Seahawks rout the Giants?",
+      "source_count": 1,
+      "article_words": 2721,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "What moves the Kansas City Royals could make after the lockout | Kansas City Royals Podcast - kare11.com",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "A multiyear deal for a 47-year-old?!",
+      "source_count": 1,
+      "article_words": 594,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "What moves the Kansas City Royals could make after the lockout | Kansas City Royals Podcast - kare11.com",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Why Maroth's 21-loss season might never be matched",
+      "source_count": 1,
+      "article_words": 895,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "Inside Jake Dickert's messy Wake Forest exit: Divided locker room, Michigan Zoom call trigger CFP departure",
+      "source_count": 1,
+      "article_words": 811,
+      "status": "ready"
+    }
+  ]
+}
