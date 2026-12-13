@@ -1,0 +1,1179 @@
+{
+  "date": "2026-12-13",
+  "pipeline_version": "story-v1",
+  "provider": "gemini",
+  "sections": {
+    "business": [
+      {
+        "title": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
+        "words": 299,
+        "restored": false,
+        "research_body_words": 868,
+        "source_ids": [
+          "S001"
+        ]
+      },
+      {
+        "title": "How poetry can help you when you have a beauty emergency",
+        "words": 276,
+        "restored": false,
+        "research_body_words": 2927,
+        "source_ids": [
+          "S051"
+        ]
+      },
+      {
+        "title": "Data centers are eyesores. Better design could help more than just their looks",
+        "words": 276,
+        "restored": false,
+        "research_body_words": 1238,
+        "source_ids": [
+          "S101"
+        ]
+      },
+      {
+        "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+        "words": 326,
+        "restored": false,
+        "research_body_words": 774,
+        "source_ids": [
+          "S151"
+        ]
+      }
+    ],
+    "politics": [
+      {
+        "title": "Government shutdown averted as Trump signs short-term funding bill",
+        "words": 264,
+        "restored": false,
+        "research_body_words": 735,
+        "source_ids": [
+          "S201"
+        ]
+      },
+      {
+        "title": "Judge orders D.C. golf course and park to remain open indefinitely",
+        "words": 268,
+        "restored": false,
+        "research_body_words": 1064,
+        "source_ids": [
+          "S251"
+        ]
+      },
+      {
+        "title": "Wife of The Killers guitarist says she jumped from a window carrying infant during burglary",
+        "words": 270,
+        "restored": false,
+        "research_body_words": 506,
+        "source_ids": [
+          "S301"
+        ]
+      }
+    ],
+    "nfl": [
+      {
+        "title": "Five Things to Watch on Sunday | Chiefs vs. Bengals",
+        "words": 304,
+        "restored": false,
+        "research_body_words": 1247,
+        "source_ids": [
+          "S351"
+        ]
+      },
+      {
+        "title": "Falcons elevate Daniel Jones to serve as backup QB: Could he see any playing time vs. Browns?",
+        "words": 279,
+        "restored": false,
+        "research_body_words": 577,
+        "source_ids": [
+          "S401"
+        ]
+      }
+    ],
+    "mlb": [
+      {
+        "title": "Looking back on the Royals' annual Salute to the Negro Leagues",
+        "words": 243,
+        "restored": false,
+        "research_body_words": 636,
+        "source_ids": [
+          "S451"
+        ]
+      },
+      {
+        "title": "MLB rumors: Twins plan to be 'aggressive' after lockout, Rockies mulling trades, Angels GM search progressing",
+        "words": 211,
+        "restored": false,
+        "research_body_words": 727,
+        "source_ids": [
+          "S501"
+        ]
+      }
+    ],
+    "college": [
+      {
+        "title": "Charlie Weis Jr. is bringing attitude back to Alabama's offense, and Keelon Russell will reap the benefits",
+        "words": 294,
+        "restored": false,
+        "research_body_words": 689,
+        "source_ids": [
+          "S551"
+        ]
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "category": "business",
+      "story": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1568,
+      "output_tokens": 272,
+      "thinking_tokens": null,
+      "total_tokens": 1840,
+      "rejected_turns": [],
+      "words": 184,
+      "errors": [
+        "Word count 184; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 1.98
+    },
+    {
+      "category": "business",
+      "story": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1854,
+      "output_tokens": 402,
+      "thinking_tokens": null,
+      "total_tokens": 2256,
+      "words": 299,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.94
+    },
+    {
+      "category": "business",
+      "story": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
+      "model": "gemini-3.6-flash",
+      "target": 300,
+      "minimum": 230,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 62.08
+    },
+    {
+      "category": "business",
+      "story": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1985,
+      "output_tokens": 247,
+      "thinking_tokens": null,
+      "total_tokens": 2232,
+      "rejected_turns": [],
+      "words": 168,
+      "errors": [
+        "Word count 168; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 1.28
+    },
+    {
+      "category": "business",
+      "story": "How poetry can help you when you have a beauty emergency",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4333,
+      "output_tokens": 152,
+      "thinking_tokens": null,
+      "total_tokens": 4485,
+      "rejected_turns": [],
+      "words": 114,
+      "errors": [
+        "Word count 114; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 1.05
+    },
+    {
+      "category": "business",
+      "story": "How poetry can help you when you have a beauty emergency",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4499,
+      "output_tokens": 366,
+      "thinking_tokens": null,
+      "total_tokens": 4865,
+      "words": 276,
+      "errors": [],
+      "status": "validated",
+      "seconds": 14.34
+    },
+    {
+      "category": "business",
+      "story": "How poetry can help you when you have a beauty emergency",
+      "model": "gemini-3.6-flash",
+      "target": 300,
+      "minimum": 230,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 27.1
+    },
+    {
+      "category": "business",
+      "story": "How poetry can help you when you have a beauty emergency",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4714,
+      "output_tokens": 320,
+      "thinking_tokens": null,
+      "total_tokens": 5034,
+      "rejected_turns": [],
+      "words": 225,
+      "errors": [
+        "Word count 225; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 1.38
+    },
+    {
+      "category": "business",
+      "story": "Data centers are eyesores. Better design could help more than just their looks",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2016,
+      "output_tokens": 288,
+      "thinking_tokens": null,
+      "total_tokens": 2304,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['num:2024']",
+          "rejected_turn": "HOST2: That tension comes as top architecture firms see surging demand [S101]. Revenue among the top 10 U.S. architecture firms for data centers jumped nearly 60% between 2023 and 2024, driven heavily by the artificial intelligence boom [S101].",
+          "cited_sources": [
+            {
+              "id": "S101",
+              "title": "Data centers are eyesores. Better design could help more than just their looks",
+              "normalized_numbers": [
+                "date:10-06",
+                "date:2026-10-06",
+                "num:1",
+                "num:10",
+                "num:1923",
+                "num:1979",
+                "num:2023",
+                "num:24",
+                "num:3",
+                "num:45",
+                "num:76",
+                "num:800000",
+                "pct:60"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2024"
+          ]
+        }
+      ],
+      "words": 148,
+      "errors": [
+        "Word count 148; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 2.17
+    },
+    {
+      "category": "business",
+      "story": "Data centers are eyesores. Better design could help more than just their looks",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2250,
+      "output_tokens": 451,
+      "thinking_tokens": null,
+      "total_tokens": 2701,
+      "rejected_turns": [
+        {
+          "line": 4,
+          "reason": "numeric literals absent from cited evidence: ['num:2024']",
+          "rejected_turn": "HOST2: It’s true that some architectural plans now incorporate sustainable features like dedicated solar farms, water recirculation systems, and noise-reduction methods. However, these improvements are not yet industry standards. The industry is seeing massive growth, with revenue among top U.S. architecture firms jumping nearly 60% between 2023 and 2024, yet these gains haven't guaranteed better community outcomes [S101].",
+          "cited_sources": [
+            {
+              "id": "S101",
+              "title": "Data centers are eyesores. Better design could help more than just their looks",
+              "normalized_numbers": [
+                "date:10-06",
+                "date:2026-10-06",
+                "num:1",
+                "num:10",
+                "num:1923",
+                "num:1979",
+                "num:2023",
+                "num:24",
+                "num:3",
+                "num:45",
+                "num:76",
+                "num:800000",
+                "pct:60"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2024"
+          ]
+        }
+      ],
+      "words": 276,
+      "errors": [],
+      "status": "validated",
+      "seconds": 4.32
+    },
+    {
+      "category": "business",
+      "story": "Data centers are eyesores. Better design could help more than just their looks",
+      "model": "gemini-3.6-flash",
+      "target": 300,
+      "minimum": 230,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 3.64
+    },
+    {
+      "category": "business",
+      "story": "Data centers are eyesores. Better design could help more than just their looks",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2389,
+      "output_tokens": 354,
+      "thinking_tokens": null,
+      "total_tokens": 2743,
+      "words": 260,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.25
+    },
+    {
+      "category": "business",
+      "story": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1480,
+      "output_tokens": 404,
+      "thinking_tokens": null,
+      "total_tokens": 1884,
+      "words": 268,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.82
+    },
+    {
+      "category": "business",
+      "story": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1899,
+      "output_tokens": 470,
+      "thinking_tokens": null,
+      "total_tokens": 2369,
+      "words": 326,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.66
+    },
+    {
+      "category": "politics",
+      "story": "Government shutdown averted as Trump signs short-term funding bill",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1323,
+      "output_tokens": 407,
+      "thinking_tokens": null,
+      "total_tokens": 1730,
+      "words": 264,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.72
+    },
+    {
+      "category": "politics",
+      "story": "Government shutdown averted as Trump signs short-term funding bill",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1745,
+      "output_tokens": 383,
+      "thinking_tokens": null,
+      "total_tokens": 2128,
+      "words": 259,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.6
+    },
+    {
+      "category": "politics",
+      "story": "Government shutdown averted as Trump signs short-term funding bill",
+      "model": "gemini-3.6-flash",
+      "target": 267,
+      "minimum": 205,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 14.78
+    },
+    {
+      "category": "politics",
+      "story": "Government shutdown averted as Trump signs short-term funding bill",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 5.18
+    },
+    {
+      "category": "politics",
+      "story": "Judge orders D.C. golf course and park to remain open indefinitely",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1750,
+      "output_tokens": 233,
+      "thinking_tokens": null,
+      "total_tokens": 1983,
+      "rejected_turns": [],
+      "words": 178,
+      "errors": [
+        "Word count 178; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 1.72
+    },
+    {
+      "category": "politics",
+      "story": "Judge orders D.C. golf course and park to remain open indefinitely",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1997,
+      "output_tokens": 368,
+      "thinking_tokens": null,
+      "total_tokens": 2365,
+      "words": 268,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.6
+    },
+    {
+      "category": "politics",
+      "story": "Wife of The Killers guitarist says she jumped from a window carrying infant during burglary",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1045,
+      "output_tokens": 374,
+      "thinking_tokens": null,
+      "total_tokens": 1419,
+      "words": 270,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.64
+    },
+    {
+      "category": "nfl",
+      "story": "Five Things to Watch on Sunday | Chiefs vs. Bengals",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2110,
+      "output_tokens": 408,
+      "thinking_tokens": null,
+      "total_tokens": 2518,
+      "words": 249,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.97
+    },
+    {
+      "category": "nfl",
+      "story": "Five Things to Watch on Sunday | Chiefs vs. Bengals",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2533,
+      "output_tokens": 477,
+      "thinking_tokens": null,
+      "total_tokens": 3010,
+      "words": 304,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.71
+    },
+    {
+      "category": "nfl",
+      "story": "Falcons elevate Daniel Jones to serve as backup QB: Could he see any playing time vs. Browns?",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1154,
+      "output_tokens": 292,
+      "thinking_tokens": null,
+      "total_tokens": 1446,
+      "rejected_turns": [],
+      "words": 186,
+      "errors": [
+        "Word count 186; required 190-320"
+      ],
+      "status": "rejected",
+      "seconds": 1.19
+    },
+    {
+      "category": "nfl",
+      "story": "Falcons elevate Daniel Jones to serve as backup QB: Could he see any playing time vs. Browns?",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1460,
+      "output_tokens": 394,
+      "thinking_tokens": null,
+      "total_tokens": 1854,
+      "words": 279,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.73
+    },
+    {
+      "category": "mlb",
+      "story": "Looking back on the Royals' annual Salute to the Negro Leagues",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1253,
+      "output_tokens": 505,
+      "thinking_tokens": null,
+      "total_tokens": 1758,
+      "rejected_turns": [],
+      "words": 306,
+      "errors": [
+        "Word count 306; required 150-270"
+      ],
+      "status": "rejected",
+      "seconds": 1.53
+    },
+    {
+      "category": "mlb",
+      "story": "Looking back on the Royals' annual Salute to the Negro Leagues",
+      "model": "gemini-3.1-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1772,
+      "output_tokens": 367,
+      "thinking_tokens": null,
+      "total_tokens": 2139,
+      "words": 243,
+      "errors": [],
+      "status": "validated",
+      "seconds": 6.29
+    },
+    {
+      "category": "mlb",
+      "story": "MLB rumors: Twins plan to be 'aggressive' after lockout, Rockies mulling trades, Angels GM search progressing",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1348,
+      "output_tokens": 261,
+      "thinking_tokens": null,
+      "total_tokens": 1609,
+      "words": 179,
+      "errors": [],
+      "status": "validated",
+      "seconds": 0.94
+    },
+    {
+      "category": "mlb",
+      "story": "MLB rumors: Twins plan to be 'aggressive' after lockout, Rockies mulling trades, Angels GM search progressing",
+      "model": "gemini-3.1-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1624,
+      "output_tokens": 284,
+      "thinking_tokens": null,
+      "total_tokens": 1908,
+      "words": 211,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.37
+    },
+    {
+      "category": "college",
+      "story": "Charlie Weis Jr. is bringing attitude back to Alabama's offense, and Keelon Russell will reap the benefits",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1319,
+      "output_tokens": 199,
+      "thinking_tokens": null,
+      "total_tokens": 1518,
+      "rejected_turns": [
+        {
+          "line": 3,
+          "reason": "numeric literals absent from cited evidence: ['num:3']",
+          "rejected_turn": "HOST1: Weis specializes in zone and gap-scheme run games, bringing a read-option element that should accentuate Russell's athleticism. The hire aims to fix a ground game where no running back topped 700 yards for three straight seasons [S551].",
+          "cited_sources": [
+            {
+              "id": "S551",
+              "title": "Charlie Weis Jr. is bringing attitude back to Alabama's offense, and Keelon Russell will reap the benefits",
+              "normalized_numbers": [
+                "num:1",
+                "num:2",
+                "num:2015",
+                "num:2016",
+                "num:2027",
+                "num:22",
+                "num:250.8",
+                "num:2696",
+                "num:4",
+                "num:5",
+                "num:53",
+                "num:700"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:3"
+          ]
+        }
+      ],
+      "words": 93,
+      "errors": [
+        "Word count 93; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 0.96
+    },
+    {
+      "category": "college",
+      "story": "Charlie Weis Jr. is bringing attitude back to Alabama's offense, and Keelon Russell will reap the benefits",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1474,
+      "output_tokens": 486,
+      "thinking_tokens": null,
+      "total_tokens": 1960,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['num:3']",
+          "rejected_turn": "HOST2: The timing is significant, as the program recently re-signed quarterback Keelon Russell. Russell is coming off a productive first season as the starter, where he threw for 2,696 yards and 22 touchdowns. The coaching change aims to address Alabama’s recent struggles in the ground game, where the team failed to produce a 700-yard rusher for three consecutive seasons [S551].",
+          "cited_sources": [
+            {
+              "id": "S551",
+              "title": "Charlie Weis Jr. is bringing attitude back to Alabama's offense, and Keelon Russell will reap the benefits",
+              "normalized_numbers": [
+                "num:1",
+                "num:2",
+                "num:2015",
+                "num:2016",
+                "num:2027",
+                "num:22",
+                "num:250.8",
+                "num:2696",
+                "num:4",
+                "num:5",
+                "num:53",
+                "num:700"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:3"
+          ]
+        }
+      ],
+      "words": 283,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.37
+    },
+    {
+      "category": "college",
+      "story": "Charlie Weis Jr. is bringing attitude back to Alabama's offense, and Keelon Russell will reap the benefits",
+      "model": "gemini-3.6-flash",
+      "target": 300,
+      "minimum": 230,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 3.69
+    },
+    {
+      "category": "college",
+      "story": "Charlie Weis Jr. is bringing attitude back to Alabama's offense, and Keelon Russell will reap the benefits",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1729,
+      "output_tokens": 416,
+      "thinking_tokens": null,
+      "total_tokens": 2145,
+      "words": 294,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.0
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 2
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 19
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 5
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 54,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 27,
+      "eligible": 19
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 11
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 49,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 8
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 6
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 69,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 82,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 12,
+      "eligible": 3
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 18
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 40,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 34,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 6
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 7,
+      "body_words": 8153,
+      "extraction_status": {
+        "extracted": 7,
+        "summary_only": 14,
+        "error": 1
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 9,
+      "body_words": 10591,
+      "extraction_status": {
+        "extracted": 9,
+        "summary_only": 20,
+        "empty_article": 4,
+        "error": 9
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 21,
+      "body_words": 17164,
+      "extraction_status": {
+        "extracted": 21,
+        "summary_only": 22,
+        "empty_article": 1
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 19516,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 11934,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
+      "source_count": 1,
+      "article_words": 868,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "How poetry can help you when you have a beauty emergency",
+      "source_count": 1,
+      "article_words": 2927,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Data centers are eyesores. Better design could help more than just their looks",
+      "source_count": 1,
+      "article_words": 1238,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+      "source_count": 1,
+      "article_words": 774,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Government shutdown averted as Trump signs short-term funding bill",
+      "source_count": 1,
+      "article_words": 735,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Judge orders D.C. golf course and park to remain open indefinitely",
+      "source_count": 1,
+      "article_words": 1064,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Wife of The Killers guitarist says she jumped from a window carrying infant during burglary",
+      "source_count": 1,
+      "article_words": 506,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Five Things to Watch on Sunday | Chiefs vs. Bengals",
+      "source_count": 1,
+      "article_words": 1247,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "How to Watch and Listen | Week 14: Chiefs vs. Bengals",
+      "source_count": 1,
+      "article_words": 181,
+      "status": "insufficient"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Falcons elevate Daniel Jones to serve as backup QB: Could he see any playing time vs. Browns?",
+      "source_count": 1,
+      "article_words": 577,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Looking back on the Royals' annual Salute to the Negro Leagues",
+      "source_count": 1,
+      "article_words": 636,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "MLB rumors: Twins plan to be 'aggressive' after lockout, Rockies mulling trades, Angels GM search progressing",
+      "source_count": 1,
+      "article_words": 727,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "Charlie Weis Jr. is bringing attitude back to Alabama's offense, and Keelon Russell will reap the benefits",
+      "source_count": 1,
+      "article_words": 689,
+      "status": "ready"
+    }
+  ],
+  "draft_validated": true,
+  "length_recovery": [],
+  "spoken_words": 3420,
+  "story_count": 12,
+  "target_words": [
+    3100,
+    3500
+  ],
+  "target_center": 3200,
+  "target_met": true,
+  "script_sha256": "ff410ffb97689c10a5c4f1f17fd99b5e94af99ea5c53b6474bf3cabcfd47bf35",
+  "draft_seconds": 196.95,
+  "audio_seconds": 1496.08,
+  "audio_bytes": 23938604,
+  "audio_sha256": "619cb5730d318966f1a3b928159f4a74942f7ae9fbf17422d11ec25314f6bfad",
+  "render_seconds": 992.84,
+  "audio_validated": true
+}

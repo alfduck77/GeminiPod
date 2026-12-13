@@ -1,0 +1,576 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
+      "url": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252",
+      "publisher": "www.nbcnews.com",
+      "published": "2026-12-13T00:18:46+00:00",
+      "age_hours": 6.37,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "063831b9fa09cfe4b40faa5522751eb4fdf7fddf3fa8e06fe1fc38bbafee147e"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "How poetry can help you when you have a beauty emergency",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
+      "publisher": "www.npr.org",
+      "published": "2026-12-12T22:35:43+00:00",
+      "age_hours": 8.09,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "5c7d7811282ca5c11def4e3be6e6a21146a286e1b1bc6261d7112cd9bdb240a0"
+    },
+    {
+      "id": "S101",
+      "category": "business",
+      "title": "Data centers are eyesores. Better design could help more than just their looks",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+      "publisher": "www.npr.org",
+      "published": "2026-12-12T12:00:00+00:00",
+      "age_hours": 18.68,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "d0a4915325bd50054005f91c15274e5b9645ae1f0df28a5b300291a123be226e"
+    },
+    {
+      "id": "S151",
+      "category": "business",
+      "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+      "url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+      "publisher": "www.cnbc.com",
+      "published": "2026-12-12T12:00:01+00:00",
+      "age_hours": 18.68,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "12f95c736c0f6d2eb8dea8087c7869278b32e0a2576e81237c221be4a619b2b2"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "Government shutdown averted as Trump signs short-term funding bill",
+      "url": "https://www.cbsnews.com/news/government-shutdown-senate-house",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-12T19:21:21+00:00",
+      "age_hours": 11.33,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "NBC News"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "8ee9b8ca84b32138c523e575f966628f8097df4e4f634f9fd91e55b123dcd41a"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "Judge orders D.C. golf course and park to remain open indefinitely",
+      "url": "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-13T05:25:57+00:00",
+      "age_hours": 1.25,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "ecc047faac5a34ff95cd5b27d9011c8067dc41bb5738eeac1e7a488b5e13b095"
+    },
+    {
+      "id": "S301",
+      "category": "politics",
+      "title": "Wife of The Killers guitarist says she jumped from a window carrying infant during burglary",
+      "url": "https://www.bbc.co.uk/news/articles/cq23j55pjzryo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-13T02:20:50+00:00",
+      "age_hours": 4.34,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "e10878224ac8a05683be38913536cd4b85df147501176b41ca89611b028d1136"
+    },
+    {
+      "id": "S351",
+      "category": "nfl",
+      "title": "Five Things to Watch on Sunday | Chiefs vs. Bengals",
+      "url": "https://www.chiefs.com/news/five-things-to-watch-on-sunday-chiefs-vs-bengals-",
+      "publisher": "News",
+      "published": "2026-12-12T15:33:13+00:00",
+      "age_hours": 15.13,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "Kansas City Chiefs"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "fae4883496429903a4f7de2ce642854040f390c6475ab218cb179d9d3838b4dd"
+    },
+    {
+      "id": "S401",
+      "category": "nfl",
+      "title": "Falcons elevate Daniel Jones to serve as backup QB: Could he see any playing time vs. Browns?",
+      "url": "https://www.cbssports.com/nfl/news/falcons-elevate-daniel-jones-to-serve-as-backup-qb-andy-dalton-browns",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-12T22:23:26+00:00",
+      "age_hours": 8.29,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "995d0dc1afc49862c1336acf393bff928fc1f178a459018a5a8360623a8c39a8"
+    },
+    {
+      "id": "S451",
+      "category": "mlb",
+      "title": "Looking back on the Royals' annual Salute to the Negro Leagues",
+      "url": "https://www.mlb.com/royals/news/history-of-royals-salute-to-negro-leagues",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-12T15:08:51+00:00",
+      "age_hours": 15.54,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "MLB.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "2d1c9f7c230142808bcc8e6acba7817f9cb4ac5b14b77e643a34c1090c6c7167"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "MLB rumors: Twins plan to be 'aggressive' after lockout, Rockies mulling trades, Angels GM search progressing",
+      "url": "https://www.cbssports.com/mlb/news/mlb-rumors-lockout-twins-rockies-marlins-angels-cubs-pirates",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-12T15:23:08+00:00",
+      "age_hours": 15.3,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "BVM Sports",
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "6e4342ee20228f2b98889f858c4ef36897818534ec4545af97bfa02fe344ce73"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "Charlie Weis Jr. is bringing attitude back to Alabama's offense, and Keelon Russell will reap the benefits",
+      "url": "https://www.cbssports.com/college-football/news/charlie-weis-jr-attitude-alabamas-offense-keelon-russell",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-12T17:05:44+00:00",
+      "age_hours": 13.59,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "034506ce01864f59689a66d3d99731ebce3db123924af26ea0fd84bbb8b00bd2"
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 2
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 19
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 5
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 54,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 27,
+      "eligible": 19
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 11
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 49,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 8
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 6
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 69,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 82,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 12,
+      "eligible": 3
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 18
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 40,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 34,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 6
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 7,
+      "body_words": 8153,
+      "extraction_status": {
+        "extracted": 7,
+        "summary_only": 14,
+        "error": 1
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 9,
+      "body_words": 10591,
+      "extraction_status": {
+        "extracted": 9,
+        "summary_only": 20,
+        "empty_article": 4,
+        "error": 9
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 21,
+      "body_words": 17164,
+      "extraction_status": {
+        "extracted": 21,
+        "summary_only": 22,
+        "empty_article": 1
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 19516,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 11934,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
+      "source_count": 1,
+      "article_words": 868,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "How poetry can help you when you have a beauty emergency",
+      "source_count": 1,
+      "article_words": 2927,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Data centers are eyesores. Better design could help more than just their looks",
+      "source_count": 1,
+      "article_words": 1238,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+      "source_count": 1,
+      "article_words": 774,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Government shutdown averted as Trump signs short-term funding bill",
+      "source_count": 1,
+      "article_words": 735,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Judge orders D.C. golf course and park to remain open indefinitely",
+      "source_count": 1,
+      "article_words": 1064,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Wife of The Killers guitarist says she jumped from a window carrying infant during burglary",
+      "source_count": 1,
+      "article_words": 506,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Five Things to Watch on Sunday | Chiefs vs. Bengals",
+      "source_count": 1,
+      "article_words": 1247,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "How to Watch and Listen | Week 14: Chiefs vs. Bengals",
+      "source_count": 1,
+      "article_words": 181,
+      "status": "insufficient"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Falcons elevate Daniel Jones to serve as backup QB: Could he see any playing time vs. Browns?",
+      "source_count": 1,
+      "article_words": 577,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Looking back on the Royals' annual Salute to the Negro Leagues",
+      "source_count": 1,
+      "article_words": 636,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "MLB rumors: Twins plan to be 'aggressive' after lockout, Rockies mulling trades, Angels GM search progressing",
+      "source_count": 1,
+      "article_words": 727,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "Charlie Weis Jr. is bringing attitude back to Alabama's offense, and Keelon Russell will reap the benefits",
+      "source_count": 1,
+      "article_words": 689,
+      "status": "ready"
+    }
+  ]
+}
