@@ -1,0 +1,1004 @@
+{
+  "date": "2026-12-14",
+  "pipeline_version": "story-v1",
+  "provider": "gemini",
+  "sections": {
+    "business": [
+      {
+        "title": "Should India's bank customers be worried about their money?",
+        "words": 301,
+        "restored": false,
+        "research_body_words": 1108,
+        "source_ids": [
+          "S001"
+        ]
+      },
+      {
+        "title": "Anthropic boss says 'we don't know how' AI models work",
+        "words": 327,
+        "restored": false,
+        "research_body_words": 477,
+        "source_ids": [
+          "S051"
+        ]
+      },
+      {
+        "title": "Sen. John Kennedy says more Trump officials may be asked to testify about Nvidia",
+        "words": 322,
+        "restored": false,
+        "research_body_words": 1021,
+        "source_ids": [
+          "S101"
+        ]
+      },
+      {
+        "title": "AI is changing how shoppers find gifts this holiday season",
+        "words": 321,
+        "restored": false,
+        "research_body_words": 1200,
+        "source_ids": [
+          "S151"
+        ]
+      }
+    ],
+    "politics": [
+      {
+        "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+        "words": 282,
+        "restored": false,
+        "research_body_words": 795,
+        "source_ids": [
+          "S201"
+        ]
+      },
+      {
+        "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+        "words": 298,
+        "restored": false,
+        "research_body_words": 709,
+        "source_ids": [
+          "S251"
+        ]
+      },
+      {
+        "title": "Republicans win last 2 House seats in midterms",
+        "words": 278,
+        "restored": false,
+        "research_body_words": 767,
+        "source_ids": [
+          "S301",
+          "S302"
+        ]
+      }
+    ],
+    "nfl": [
+      {
+        "title": "NFL Week 14 overreactions: Is DeMeco Ryans toast in Houston? Are Chiefs frauds? Plus, two end-of-season honors",
+        "words": 263,
+        "restored": false,
+        "research_body_words": 1847,
+        "source_ids": [
+          "S351"
+        ]
+      },
+      {
+        "title": "Week 14 Inactive Players | Chiefs vs. Bengals",
+        "words": 265,
+        "restored": false,
+        "research_body_words": 1382,
+        "source_ids": [
+          "S401"
+        ]
+      }
+    ],
+    "mlb": [
+      {
+        "title": "Reliving the Royals' walk-off win in inaugural game",
+        "words": 206,
+        "restored": false,
+        "research_body_words": 744,
+        "source_ids": [
+          "S451"
+        ]
+      },
+      {
+        "title": "The best baseball players born on Dec. 14",
+        "words": 233,
+        "restored": false,
+        "research_body_words": 814,
+        "source_ids": [
+          "S501"
+        ]
+      }
+    ],
+    "college": [
+      {
+        "title": "College Football Playoff X factors: 12 players who could impact which team will win national championship",
+        "words": 302,
+        "restored": false,
+        "research_body_words": 1239,
+        "source_ids": [
+          "S551"
+        ]
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "category": "business",
+      "story": "Should India's bank customers be worried about their money?",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1848,
+      "output_tokens": 508,
+      "thinking_tokens": null,
+      "total_tokens": 2356,
+      "words": 301,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.36
+    },
+    {
+      "category": "business",
+      "story": "Anthropic boss says 'we don't know how' AI models work",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1071,
+      "output_tokens": 363,
+      "thinking_tokens": null,
+      "total_tokens": 1434,
+      "words": 248,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.53
+    },
+    {
+      "category": "business",
+      "story": "Anthropic boss says 'we don't know how' AI models work",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1449,
+      "output_tokens": 453,
+      "thinking_tokens": null,
+      "total_tokens": 1902,
+      "words": 327,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.82
+    },
+    {
+      "category": "business",
+      "story": "Sen. John Kennedy says more Trump officials may be asked to testify about Nvidia",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1748,
+      "output_tokens": 314,
+      "thinking_tokens": null,
+      "total_tokens": 2062,
+      "words": 236,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.36
+    },
+    {
+      "category": "business",
+      "story": "Sen. John Kennedy says more Trump officials may be asked to testify about Nvidia",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2077,
+      "output_tokens": 422,
+      "thinking_tokens": null,
+      "total_tokens": 2499,
+      "words": 322,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.7
+    },
+    {
+      "category": "business",
+      "story": "AI is changing how shoppers find gifts this holiday season",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1932,
+      "output_tokens": 378,
+      "thinking_tokens": null,
+      "total_tokens": 2310,
+      "words": 242,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.39
+    },
+    {
+      "category": "business",
+      "story": "AI is changing how shoppers find gifts this holiday season",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2325,
+      "output_tokens": 445,
+      "thinking_tokens": null,
+      "total_tokens": 2770,
+      "words": 321,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.83
+    },
+    {
+      "category": "politics",
+      "story": "Canada's former Prime Minister Paul Martin dies aged 88",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1456,
+      "output_tokens": 341,
+      "thinking_tokens": null,
+      "total_tokens": 1797,
+      "words": 213,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.72
+    },
+    {
+      "category": "politics",
+      "story": "Canada's former Prime Minister Paul Martin dies aged 88",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1812,
+      "output_tokens": 406,
+      "thinking_tokens": null,
+      "total_tokens": 2218,
+      "words": 282,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.58
+    },
+    {
+      "category": "politics",
+      "story": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1288,
+      "output_tokens": 365,
+      "thinking_tokens": null,
+      "total_tokens": 1653,
+      "words": 262,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.76
+    },
+    {
+      "category": "politics",
+      "story": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1668,
+      "output_tokens": 390,
+      "thinking_tokens": null,
+      "total_tokens": 2058,
+      "words": 298,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.48
+    },
+    {
+      "category": "politics",
+      "story": "Republicans win last 2 House seats in midterms",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1514,
+      "output_tokens": 318,
+      "thinking_tokens": null,
+      "total_tokens": 1832,
+      "rejected_turns": [],
+      "words": 199,
+      "errors": [
+        "Word count 199; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 1.79
+    },
+    {
+      "category": "politics",
+      "story": "Republicans win last 2 House seats in midterms",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1846,
+      "output_tokens": 404,
+      "thinking_tokens": null,
+      "total_tokens": 2250,
+      "words": 266,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.37
+    },
+    {
+      "category": "politics",
+      "story": "Republicans win last 2 House seats in midterms",
+      "model": "gemini-3.6-flash",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1933,
+      "output_tokens": 433,
+      "thinking_tokens": 4430,
+      "total_tokens": 6796,
+      "words": 278,
+      "errors": [],
+      "status": "validated",
+      "seconds": 40.05
+    },
+    {
+      "category": "nfl",
+      "story": "NFL Week 14 overreactions: Is DeMeco Ryans toast in Houston? Are Chiefs frauds? Plus, two end-of-season honors",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2979,
+      "output_tokens": 261,
+      "thinking_tokens": null,
+      "total_tokens": 3240,
+      "rejected_turns": [],
+      "words": 162,
+      "errors": [
+        "Word count 162; required 190-320"
+      ],
+      "status": "rejected",
+      "seconds": 1.39
+    },
+    {
+      "category": "nfl",
+      "story": "NFL Week 14 overreactions: Is DeMeco Ryans toast in Houston? Are Chiefs frauds? Plus, two end-of-season honors",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3254,
+      "output_tokens": 481,
+      "thinking_tokens": null,
+      "total_tokens": 3735,
+      "rejected_turns": [],
+      "words": 324,
+      "errors": [
+        "Word count 324; required 190-320"
+      ],
+      "status": "rejected",
+      "seconds": 2.62
+    },
+    {
+      "category": "nfl",
+      "story": "NFL Week 14 overreactions: Is DeMeco Ryans toast in Houston? Are Chiefs frauds? Plus, two end-of-season honors",
+      "model": "gemini-3.6-flash",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3474,
+      "output_tokens": 423,
+      "thinking_tokens": 3965,
+      "total_tokens": 7862,
+      "words": 263,
+      "errors": [],
+      "status": "validated",
+      "seconds": 22.47
+    },
+    {
+      "category": "nfl",
+      "story": "Week 14 Inactive Players | Chiefs vs. Bengals",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2479,
+      "output_tokens": 270,
+      "thinking_tokens": null,
+      "total_tokens": 2749,
+      "rejected_turns": [],
+      "words": 175,
+      "errors": [
+        "Word count 175; required 190-320"
+      ],
+      "status": "rejected",
+      "seconds": 1.85
+    },
+    {
+      "category": "nfl",
+      "story": "Week 14 Inactive Players | Chiefs vs. Bengals",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2763,
+      "output_tokens": 364,
+      "thinking_tokens": null,
+      "total_tokens": 3127,
+      "words": 265,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.4
+    },
+    {
+      "category": "mlb",
+      "story": "Reliving the Royals' walk-off win in inaugural game",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1385,
+      "output_tokens": 403,
+      "thinking_tokens": null,
+      "total_tokens": 1788,
+      "rejected_turns": [
+        {
+          "line": 5,
+          "reason": "numeric literals absent from cited evidence: ['num:50']",
+          "rejected_turn": "HOST1: Veteran reliever Moe Drabowsky earned the win after retiring the Twins in order in the top of the 12th [S451]. Broadcaster Denny Matthews called the final play, marking the beginning of a career spanning over 50 years where he became the first to say Royals win [S451]. [S451]",
+          "cited_sources": [
+            {
+              "id": "S451",
+              "title": "Reliving the Royals' walk-off win in inaugural game",
+              "normalized_numbers": [
+                "date:04-08",
+                "date:1969-04-08",
+                "literal:12",
+                "literal:282",
+                "num:1",
+                "num:16",
+                "num:17688",
+                "num:1967",
+                "num:1968",
+                "num:1969",
+                "num:1985",
+                "num:2",
+                "num:2007",
+                "num:2015",
+                "num:2016",
+                "num:3",
+                "num:30",
+                "num:33",
+                "num:4",
+                "num:5",
+                "num:7"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:50"
+          ]
+        }
+      ],
+      "words": 192,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.72
+    },
+    {
+      "category": "mlb",
+      "story": "Reliving the Royals' walk-off win in inaugural game",
+      "model": "gemini-3.1-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1727,
+      "output_tokens": 442,
+      "thinking_tokens": null,
+      "total_tokens": 2169,
+      "rejected_turns": [],
+      "words": 303,
+      "errors": [
+        "Word count 303; required 150-270"
+      ],
+      "status": "rejected",
+      "seconds": 3.6
+    },
+    {
+      "category": "mlb",
+      "story": "Reliving the Royals' walk-off win in inaugural game",
+      "model": "gemini-3.6-flash",
+      "target": 200,
+      "minimum": 150,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 62.51
+    },
+    {
+      "category": "mlb",
+      "story": "Reliving the Royals' walk-off win in inaugural game",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1841,
+      "output_tokens": 339,
+      "thinking_tokens": null,
+      "total_tokens": 2180,
+      "words": 206,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.29
+    },
+    {
+      "category": "mlb",
+      "story": "The best baseball players born on Dec. 14",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1577,
+      "output_tokens": 386,
+      "thinking_tokens": null,
+      "total_tokens": 1963,
+      "words": 233,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.81
+    },
+    {
+      "category": "college",
+      "story": "College Football Playoff X factors: 12 players who could impact which team will win national championship",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2076,
+      "output_tokens": 145,
+      "thinking_tokens": null,
+      "total_tokens": 2221,
+      "rejected_turns": [],
+      "words": 86,
+      "errors": [
+        "Word count 86; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 1.01
+    },
+    {
+      "category": "college",
+      "story": "College Football Playoff X factors: 12 players who could impact which team will win national championship",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2234,
+      "output_tokens": 462,
+      "thinking_tokens": null,
+      "total_tokens": 2696,
+      "words": 302,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.85
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 1
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 12
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 54,
+      "eligible": 16
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 4
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 8
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 49,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 31,
+      "eligible": 15
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 3
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 35,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 4
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 13,
+      "eligible": 2
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 18
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 42,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 4
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 27,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 8,
+      "body_words": 7594,
+      "extraction_status": {
+        "extracted": 8,
+        "summary_only": 10,
+        "error": 4
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 7,
+      "body_words": 4335,
+      "extraction_status": {
+        "extracted": 7,
+        "error": 7,
+        "empty_article": 8,
+        "summary_only": 20
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 21,
+      "body_words": 17570,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 22786,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 14517,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Should India's bank customers be worried about their money?",
+      "source_count": 1,
+      "article_words": 1108,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Anthropic boss says 'we don't know how' AI models work",
+      "source_count": 1,
+      "article_words": 477,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Sen. John Kennedy says more Trump officials may be asked to testify about Nvidia",
+      "source_count": 1,
+      "article_words": 1021,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "AI is changing how shoppers find gifts this holiday season",
+      "source_count": 1,
+      "article_words": 1200,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Canada's former Prime Minister Paul Martin dies aged 88",
+      "source_count": 1,
+      "article_words": 795,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+      "source_count": 1,
+      "article_words": 709,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Republicans win last 2 House seats in midterms",
+      "source_count": 2,
+      "article_words": 767,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "NFL Week 14 overreactions: Is DeMeco Ryans toast in Houston? Are Chiefs frauds? Plus, two end-of-season honors",
+      "source_count": 1,
+      "article_words": 1847,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Week 14 Inactive Players | Chiefs vs. Bengals",
+      "source_count": 1,
+      "article_words": 1382,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Reliving the Royals' walk-off win in inaugural game",
+      "source_count": 1,
+      "article_words": 744,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Kansas City Royals Sign Outfielder Austin Slater to Minor League Contract - 조선일보",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "The best baseball players born on Dec. 14",
+      "source_count": 1,
+      "article_words": 814,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "College Football Playoff X factors: 12 players who could impact which team will win national championship",
+      "source_count": 1,
+      "article_words": 1239,
+      "status": "ready"
+    }
+  ],
+  "draft_validated": true,
+  "length_recovery": [],
+  "spoken_words": 3491,
+  "story_count": 12,
+  "target_words": [
+    3100,
+    3500
+  ],
+  "target_center": 3200,
+  "target_met": true,
+  "script_sha256": "3f1bed3dc436ac2063d52ae37c26b498b78b0327267a2fc86fbfc7805abee0d8",
+  "draft_seconds": 187.27,
+  "audio_seconds": 1584.53,
+  "audio_bytes": 25353644,
+  "audio_sha256": "25cc2e783fde79501ca41cdbbea31014aa91a16927d66c680de3f7cea85cf2e0",
+  "render_seconds": 1017.58,
+  "audio_validated": true
+}
