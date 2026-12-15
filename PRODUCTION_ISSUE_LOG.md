@@ -8,7 +8,7 @@ Persistent incident and improvement register. All times Central (America/Chicago
 
 | ID | First observed / recorded | Problem | Status |
 |---|---|---|---|
-| GP-001 | Dec 7 | Short assembled script rejected despite validated individual stories | Fix merged; offline tests passed; live repair path not yet exercised |
+| GP-001 | Dec 7 | Short assembled script rejected despite validated individual stories | Dec 15 recovery failure tracked in GP-010 |
 | GP-002 | Dec 7 | Scheduled 10:45 a.m. run absent; watchdog had to dispatch | Open; investigation deferred by Steven |
 | GP-003 | Dec 7 | Intermittent Gemini API 503/504 errors | Open; model-selection changes deferred by Steven |
 | GP-004 | Dec 7 | Dependency installation and audio rendering slow despite cache hit | Open; efficiency investigation |
@@ -16,8 +16,8 @@ Persistent incident and improvement register. All times Central (America/Chicago
 | GP-006 | Dec 6 | GDELT discovery 429/timeouts, inadequate source discovery | GDELT removed Dec 8 (pending merge); source discovery still open, GitHub issue #1 |
 | GP-007 | Dec 4–6 | Speech pronunciation and transition problems; temporal wording | Speech fix released; listen for regressions; chronology work remains open |
 | GP-008 | Dec 4 | Podcast duration missing until playback | Previously addressed; monitor retained feed metadata |
-
 | GP-009 | Dec 7 | Confirmed wrong college football bowl matchup in published episode | Open; factual validation defect |
+| GP-010 | Dec 15 | Short-script recovery crashed while selecting an extra story | Fixed and tested offline. Live use pending |
 
 ## 2026-12-07 — Production incident and successful recovery
 
@@ -113,3 +113,11 @@ Related: [development handoff](DEVELOPMENT_HANDOFF.md), [Phase 3 issue #1](https
 
 ### GP-009 follow-up — Dec 7, 6:48 p.m. Central
 Steven inspected the original CBS Sports article and confirmed it correctly identifies Louisville vs. Auburn. This shifts the evidence toward a model-generation/interpretation error rather than a source reporting error. Auburn and Missouri both use the Tigers nickname; Steven identified possible mascot/entity confusion. This is a plausible hypothesis, not a demonstrated internal cause. Add a regression case for shared team nicknames: resolve teams to canonical school/team IDs, use full school names in matchup validation, and reject cross-team substitutions even when mascot names match. No production code changed.
+
+## 2026-12-15 — GP-010 — Short-script recovery
+
+[Run 72](https://github.com/alfduck77/GeminiPod/actions/runs/49546163817/job/152547990017) stopped at 7:20 a.m. Central. During recovery, the extra-story callback passed an obsolete sixth argument to `build_pack`. The earlier tests substituted a test callback and missed this error. [Run 73](https://github.com/alfduck77/GeminiPod/actions/runs/49549013206) verified the public feed and MP3 at 7:42 a.m. The [published report](scripts/2026-12-15-report.json) records 3,669 words across 12 stories. This happened before the fix.
+
+Removed the unused argument. Expand existing stories first and stop recovery at 2,700 words. If needed, accept up to two additional validated stories across attempts. The normal 3,200-word goal and publication requirements remain unchanged.
+
+The offline draft test reproduced the original TypeError before the change. All 47 tests passed afterward, including rejection of a short story, recovery from a saved draft, and enforcement of the two-story cap. Check the next naturally occurring short draft's `length_recovery` events for live verification.

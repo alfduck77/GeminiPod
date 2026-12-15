@@ -149,7 +149,7 @@ def draft(slug):
 
             else:
                 report["sections"].setdefault(category,[]).append({"status":"no_validated_story","slot":slot})
-        repair_budget=[8]
+
         def extra(category,slot,items):
             nonlocal now
             if category not in pools:
@@ -159,7 +159,7 @@ def draft(slug):
             excluded_leads=excluded+[x["lead"] for x in items]
             for _ in range(2):
                 lead,pack=stories.build_pack(category,pools[category],excluded_leads,now,
-                                             report["research"],repair_budget)
+                                             report["research"])
                 if not lead:
                     break
                 excluded_leads.append(lead)

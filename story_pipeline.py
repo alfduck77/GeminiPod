@@ -26,7 +26,7 @@ TOTAL_MIN=2700
 TOTAL_MAX=4000
 TARGET=(3100,3500)
 TARGET_WORDS=3200
-MAX_EXTRA_STORIES=5
+MAX_EXTRA_STORIES=2
 MIN_STORIES=10
 MIN_EVIDENCE_WORDS=350
 MAX_CANDIDATES=22
@@ -280,19 +280,20 @@ def expand_story(item,target,attempts,provider):
 
 
 def repair_short_script(completed,assemble,expand,extra,persist,events):
-    """Repair only underlength drafts; keep bounded, monotonic progress."""
+    """Expand first, then add distinct stories only until the hard floor is met."""
     count=word_count(assemble(completed))
     if count>=TOTAL_MIN:
         return
-    events.append({"stage":"length_recovery","initial_words":count,"target":TARGET_WORDS})
+    events.append({"stage":"length_recovery","initial_words":count,
+                   "stop_at":TOTAL_MIN,"target":TARGET_WORDS})
     order=sorted(range(len(completed)),
                  key=lambda i:PLAN[completed[i]["category"]][3]-completed[i]["words"],
                  reverse=True)
     for i in order:
-        if count>=TARGET_WORDS:
+        if count>=TOTAL_MIN:
             break
         old=completed[i]
-        target=min(PLAN[old["category"]][3],old["words"]+TARGET_WORDS-count)
+        target=min(PLAN[old["category"]][3],old["words"]+TOTAL_MIN-count)
         if target<=old["words"]:
             continue
         candidate=expand(old,target)
@@ -311,7 +312,7 @@ def repair_short_script(completed,assemble,expand,extra,persist,events):
     base_slots=sum(v[0] for v in PLAN.values())
     next_slot=max([base_slots-1]+[x["slot"] for x in completed])+1
     for category in PLAN:
-        if count>=TARGET_WORDS or next_slot>=base_slots+MAX_EXTRA_STORIES:
+        if count>=TOTAL_MIN or next_slot>=base_slots+MAX_EXTRA_STORIES:
             break
         candidate=extra(category,next_slot,completed)
         if not candidate:
