@@ -1,0 +1,440 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-15T12:06:41+00:00",
+      "age_hours": 0.96,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "96cb69bfd89f68c4a3ecd94ac35955ccbe72b8d240779e09b597efe79be2818b"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "UK electric vehicle sales target to be cut by government",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-15T13:21:47+00:00",
+      "age_hours": 0.02,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "faf4c6f023d2636ab449de0dcca647f632cd106e7edcfe143c9f6742663dd459"
+    },
+    {
+      "id": "S101",
+      "category": "business",
+      "title": "The year in culture: From Taylor Swift’s wedding to a Hollywood megadeal",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/year-in-culture-2026-top-moments-rcna611380",
+      "publisher": "www.nbcnews.com",
+      "published": "2026-12-15T11:00:00+00:00",
+      "age_hours": 2.07,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "c42494e745f179693dfff2775b37e4a2bc72dd5553a5e605918e7c352ab79da3"
+    },
+    {
+      "id": "S151",
+      "category": "business",
+      "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
+      "publisher": "www.npr.org",
+      "published": "2026-12-15T10:00:00+00:00",
+      "age_hours": 3.07,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "674c83bc1084b7d10dc271d6a5dbb4cc5f766c1c6fbbc8031975f9149454d6c1"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+      "publisher": "www.npr.org",
+      "published": "2026-12-15T10:16:20+00:00",
+      "age_hours": 2.8,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "ccdebc3303734b5c3ea3761fc151127cfce6fa5edcabf4a6ce09895809b0680f"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
+      "publisher": "www.npr.org",
+      "published": "2026-12-15T08:38:01+00:00",
+      "age_hours": 4.44,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.bbc.co.uk",
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "ad5d0eec3040965a3d09ace7d9eb1936f2993c1bd8b23e8b22139728aa6ce05f"
+    },
+    {
+      "id": "S252",
+      "category": "politics",
+      "title": "Judge throws out classified leak case against former FBI boss James Comey",
+      "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-15T02:06:56+00:00",
+      "age_hours": 10.96,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.npr.org",
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "f8e6bb708077f9cd704bb0ad454225912122738dc8cc9f15c067611e4fb748dd"
+    },
+    {
+      "id": "S301",
+      "category": "politics",
+      "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+      "publisher": "www.npr.org",
+      "published": "2026-12-14T22:01:23+00:00",
+      "age_hours": 15.05,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.bbc.co.uk"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "c24500ecaee06cdaed9d6d82fdc0acd55d21fd14540f0b1676dd0725736c23f3"
+    },
+    {
+      "id": "S302",
+      "category": "politics",
+      "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
+      "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-14T23:16:22+00:00",
+      "age_hours": 13.8,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.npr.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "fdaab5959e92a92f08a3c95b5a5061298ced2effc8b8e894a5eddb6deed6803d"
+    },
+    {
+      "id": "S351",
+      "category": "nfl",
+      "title": "Chiefs caen ante los Bengals, 30-20, la tarde del domingo",
+      "url": "https://www.chiefs.com/news/chiefs-caen-ante-los-bengals-30-20-la-tarde-del-domingo",
+      "publisher": "News",
+      "published": "2026-12-14T19:52:30+00:00",
+      "age_hours": 17.5,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "1b4f2eee18ec88d108ef16e58e759b0839900c288ab4fcb8ca94c83c62cd40cf"
+    },
+    {
+      "id": "S401",
+      "category": "nfl",
+      "title": "Prisco's NFL Week 15 Power Rankings: Broncos keep winning, control destiny for top seed in AFC",
+      "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-15T09:00:52+00:00",
+      "age_hours": 4.06,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "d480633490f429570bf9bf4a0070d0860f93baeb6460c78b63d5d881658e2833"
+    },
+    {
+      "id": "S451",
+      "category": "mlb",
+      "title": "Top 5 Royals first basemen in history",
+      "url": "https://www.mlb.com/royals/news/royals-first-basemen-all-time-ranking",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-14T14:28:00+00:00",
+      "age_hours": 22.61,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "BVM Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "02bda8b9faad3e64ec3243fbb5d25d8eca9574824f887169ccf716ca47cb4089"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "The 2027 HOF candidates were involved in HOW many no-hitters?!",
+      "url": "https://www.mlb.com/news/2027-hall-of-fame-ballot-no-hitters",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-15T03:00:09+00:00",
+      "age_hours": 10.38,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "046b94f76031754f0f531cad511a06eb739e661161d24598c6a69c4ea86da583"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "Dante Moore returning to Oregon: Ducks QB spurns NFL Draft again after injury-shortened 2026",
+      "url": "https://www.cbssports.com/college-football/news/dante-moore-returning-to-oregon-2027-nfl-draft",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-15T00:32:57+00:00",
+      "age_hours": 12.52,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "a0721d7b38e873be779aea05f4d002c402b9d1aa27571193a95c87fbc4d2b569"
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "empty_or_stale",
+      "entries": 20,
+      "eligible": 0
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 1
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 6
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 54,
+      "eligible": 19
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 19
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 6
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 7
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 48,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 5
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 14,
+      "eligible": 3
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 19
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 2
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 47,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 44,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 7,
+      "body_words": 5995,
+      "extraction_status": {
+        "extracted": 7,
+        "error": 2,
+        "summary_only": 13
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 21,
+      "body_words": 14905,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 22135,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "UK electric vehicle sales target to be cut by government",
+      "source_count": 1,
+      "article_words": 707,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Chiefs Fall to Bengals, 30-20, on Sunday Afternoon",
+      "source_count": 1,
+      "article_words": 662,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Mock trades for Teoscar Hernández | Kansas City Royals Podcast - localmemphis.com",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Royals Review community year in review: The top commenters of 2026 - Royals Review",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "The 2027 HOF candidates were involved in HOW many no-hitters?!",
+      "source_count": 1,
+      "article_words": 1084,
+      "status": "ready"
+    }
+  ]
+}
