@@ -1,0 +1,1280 @@
+{
+  "date": "2026-12-16",
+  "pipeline_version": "story-v1",
+  "provider": "gemini",
+  "sections": {
+    "business": [
+      {
+        "title": "Tesco plans grocery deliveries by drone",
+        "words": 350,
+        "restored": false,
+        "research_body_words": 612,
+        "source_ids": [
+          "S001"
+        ]
+      },
+      {
+        "title": "Government to propose £150 fee on all households to fund BBC",
+        "words": 344,
+        "restored": false,
+        "research_body_words": 1042,
+        "source_ids": [
+          "S051"
+        ]
+      },
+      {
+        "title": "The key questions Lutnick could face over Nvidia scandal",
+        "words": 324,
+        "restored": false,
+        "research_body_words": 849,
+        "source_ids": [
+          "S101"
+        ]
+      },
+      {
+        "title": "Crew member sues for negligence after injury from New Orleans riverboat collision",
+        "words": 312,
+        "restored": false,
+        "research_body_words": 522,
+        "source_ids": [
+          "S151"
+        ]
+      }
+    ],
+    "politics": [
+      {
+        "title": "US immigration agent charged with murder over Alex Pretti shooting",
+        "words": 209,
+        "restored": false,
+        "research_body_words": 805,
+        "source_ids": [
+          "S201"
+        ]
+      },
+      {
+        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "words": 271,
+        "restored": false,
+        "research_body_words": 1261,
+        "source_ids": [
+          "S251"
+        ]
+      },
+      {
+        "title": "House passes sweeping college sports overhaul on 2nd try",
+        "words": 260,
+        "restored": false,
+        "research_body_words": 697,
+        "source_ids": [
+          "S301"
+        ]
+      }
+    ],
+    "nfl": [
+      {
+        "title": "Patriots' A.J. Brown ineligible to return in regular season: Offseason trade ages poorly due to WR's injuries",
+        "words": 245,
+        "restored": false,
+        "research_body_words": 458,
+        "source_ids": [
+          "S351"
+        ]
+      },
+      {
+        "title": "Is Bucky Irving retiring? Buccaneers star running back posts cryptic messages on social media",
+        "words": 266,
+        "restored": false,
+        "research_body_words": 914,
+        "source_ids": [
+          "S401"
+        ]
+      }
+    ],
+    "mlb": [
+      {
+        "title": "Biggest Trade Deadline acquisitions in Royals history",
+        "words": 200,
+        "restored": false,
+        "research_body_words": 1167,
+        "source_ids": [
+          "S451"
+        ]
+      },
+      {
+        "title": "What rules would you institute as MLB commissioner? Full ABS, roster expansion and more changes we want to see",
+        "words": 240,
+        "restored": false,
+        "research_body_words": 665,
+        "source_ids": [
+          "S501"
+        ]
+      }
+    ],
+    "college": [
+      {
+        "title": "House passes Protect College Sports Act to put Senate on clock to decide its fate",
+        "words": 263,
+        "restored": false,
+        "research_body_words": 955,
+        "source_ids": [
+          "S551"
+        ]
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "category": "business",
+      "story": "Tesco plans grocery deliveries by drone",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1149,
+      "output_tokens": 509,
+      "thinking_tokens": null,
+      "total_tokens": 1658,
+      "words": 350,
+      "errors": [],
+      "status": "validated",
+      "seconds": 3.78
+    },
+    {
+      "category": "business",
+      "story": "Government to propose £150 fee on all households to fund BBC",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1765,
+      "output_tokens": 521,
+      "thinking_tokens": null,
+      "total_tokens": 2286,
+      "words": 344,
+      "errors": [],
+      "status": "validated",
+      "seconds": 4.3
+    },
+    {
+      "category": "business",
+      "story": "The key questions Lutnick could face over Nvidia scandal",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1454,
+      "output_tokens": 316,
+      "thinking_tokens": null,
+      "total_tokens": 1770,
+      "rejected_turns": [],
+      "words": 208,
+      "errors": [
+        "Word count 208; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 2.95
+    },
+    {
+      "category": "business",
+      "story": "The key questions Lutnick could face over Nvidia scandal",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1778,
+      "output_tokens": 450,
+      "thinking_tokens": null,
+      "total_tokens": 2228,
+      "words": 324,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.09
+    },
+    {
+      "category": "business",
+      "story": "Crew member sues for negligence after injury from New Orleans riverboat collision",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1097,
+      "output_tokens": 352,
+      "thinking_tokens": null,
+      "total_tokens": 1449,
+      "words": 250,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.4
+    },
+    {
+      "category": "business",
+      "story": "Crew member sues for negligence after injury from New Orleans riverboat collision",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1464,
+      "output_tokens": 407,
+      "thinking_tokens": null,
+      "total_tokens": 1871,
+      "words": 312,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.68
+    },
+    {
+      "category": "politics",
+      "story": "US immigration agent charged with murder over Alex Pretti shooting",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1442,
+      "output_tokens": 362,
+      "thinking_tokens": null,
+      "total_tokens": 1804,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['date:01-24']",
+          "rejected_turn": "HOST2: This case arose from a January 24th shooting in Minneapolis where Ochoa and another agent fired 10 shots within five seconds [S201]. While the Department of Homeland Security initially claimed the agents acted in self-defense, charging documents allege Ochoa shot Pretti after another agent had already disarmed him [S201]. Pretti was an intensive care nurse, and his death sparked nationwide protests [S201].",
+          "cited_sources": [
+            {
+              "id": "S201",
+              "title": "US immigration agent charged with murder over Alex Pretti shooting",
+              "normalized_numbers": [
+                "literal:1",
+                "money:GBP:778000",
+                "num:1",
+                "num:10",
+                "num:2",
+                "num:2026",
+                "num:24",
+                "num:29",
+                "num:40",
+                "num:44",
+                "num:5"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "date:01-24"
+          ]
+        }
+      ],
+      "words": 179,
+      "errors": [
+        "Word count 179; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 3.06
+    },
+    {
+      "category": "politics",
+      "story": "US immigration agent charged with murder over Alex Pretti shooting",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1720,
+      "output_tokens": 396,
+      "thinking_tokens": null,
+      "total_tokens": 2116,
+      "rejected_turns": [
+        {
+          "line": 1,
+          "reason": "numeric literals absent from cited evidence: ['money:USD:1000000']",
+          "rejected_turn": "HOST1: Minnesota state prosecutors have charged 44-year-old Border Patrol agent Jesus Ochoa with two counts of second-degree murder for the killing of US citizen Alex Pretti. Each count carries a maximum sentence of 40 years in prison. An arrest warrant has been issued with bail set at $1 million, and prosecutors are currently seeking his extradition from Texas [S201].",
+          "cited_sources": [
+            {
+              "id": "S201",
+              "title": "US immigration agent charged with murder over Alex Pretti shooting",
+              "normalized_numbers": [
+                "literal:1",
+                "money:GBP:778000",
+                "num:1",
+                "num:10",
+                "num:2",
+                "num:2026",
+                "num:24",
+                "num:29",
+                "num:40",
+                "num:44",
+                "num:5"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "money:USD:1000000"
+          ]
+        },
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['date:01-24', 'date:2026-01-24']",
+          "rejected_turn": "HOST2: This case stems from a January 24, 2026, incident where Pretti, an intensive care nurse, was fatally shot. While the Department of Homeland Security initially claimed agents fired in self-defense, charging documents allege Ochoa shot Pretti after he had already been disarmed by another agent. Prosecutors state that Ochoa and agent Raymundo Gutierrez fired ten shots within five seconds [S201].",
+          "cited_sources": [
+            {
+              "id": "S201",
+              "title": "US immigration agent charged with murder over Alex Pretti shooting",
+              "normalized_numbers": [
+                "literal:1",
+                "money:GBP:778000",
+                "num:1",
+                "num:10",
+                "num:2",
+                "num:2026",
+                "num:24",
+                "num:29",
+                "num:40",
+                "num:44",
+                "num:5"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "date:01-24",
+            "date:2026-01-24"
+          ]
+        }
+      ],
+      "words": 175,
+      "errors": [
+        "Word count 175; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 9.25
+    },
+    {
+      "category": "politics",
+      "story": "US immigration agent charged with murder over Alex Pretti shooting",
+      "model": "gemini-3.6-flash",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1679,
+      "output_tokens": 393,
+      "thinking_tokens": 3997,
+      "total_tokens": 6069,
+      "rejected_turns": [
+        {
+          "line": 1,
+          "reason": "numeric literals absent from cited evidence: ['date:01-24', 'date:2026-01-24', 'money:USD:1000000']",
+          "rejected_turn": "HOST1: Minnesota state prosecutors have charged 44-year-old Border Patrol agent Jesus Ochoa with two counts of second-degree murder over the January 24, 2026, fatal shooting of Alex Pretti in Minneapolis. Each count carries up to 40 years in prison. An arrest warrant was issued with bail set at 1 million dollars for Ochoa, who is currently in Texas. [S201]",
+          "cited_sources": [
+            {
+              "id": "S201",
+              "title": "US immigration agent charged with murder over Alex Pretti shooting",
+              "normalized_numbers": [
+                "literal:1",
+                "money:GBP:778000",
+                "num:1",
+                "num:10",
+                "num:2",
+                "num:2026",
+                "num:24",
+                "num:29",
+                "num:40",
+                "num:44",
+                "num:5"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "date:01-24",
+            "date:2026-01-24",
+            "money:USD:1000000"
+          ]
+        }
+      ],
+      "words": 209,
+      "errors": [],
+      "status": "validated",
+      "seconds": 22.86
+    },
+    {
+      "category": "politics",
+      "story": "US immigration agent charged with murder over Alex Pretti shooting",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1757,
+      "output_tokens": 288,
+      "thinking_tokens": null,
+      "total_tokens": 2045,
+      "rejected_turns": [],
+      "words": 190,
+      "errors": [
+        "Word count 190; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 3.05
+    },
+    {
+      "category": "politics",
+      "story": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1982,
+      "output_tokens": 314,
+      "thinking_tokens": null,
+      "total_tokens": 2296,
+      "words": 210,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.08
+    },
+    {
+      "category": "politics",
+      "story": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2311,
+      "output_tokens": 353,
+      "thinking_tokens": null,
+      "total_tokens": 2664,
+      "words": 271,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.77
+    },
+    {
+      "category": "politics",
+      "story": "House passes sweeping college sports overhaul on 2nd try",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1264,
+      "output_tokens": 297,
+      "thinking_tokens": null,
+      "total_tokens": 1561,
+      "rejected_turns": [],
+      "words": 201,
+      "errors": [
+        "Word count 201; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 3.57
+    },
+    {
+      "category": "politics",
+      "story": "House passes sweeping college sports overhaul on 2nd try",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1575,
+      "output_tokens": 351,
+      "thinking_tokens": null,
+      "total_tokens": 1926,
+      "words": 260,
+      "errors": [],
+      "status": "validated",
+      "seconds": 21.8
+    },
+    {
+      "category": "politics",
+      "story": "House passes sweeping college sports overhaul on 2nd try",
+      "model": "gemini-3.6-flash",
+      "target": 267,
+      "minimum": 205,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 62.12
+    },
+    {
+      "category": "politics",
+      "story": "House passes sweeping college sports overhaul on 2nd try",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1630,
+      "output_tokens": 367,
+      "thinking_tokens": null,
+      "total_tokens": 1997,
+      "words": 245,
+      "errors": [],
+      "status": "validated",
+      "seconds": 5.41
+    },
+    {
+      "category": "nfl",
+      "story": "Patriots' A.J. Brown ineligible to return in regular season: Offseason trade ages poorly due to WR's injuries",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1023,
+      "output_tokens": 409,
+      "thinking_tokens": null,
+      "total_tokens": 1432,
+      "rejected_turns": [
+        {
+          "line": 5,
+          "reason": "numeric literals absent from cited evidence: ['num:0']",
+          "rejected_turn": "HOST1: This compounds a difficult first year for the three-time Pro Bowler, who was acquired in a June trade from the Philadelphia Eagles for a 2028 first-rounder and a 2027 fifth-rounder [S351]. He has appeared in just four games, totaling 11 catches for 128 yards and zero touchdowns [S351]. [S351]",
+          "cited_sources": [
+            {
+              "id": "S351",
+              "title": "Patriots' A.J. Brown ineligible to return in regular season: Offseason trade ages poorly due to WR's injuries",
+              "normalized_numbers": [
+                "date:11-28",
+                "num:1",
+                "num:11",
+                "num:128",
+                "num:17",
+                "num:18",
+                "num:2",
+                "num:2026",
+                "num:2027",
+                "num:2028",
+                "num:2029",
+                "num:3",
+                "num:4",
+                "num:8",
+                "pct:40.4"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:0"
+          ]
+        }
+      ],
+      "words": 194,
+      "errors": [],
+      "status": "validated",
+      "seconds": 3.87
+    },
+    {
+      "category": "nfl",
+      "story": "Patriots' A.J. Brown ineligible to return in regular season: Offseason trade ages poorly due to WR's injuries",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1357,
+      "output_tokens": 462,
+      "thinking_tokens": null,
+      "total_tokens": 1819,
+      "rejected_turns": [],
+      "words": 336,
+      "errors": [
+        "Word count 336; required 190-320"
+      ],
+      "status": "rejected",
+      "seconds": 6.99
+    },
+    {
+      "category": "nfl",
+      "story": "Patriots' A.J. Brown ineligible to return in regular season: Offseason trade ages poorly due to WR's injuries",
+      "model": "gemini-3.6-flash",
+      "target": 250,
+      "minimum": 190,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 62.08
+    },
+    {
+      "category": "nfl",
+      "story": "Patriots' A.J. Brown ineligible to return in regular season: Offseason trade ages poorly due to WR's injuries",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1499,
+      "output_tokens": 357,
+      "thinking_tokens": null,
+      "total_tokens": 1856,
+      "words": 245,
+      "errors": [],
+      "status": "validated",
+      "seconds": 3.66
+    },
+    {
+      "category": "nfl",
+      "story": "Is Bucky Irving retiring? Buccaneers star running back posts cryptic messages on social media",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1614,
+      "output_tokens": 322,
+      "thinking_tokens": null,
+      "total_tokens": 1936,
+      "words": 205,
+      "errors": [],
+      "status": "validated",
+      "seconds": 5.42
+    },
+    {
+      "category": "nfl",
+      "story": "Is Bucky Irving retiring? Buccaneers star running back posts cryptic messages on social media",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1951,
+      "output_tokens": 384,
+      "thinking_tokens": null,
+      "total_tokens": 2335,
+      "words": 266,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.84
+    },
+    {
+      "category": "mlb",
+      "story": "Biggest Trade Deadline acquisitions in Royals history",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1980,
+      "output_tokens": 408,
+      "thinking_tokens": null,
+      "total_tokens": 2388,
+      "rejected_turns": [
+        {
+          "line": 4,
+          "reason": "numeric literals absent from cited evidence: ['num:1971', 'num:1974']",
+          "rejected_turn": "HOST2: Infielder Cookie Rojas was acquired from the Cardinals in exchange for Fred Rico [S451]. Rojas subsequently earned four straight All-Star selections from 1971 through 1974 and was later inducted into the Royals Hall of Fame [S451].",
+          "cited_sources": [
+            {
+              "id": "S451",
+              "title": "Biggest Trade Deadline acquisitions in Royals history",
+              "normalized_numbers": [
+                "date:01-03",
+                "date:08-10",
+                "date:08-18",
+                "literal:14",
+                "literal:2",
+                "literal:257",
+                "literal:276",
+                "literal:284",
+                "literal:287",
+                "literal:3",
+                "literal:303",
+                "literal:308",
+                "literal:321",
+                "literal:333",
+                "literal:366",
+                "literal:880",
+                "num:0",
+                "num:1",
+                "num:1.72",
+                "num:106",
+                "num:120",
+                "num:122",
+                "num:13",
+                "num:15",
+                "num:16",
+                "num:186",
+                "num:1970",
+                "num:1976",
+                "num:1985",
+                "num:1994",
+                "num:2",
+                "num:2014",
+                "num:2015",
+                "num:2023",
+                "num:2024",
+                "num:21",
+                "num:223",
+                "num:23",
+                "num:241",
+                "num:25",
+                "num:3",
+                "num:3.14",
+                "num:34",
+                "num:4",
+                "num:4.76",
+                "num:44",
+                "num:5",
+                "num:59",
+                "num:6",
+                "num:6.6",
+                "num:7",
+                "num:71",
+                "num:72",
+                "num:73",
+                "num:74",
+                "num:77",
+                "num:8",
+                "num:85",
+                "num:86",
+                "num:87",
+                "num:93"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:1971",
+            "num:1974"
+          ]
+        }
+      ],
+      "words": 200,
+      "errors": [],
+      "status": "validated",
+      "seconds": 3.22
+    },
+    {
+      "category": "mlb",
+      "story": "What rules would you institute as MLB commissioner? Full ABS, roster expansion and more changes we want to see",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1272,
+      "output_tokens": 274,
+      "thinking_tokens": null,
+      "total_tokens": 1546,
+      "words": 184,
+      "errors": [],
+      "status": "validated",
+      "seconds": 5.41
+    },
+    {
+      "category": "mlb",
+      "story": "What rules would you institute as MLB commissioner? Full ABS, roster expansion and more changes we want to see",
+      "model": "gemini-3.1-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1561,
+      "output_tokens": 338,
+      "thinking_tokens": null,
+      "total_tokens": 1899,
+      "words": 240,
+      "errors": [],
+      "status": "validated",
+      "seconds": 4.63
+    },
+    {
+      "category": "college",
+      "story": "House passes Protect College Sports Act to put Senate on clock to decide its fate",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1642,
+      "output_tokens": 338,
+      "thinking_tokens": null,
+      "total_tokens": 1980,
+      "words": 233,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.53
+    },
+    {
+      "category": "college",
+      "story": "House passes Protect College Sports Act to put Senate on clock to decide its fate",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1995,
+      "output_tokens": 436,
+      "thinking_tokens": null,
+      "total_tokens": 2431,
+      "rejected_turns": [
+        {
+          "line": 4,
+          "reason": "numeric literals absent from cited evidence: ['num:2029']",
+          "rejected_turn": "HOST2: Several new amendments were added to secure House support. These include increasing power conference membership limits to 22 teams and reducing the independent waiting period for schools switching conferences from three years to one. Furthermore, a provision was added to cap international athletes at 20% of varsity rosters starting in July 2029 [S551].",
+          "cited_sources": [
+            {
+              "id": "S551",
+              "title": "House passes Protect College Sports Act to put Senate on clock to decide its fate",
+              "normalized_numbers": [
+                "date:01-01",
+                "date:01-03",
+                "date:07-01",
+                "date:10-28",
+                "date:2028-01-01",
+                "date:2029-07-01",
+                "money:USD:21300000",
+                "money:USD:22500000",
+                "money:USD:48800000",
+                "money:USD:5000000",
+                "money:USD:80000000",
+                "num:1",
+                "num:10",
+                "num:100",
+                "num:2",
+                "num:20",
+                "num:2027",
+                "num:205",
+                "num:211",
+                "num:213",
+                "num:218",
+                "num:22",
+                "num:28",
+                "num:3",
+                "num:4",
+                "num:5",
+                "num:77",
+                "pct:20",
+                "pct:5"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2029"
+          ]
+        }
+      ],
+      "words": 263,
+      "errors": [],
+      "status": "validated",
+      "seconds": 8.31
+    },
+    {
+      "category": "college",
+      "story": "House passes Protect College Sports Act to put Senate on clock to decide its fate",
+      "model": "gemini-3.6-flash",
+      "target": 300,
+      "minimum": 230,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 62.09
+    },
+    {
+      "category": "college",
+      "story": "House passes Protect College Sports Act to put Senate on clock to decide its fate",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2019,
+      "output_tokens": 313,
+      "thinking_tokens": null,
+      "total_tokens": 2332,
+      "rejected_turns": [],
+      "words": 209,
+      "errors": [
+        "Word count 209; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 2.4
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "empty_or_stale",
+      "entries": 20,
+      "eligible": 0
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 17
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 2
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 52,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 49,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 9
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 5
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 18
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "ok",
+      "entries": 23,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 71,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 15
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 4
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 93,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 16
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 16,
+      "eligible": 4
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 2
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "ok",
+      "entries": 18,
+      "eligible": 17
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 71,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 39,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 8,
+      "body_words": 5217,
+      "extraction_status": {
+        "extracted": 8,
+        "error": 1,
+        "summary_only": 12,
+        "empty_article": 1
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 8,
+      "body_words": 5935,
+      "extraction_status": {
+        "extracted": 8,
+        "error": 9,
+        "summary_only": 20,
+        "empty_article": 5
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 5,
+      "body_words": 3760,
+      "extraction_status": {
+        "extracted": 5,
+        "summary_only": 22,
+        "empty_article": 17
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 18,
+      "body_words": 13881,
+      "extraction_status": {
+        "extracted": 18,
+        "summary_only": 22,
+        "empty_article": 4
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 8,
+      "body_words": 10219,
+      "extraction_status": {
+        "extracted": 8,
+        "summary_only": 22,
+        "empty_article": 14
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Tesco plans grocery deliveries by drone",
+      "source_count": 1,
+      "article_words": 612,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Government to propose £150 fee on all households to fund BBC",
+      "source_count": 1,
+      "article_words": 1042,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "The key questions Lutnick could face over Nvidia scandal",
+      "source_count": 1,
+      "article_words": 849,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Crew member sues for negligence after injury from New Orleans riverboat collision",
+      "source_count": 1,
+      "article_words": 522,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "US immigration agent charged with murder over Alex Pretti shooting",
+      "source_count": 1,
+      "article_words": 805,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "source_count": 1,
+      "article_words": 1261,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "House passes sweeping college sports overhaul on 2nd try",
+      "source_count": 1,
+      "article_words": 697,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Patriots' A.J. Brown ineligible to return in regular season: Offseason trade ages poorly due to WR's injuries",
+      "source_count": 1,
+      "article_words": 458,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Is Bucky Irving retiring? Buccaneers star running back posts cryptic messages on social media",
+      "source_count": 1,
+      "article_words": 914,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Biggest Trade Deadline acquisitions in Royals history",
+      "source_count": 1,
+      "article_words": 1167,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "What rules would you institute as MLB commissioner? Full ABS, roster expansion and more changes we want to see",
+      "source_count": 1,
+      "article_words": 665,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "House passes Protect College Sports Act to put Senate on clock to decide its fate",
+      "source_count": 1,
+      "article_words": 955,
+      "status": "ready"
+    }
+  ],
+  "draft_validated": true,
+  "length_recovery": [],
+  "spoken_words": 3372,
+  "story_count": 12,
+  "target_words": [
+    3100,
+    3500
+  ],
+  "target_center": 3200,
+  "target_met": true,
+  "script_sha256": "258516a43ae45e3668e23db20c445fe7fc976450e2d069648df2220e920fd120",
+  "draft_seconds": 339.04,
+  "audio_seconds": 1485.67,
+  "audio_bytes": 23772332,
+  "audio_sha256": "ee1b2034390853ae4792b7e07c9242cdf41e6d259646c452e16226472027da07",
+  "render_seconds": 524.68,
+  "audio_validated": true
+}

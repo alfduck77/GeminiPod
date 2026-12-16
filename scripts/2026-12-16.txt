@@ -1,0 +1,131 @@
+HOST1: Welcome to the Gemini Daily Briefing for Wednesday, December 16, 2026. Let's start with the local weather. In Yorkville, Illinois, it is currently 18 degrees Fahrenheit and it feels like 10 degrees Fahrenheit. Current conditions: clear sky. Winds are blowing at 5 miles per hour.
+
+HOST2: Today, expect overcast, with a high of 31 degrees Fahrenheit and a low of 15 degrees Fahrenheit. The chance of precipitation is 9 percent, with winds up to 11 miles per hour. Tomorrow, expect moderate snow, with a high of 33 degrees Fahrenheit and a low of 30 degrees Fahrenheit. The chance of precipitation is 70 percent, with winds up to 11 miles per hour.
+
+HOST2: Now let's look at the latest developments in business and the financial markets.
+
+HOST1: Tesco is planning a new grocery delivery trial using drones in Lancashire, where the UK retailer has submitted a planning application for a base at its Tesco Extra supermarket in Chorley. Orders would be flown directly to homes within 3km of the store, carrying packages weighing up to 1.25kg. Customers would be able to order items like meal deals, milk, bread, fruit, and medicines.
+
+HOST2: The proposed trial arose as a way to offer convenience and test how drone technology works in a real grocery environment. Tom Kemp, Tesco's head of group innovation, stated that the initiative could help the business understand future service options, noting that customers look for convenience in different ways. Tesco previously ran a drone delivery pilot in 2020 in County Galway, Ireland, working with operator Manna.
+
+HOST1: For this new effort, Tesco partnered with Wing, a drone delivery company owned by Google parent Alphabet. Wing already delivers groceries for Walmart in parts of the United States and is participating in the Chorley programme. Under the proposal, customers would place their orders using Wing's app. Tesco wants up to 5 drones operating simultaneously, running from 9am until dusk on weekdays, handling dozens of orders daily.
+
+HOST2: Context on the location shows Chorley was chosen because the Civil Aviation Authority already approved industry-led trials there to test how multiple drones share airspace safely. Furthermore, Amazon already operates commercial drone deliveries in Darlington, serving about 8000 eligible households. Tesco's project specifically focuses on small grocery orders, such as fresh food and everyday essentials.
+
+HOST1: This matters because a successful trial could mark an important step toward the wider commercial use of drones for deliveries. However, analysis suggests the real test will be whether enough shoppers actually demand the service to make it commercially viable, especially since Tesco already provides rapid delivery through Whoosh and Deliveroo.
+
+HOST2: Regarding next steps, Tesco still requires planning permission from Chorley Borough Council to establish the dedicated drone base, though Wing already has the necessary aviation permission from the Civil Aviation Authority.
+
+HOST1: The government is set to propose a universal fee of £150 a year for every household to fund the BBC. Prime Minister Andy Burnham stated that everybody will be asked to contribute under this new model, which would replace the current TV licence. Culture Secretary Lisa Nandy is expected to announce the plan in Parliament. 
+
+HOST2: This represents the first cut in the licence fee in the history of the corporation, dropping down from £180 currently. The £150 charge is a 20% reduction on the existing fee, which was otherwise due to rise to £186 next year. If approved by Parliament, the new system would come into effect from 2028 at the start of the new charter period. 
+
+HOST1: The change arises because 95% of people use BBC services while only 80% currently pay the licence fee, creating a problem with financial sustainability. Under the upcoming system, the universal fee would apply to all households rather than only to live television viewers and iPlayer users, with significant sanctions for non-payment. 
+
+HOST2: Prior to this announcement, other potential funding models faced intense scrutiny, including tying a household levy to council tax or requiring a licence to watch commercial streaming services. The council tax idea drew opposition from the Scottish government and local authorities, while a streaming levy petition gathered more than a million signatures. 
+
+HOST1: Critics have pushed back hard against the proposed model. Conservative leader Kemi Badenoch described the idea as a TV poll tax on every family and argued it breaks a manifesto promise not to increase taxes on working people. Reform leader Nigel Farage also stated that his party will fight the proposal every step of the way. 
+
+HOST2: Supporters argue the change is vital to secure the future of a trusted news organisation against misinformation, noting that 94% of UK adults use BBC services monthly. Parliament will decide whether to approve the white paper, with enforcement details and help for those who struggle to pay expected to unfold under the existing system.
+
+HOST1: Commerce Secretary Howard Lutnick is heading to Capitol Hill this Thursday for a grueling hearing before the Senate Banking Committee. Lawmakers are set to grill him over the Commerce Department’s oversight role in the ongoing Nvidia scandal, specifically regarding the department’s failure to block the Singaporean firm Megaspeed from accessing US technology.
+
+HOST2: The core issue is why the department allowed Megaspeed to continue business operations for so long. Records show the agency had been investigating the firm since 2024 for suspected export control violations involving billions of dollars in Nvidia chips. Nvidia eventually stopped sales to Megaspeed in mid-2025, yet the department only blacklisted the firm recently.
+
+HOST1: This delay is particularly controversial because of the geopolitical stakes. Since 2022, the US has banned Chinese entities from purchasing advanced chips, which are essential for AI development. US government lawyers believe Megaspeed diverted these prized chips into China, a breach that occurred while Nvidia was still doing business with the firm under Lutnick’s tenure.
+
+HOST2: The timing of the blacklist—which followed reports of an extramarital affair between Nvidia CEO Jensen Huang and a Megaspeed executive suspected of being a Chinese intelligence asset—has fueled accusations of regulatory failure. Senators are expected to demand clarity on exactly when the Commerce Department became aware of these illegal diversions.
+
+HOST1: Beyond the export failures, Lutnick faces scrutiny regarding his personal financial history. As the former head of Cantor Fitzgerald, he is being questioned about the firm’s investments in Nvidia. Lawmakers are investigating whether these ties influenced his cabinet decisions, despite Lutnick placing his ownership stakes into a trust for his sons in 2025.
+
+HOST2: Cantor Fitzgerald maintains that most of its Nvidia holdings were linked to client equity swaps rather than direct investment, but congressional committees are demanding records to verify this. Senator Thom Tillis has already characterized the situation as a series of lapses at the Commerce Department, setting a combative tone for this week’s testimony.
+
+HOST1: A crew member is suing the operators of two ships following a violent collision on the Mississippi River. Gabriella Nicole Frausto filed the lawsuit in Orleans Parish civil district court, alleging negligence after the American Heritage river cruise boat was struck while moored at the Thalia Street Wharf on November 13.
+
+HOST2: The incident occurred when the Atlantic Asphalt tanker experienced a steering system failure while in transit. The impact was severe enough to cause the cruise vessel to tip onto its port side. Frausto claims she was thrown by the force of the collision and forced to jump from the ship to escape.
+
+HOST1: The National Transportation Safety Board reported that 31 of the 140 passengers and 48 crew members on board were injured, alongside two responding police officers. Frausto’s legal team states she is actively treating for significant physical and mental injuries, specifically citing damage to her neck and back, along with other bodily harm.
+
+HOST2: The lawsuit targets both the tanker’s operators, Thome Ship Management and Nave Shipping, and the cruise line, American Cruise Lines. It alleges the tanker operators failed to maintain control or use proper safety equipment, while also claiming the cruise line failed to provide timely warnings or adequately moor the vessel.
+
+HOST1: Beyond the negligence claims, Frausto alleges American Cruise Lines improperly denied her maintenance and cure. She is seeking punitive and exemplary damages for lost earnings and ongoing medical expenses. This filing marks at least the eighth civil lawsuit brought against the companies since the crash occurred last month.
+
+HOST2: This litigation is unfolding against a backdrop of a significant legal maneuver by the defendants. Lawyers for the ship operators have already petitioned a federal court to invoke a limitation of liability, which would cap total civil payouts for the incident at $24.5 million, potentially complicating the path to recovery for the injured.
+
+HOST2: Let's turn to the latest developments in United States politics.
+
+HOST2: Pretti, an intensive care nurse, was shot 10 times within 5 seconds by Ochoa and agent Raymundo Gutierrez. While Homeland Security claimed self-defense, charging documents allege Ochoa fired after Pretti had already been disarmed by another agent. State prosecutors noted they are still investigating Gutierrez, though no charging decision has been made yet. 
+HOST1: This shooting occurred shortly after federal agents killed Renee Good, another US citizen, triggering widespread protests over federal immigration enforcement. In March, Minnesota sued the Trump administration after federal officials halted transfers of body camera footage, leading Minnesota prosecutor Keith Ellison to accuse the Justice Department of actively uncooperative behavior throughout the state's investigation. 
+HOST2: Looking ahead, Minnesota plans to seek Ochoa's extradition if he does not turn himself in. However, the federal government insists jurisdiction lies with federal court, setting up a major legal conflict. Pretti's family described the path to charges as torturous, accusing federal authorities of shielding the agent and withholding key evidence. 
+HOST1: Reactions underscore the political divide. Former Border Patrol commander Greg Bovino called Ochoa a hero performing ethical duties, while Hennepin County Attorney Mary Moriarty termed the charges a major step forward. The broader implication remains whether state murder charges against a federal agent can survive the Justice Department's intense jurisdictional challenge.
+
+HOST1: The G20 summit concluded at Donald Trump’s Miami golf resort, with the ongoing war in Ukraine serving as the primary point of contention among global leaders. While the summit brought together representatives from 20 major economies and 16 guest nations, the event was marked by sharp divisions between the United States and its European allies.
+
+HOST2: President Trump used his closing press conference to defend his relationship with Vladimir Putin, describing it as a positive dynamic. Trump told reporters he has a "gut feeling" that the Russian leader is willing to negotiate a deal to end the conflict, while simultaneously expressing doubt that Ukraine’s President Volodymyr Zelensky shares that same desire.
+
+HOST1: Vladimir Putin, who addressed the summit via video, characterized the war as an operation to protect self-determination rather than an invasion, and demanded an end to international sanctions. European leaders, including French President Emmanuel Macron, pushed back, emphasizing that Russia is the party responsible for starting and continuing the hostilities.
+
+HOST2: UK Prime Minister Andy Burnham directly challenged the Russian president, stating that Putin is the only individual capable of ending the violence and securing a permanent ceasefire. Despite his expressed interest in attending, President Zelensky was not invited to the summit, though he noted he had previously offered to meet Putin in a neutral location.
+
+HOST1: Zelensky also indicated a willingness to step down and forgo future re-election if such a move would help facilitate an end to the war. As the summit concludes, the G20 presidency officially transitions to Britain, with Manchester scheduled to host the next gathering of world leaders in November of next year.
+
+HOST1: The House successfully passed the Protect College Sports Act in a 218 to 205 vote this Tuesday. This follows a failed attempt last week, where a dozen Republicans joined nearly all Democrats to block a key procedural vote, forcing leadership to revise the bill to secure enough support for passage.
+
+HOST2: The legislation now moves to the Senate, which previously passed a slightly different version in September. President Trump has signaled his support for the measure, and House Speaker Mike Johnson expressed optimism that the bill can clear the Senate before the transition of power in Congress takes place this coming January.
+
+HOST1: This bill formalizes a 2025 legal settlement allowing schools to share over $20 million in annual revenue per school, while providing an additional $22.5 million each year to retain student-athletes. It also sets new regulations for name, image, and likeness endorsement deals and restricts athletes to generally one transfer without losing eligibility.
+
+HOST2: Beyond payments, the bill includes structural changes, such as capping international student participation at 20% and limiting the size of Power Four conferences to 22 schools. It also bans football coaches from switching schools mid-season in most cases and prohibits schools from promising buyouts to fired coaches that exceed their annual salary.
+
+HOST1: Supporters argue this legislation brings necessary order to turbulent collegiate sports and prevents chaotic bidding wars. However, opponents contend it prioritizes the financial interests of athletic organizations over athletes, specifically criticizing the limited antitrust exemption granted to the NCAA, which they argue undermines a key legal tool for student-athlete rights.
+
+HOST2: Now let's move to the National Football League and the latest football news.
+
+HOST1: Wide receiver A.J. Brown will miss the remainder of the regular season for the New England Patriots due to a hamstring issue that landed him on injured reserve on November 28. Because the team used its final IR reinstatement on running back TreVeyon Henderson, Brown cannot return during the regular season.
+
+HOST2: Brown could still play this year if the Patriots make the playoffs, which would grant the team two additional return spots. He previously used a return designation earlier this year when recovering from a Week 1 high ankle sprain.
+
+HOST1: Reaching the postseason is an uphill climb as the team trails the Cleveland Browns and Pittsburgh Steelers outside the AFC wild-card spots. CBS Sports gives New England a 40.4% chance of securing a playoff berth amid tough upcoming games.
+
+HOST2: Compounding these roster issues, quarterback Tommy DeVito is in danger of missing the next game with a rib injury, while Drake Maye remains out with a fractured fibula, potentially forcing a third-string quarterback start.
+
+HOST1: This outcome marks a difficult first year for the three-time Pro Bowler, who has played just 4 games with 11 catches for 128 yards and no touchdowns after being acquired for a 2028 first-round pick and a 2027 fifth-rounder.
+
+HOST2: Analysts note the trade can still be salvaged since Brown is under contract through 2029 and should be the primary receiver for a healthy future offense, though the acquisition is currently viewed as a major offseason bust.
+
+HOST1: Tampa Bay Buccaneers running back Bucky Irving has sparked significant concern regarding his future after posting a series of cryptic messages on his Instagram story Tuesday. The 24-year-old shared reflections on making difficult life decisions and questioned whether fans would continue to support him if he chose to walk away from the game. 
+
+HOST2: The situation escalated late Tuesday evening with more direct posts. Irving shared an image of Hall of Fame running back Barry Sanders being carried off the field before his surprise retirement at age 30. He concluded his story with a photo of himself captioned "7 out" alongside a salute emoji, signaling a potential departure. 
+
+HOST1: While there has been no official confirmation from the Buccaneers, the timing is unexpected given Irving’s performance. He is currently enjoying his most productive season in his third year, recording career highs with 1,170 rushing yards and 10 touchdowns. He is the first Tampa Bay back to reach those marks since 2012. 
+
+HOST2: This development follows a challenging 2025 season where a shoulder injury limited him to just 10 games. Irving noted earlier this summer that the injury was his first major setback, which prompted him to reflect on his identity beyond football and the importance of responding to adversity during his career. 
+
+HOST1: It is worth noting that Irving explicitly addressed his future just two weeks ago. He stated that he loves the game, but emphasized that the moment he stops having fun, he intends to walk away. Whether these social media posts represent a final decision or a moment of personal reflection remains unclear.
+
+HOST2: Turning to Major League Baseball, let's look at the latest developments.
+
+HOST1: The Kansas City Royals acquired Ben Zobrist from the Athletics in a deal that sent left-hander Sean Manaea and right-hander Aaron Brooks to Oakland. Zobrist hit.284 with seven home runs and 23 RBIs across 59 regular season games, later starting all 16 postseason games during the 2015 World Series title run.
+HOST2: They also secured right-hander Johnny Cueto from the Reds for three pitchers. Cueto posted a 4.76 ERA in 13 regular-season starts, but delivered an eight-inning, two-hit performance in Game 5 of the ALDS and a complete game in Game 2 of the World Series.
+HOST1: Looking further back, the Royals added outfielder Lonnie Smith from the Cardinals a month before the 1985 Trade Deadline. Smith batted.257 across 120 games that season and hit.333 with four RBIs in the World Series against his former team.
+HOST1: More recently, during a 106-loss season, Kansas City traded Aroldis Chapman to the Rangers for Cole Ragans and Roni Cabrera. Ragans earned AL Pitcher of the Month honors in August 2023 with a 1.72 ERA, and followed that in 2024 with a 3.14 ERA and 223 strikeouts to finish fourth in AL Cy Young voting.
+
+HOST1: Major League Baseball has implemented several pace-of-play initiatives recently, including the pitch clock and larger bases. However, with the league batting average sitting at.244 in 2026, experts are now proposing structural roster changes to revitalize offensive production and improve the overall quality of the game.
+
+HOST2: A primary proposal involves reducing pitching staffs, moving from 13 pitchers in 2027 to 11 by 2030. This shift aims to force starters to face hitters a third or fourth time, theoretically increasing scoring while allowing teams to utilize extra roster spots for position players to improve depth.
+
+HOST1: Beyond roster composition, there is a strong push for implementing a full automated ball-strike system. Unlike the current challenge-based model, this would remove the burden from players to audit umpire performance, ensuring consistent strike zones while keeping the plate umpire available for other calls and potential system malfunctions.
+
+HOST2: Analysts also suggest reforming replay reviews to eliminate "micro-overturns." These occur when a runner is called out for losing contact with the bag by a fraction of an inch despite being clearly safe. The goal is to align officiating with the original spirit of the rules.
+
+HOST1: Finally, to manage on-field conduct, experts suggest introducing a technical foul equivalent. Instead of immediate ejections during arguments, officials could penalize teams by awarding a base to the opponent. This would provide a disciplinary middle ground, keeping players in the game while maintaining order during heated moments.
+
+HOST2: Finally, let's turn our attention to college football.
+
+HOST1: The House of Representatives has passed an amended version of the Protect College Sports Act in a 218-205 vote. This move sends the legislation back to the Senate, creating a high-stakes deadline as the current Congress is set to expire on January 3, with the Senate scheduled to leave for the holidays this Friday.
+HOST2: Republican leaders revived the bill after it stalled last week, pushing it through a procedural vote on Tuesday. The legislation aims to provide the NCAA with a limited antitrust exemption. If enacted, it would codify a five-year eligibility clock into federal law and allow athletes one transfer without sitting out a season.
+HOST1: The bill also establishes financial parameters, allowing schools to spend up to $48.8 million annually on athletes. This includes a $21.3 million revenue-sharing cap, a $22.5 million retention fund, and $5 million for NIL spending in women’s and Olympic sports. Additionally, the measure caps agent fees at 5% and restricts coach buyout amounts.
+HOST1: Senate Majority Leader John Thune has indicated that passage is unlikely unless senators agree by unanimous consent to waive standard procedural steps. Given that previous objections from senators like Cory Booker and Chris Murphy have delayed the bill before, achieving this consensus remains a significant hurdle before the session ends.
+HOST2: The stakes are high because, without this federal shield, conferences face legal risks. While the Big Ten and SEC are preparing in-house rules mirroring these caps, attorney Jeffrey Kessler has warned that such measures could violate existing settlements if the bill fails, potentially inviting further litigation against the schools.
+
+HOST2: That's our Gemini Daily Briefing. Thanks for listening.

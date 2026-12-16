@@ -1,0 +1,568 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "Tesco plans grocery deliveries by drone",
+      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-16T07:44:32+00:00",
+      "age_hours": 0.1,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "81754084abcbd5f0bd80fb2610cd9223af5efadd17f749db4153343d2f539246"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "Government to propose £150 fee on all households to fund BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-16T05:59:53+00:00",
+      "age_hours": 1.84,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "a30450c31343455de0909d381f54f8ed9d20402c39df944dca96d714f572b852"
+    },
+    {
+      "id": "S101",
+      "category": "business",
+      "title": "The key questions Lutnick could face over Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-16T05:55:59+00:00",
+      "age_hours": 1.91,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "1413dbf0db36522d1cdffed2209256fe4b48927b1fe59747989c541266d0b404"
+    },
+    {
+      "id": "S151",
+      "category": "business",
+      "title": "Crew member sues for negligence after injury from New Orleans riverboat collision",
+      "url": "https://www.nbcnews.com/news/us-news/crew-member-sues-new-orleans-tanker-riverboat-crash-rcna614833",
+      "publisher": "www.nbcnews.com",
+      "published": "2026-12-16T03:29:59+00:00",
+      "age_hours": 4.34,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "5acaa123743d5230e952731027d667a0efe084166616df2a9665823a3a5b690d"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "US immigration agent charged with murder over Alex Pretti shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-16T00:07:01+00:00",
+      "age_hours": 7.73,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "c74cc3f4c9a6eac43a279b153827b20934dc04295bdc9e31d121526e29ba3bfb"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-16T05:53:15+00:00",
+      "age_hours": 1.95,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "c87806c632cc77f3a97ecf4607b1bec76c0ae231086efca3e6e6b272545ab9a1"
+    },
+    {
+      "id": "S301",
+      "category": "politics",
+      "title": "House passes sweeping college sports overhaul on 2nd try",
+      "url": "https://www.cbsnews.com/news/house-passes-protect-college-sports-act",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-16T01:47:23+00:00",
+      "age_hours": 6.05,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "5230aa9312dcf5fc79716d56eec43df0ce234772381b30ecab4f42e29ed6aa6c"
+    },
+    {
+      "id": "S351",
+      "category": "nfl",
+      "title": "Patriots' A.J. Brown ineligible to return in regular season: Offseason trade ages poorly due to WR's injuries",
+      "url": "https://www.cbssports.com/nfl/news/patriots-a-j-brown-ineligible-return-regular-season-offseason-trade-ages-poorly-wrs-injuries",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-15T21:11:33+00:00",
+      "age_hours": 10.65,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "b07773ba2a4133cc098269a03948a1feeceb4fad8a25007092d99bec8b88c56a"
+    },
+    {
+      "id": "S401",
+      "category": "nfl",
+      "title": "Is Bucky Irving retiring? Buccaneers star running back posts cryptic messages on social media",
+      "url": "https://www.cbssports.com/nfl/news/is-bucky-irving-retiring-buccaneers-running-back-cryptic-messages-barry-sanders-instagam",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-16T04:23:37+00:00",
+      "age_hours": 3.45,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "3b88939e9006f6612b08b58fb2f63eaadc3706e7b8abbc1239d8cee61da35b8a"
+    },
+    {
+      "id": "S451",
+      "category": "mlb",
+      "title": "Biggest Trade Deadline acquisitions in Royals history",
+      "url": "https://www.mlb.com/royals/news/biggest-trade-deadline-acquisitions-in-royals-history",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-15T16:09:24+00:00",
+      "age_hours": 15.69,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "de762fe1e262a0b35a45f400bb0eb12380f02e16011a474413753d27eb1949a3"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "What rules would you institute as MLB commissioner? Full ABS, roster expansion and more changes we want to see",
+      "url": "https://www.cbssports.com/mlb/news/playing-mlb-commissioner-new-rules-we-want-to-see",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-15T13:45:30+00:00",
+      "age_hours": 18.08,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "ae2420ef78fc63503591b50661e1cbe4cd693ee8a8ca90c637a0827387596485"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "House passes Protect College Sports Act to put Senate on clock to decide its fate",
+      "url": "https://www.cbssports.com/college-football/news/protect-college-sports-act-passes-house-of-representatives-senate-ncaa",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-16T03:11:50+00:00",
+      "age_hours": 4.65,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "0721d62bb91e563b0cd6b3c5ac20b122c8925db900b4b3d4942e1d44413bd5a9"
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "empty_or_stale",
+      "entries": 20,
+      "eligible": 0
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 17
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 2
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 52,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 49,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 9
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 5
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 18
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "ok",
+      "entries": 23,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 71,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 15
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 4
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 93,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 16
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 16,
+      "eligible": 4
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 2
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "ok",
+      "entries": 18,
+      "eligible": 17
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 71,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 39,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 8,
+      "body_words": 5217,
+      "extraction_status": {
+        "extracted": 8,
+        "error": 1,
+        "summary_only": 12,
+        "empty_article": 1
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 8,
+      "body_words": 5935,
+      "extraction_status": {
+        "extracted": 8,
+        "error": 9,
+        "summary_only": 20,
+        "empty_article": 5
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 5,
+      "body_words": 3760,
+      "extraction_status": {
+        "extracted": 5,
+        "summary_only": 22,
+        "empty_article": 17
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 18,
+      "body_words": 13881,
+      "extraction_status": {
+        "extracted": 18,
+        "summary_only": 22,
+        "empty_article": 4
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 8,
+      "body_words": 10219,
+      "extraction_status": {
+        "extracted": 8,
+        "summary_only": 22,
+        "empty_article": 14
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Tesco plans grocery deliveries by drone",
+      "source_count": 1,
+      "article_words": 612,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Government to propose £150 fee on all households to fund BBC",
+      "source_count": 1,
+      "article_words": 1042,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "The key questions Lutnick could face over Nvidia scandal",
+      "source_count": 1,
+      "article_words": 849,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Crew member sues for negligence after injury from New Orleans riverboat collision",
+      "source_count": 1,
+      "article_words": 522,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "US immigration agent charged with murder over Alex Pretti shooting",
+      "source_count": 1,
+      "article_words": 805,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "source_count": 1,
+      "article_words": 1261,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "House passes sweeping college sports overhaul on 2nd try",
+      "source_count": 1,
+      "article_words": 697,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Patriots' A.J. Brown ineligible to return in regular season: Offseason trade ages poorly due to WR's injuries",
+      "source_count": 1,
+      "article_words": 458,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Is Bucky Irving retiring? Buccaneers star running back posts cryptic messages on social media",
+      "source_count": 1,
+      "article_words": 914,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Biggest Trade Deadline acquisitions in Royals history",
+      "source_count": 1,
+      "article_words": 1167,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "What rules would you institute as MLB commissioner? Full ABS, roster expansion and more changes we want to see",
+      "source_count": 1,
+      "article_words": 665,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "House passes Protect College Sports Act to put Senate on clock to decide its fate",
+      "source_count": 1,
+      "article_words": 955,
+      "status": "ready"
+    }
+  ]
+}
