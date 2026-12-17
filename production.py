@@ -68,8 +68,33 @@ def restore_section(category,checkpoint):
         return None
 
 
+def weather_intro(day, report):
+    """Weather is optional; never bypass validation of the remaining briefing."""
+    from generate_podcast import fetch_yorkville_weather, fetch_nws_weather
+    welcome = f"HOST1: Welcome to the Gemini Daily Briefing for {day}."
+    weather_report = report["weather"] = {"status": "unavailable", "source": None, "failures": []}
+    for source, fetch in (("Open-Meteo", fetch_yorkville_weather),
+                          ("National Weather Service", fetch_nws_weather)):
+        try:
+            # Switch providers promptly rather than hammering a rate-limited API.
+            weather = fetch()
+            lines = [line.strip() for line in weather.splitlines() if line.strip()]
+            if not lines:
+                raise ValueError("Empty weather forecast")
+        except Exception as exc:
+            LOG.warning("Weather provider %s unavailable: %s", source, exc)
+            weather_report["failures"].append({"source": source, "error": str(exc)})
+            continue
+        weather_report.update(status="available", source=source)
+        intro = [f"{welcome} Let's start with the local weather. {lines[0]}"]
+        if len(lines) > 1:
+            intro.append("HOST2: " + " ".join(lines[1:]))
+        return intro
+    LOG.warning("Both weather providers unavailable; proceeding without weather")
+    return [f"{welcome} The local weather forecast is unavailable today, so let's move on to the news."]
+
+
 def draft(slug):
-    from generate_podcast import fetch_yorkville_weather
     RECORDS.mkdir(exist_ok=True)
     started=time.monotonic()
     provider=os.environ.get("MODEL_PROVIDER","gemini")
@@ -108,12 +133,9 @@ def draft(slug):
     excluded=[v["lead"] for v in restored.values()]
     missing_categories=list(dict.fromkeys(k for k,i in slots if i not in restored))
     try:
-        weather=retry("Weather",fetch_yorkville_weather)
         date=dt.date.fromisoformat(slug)
         day=f"{date:%A, %B} {date.day}, {date.year}"
-        lines=weather.splitlines()
-        intro=[f"HOST1: Welcome to the Gemini Daily Briefing for {day}. Let's start with the local weather. {lines[0]}",
-               "HOST2: "+" ".join(lines[1:])]
+        intro=weather_intro(day,report)
         def assemble(items):
             chunks=list(intro)
             for category in stories.PLAN:
