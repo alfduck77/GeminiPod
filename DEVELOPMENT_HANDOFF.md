@@ -1,6 +1,8 @@
 # GeminiPod development handoff — December 6, 2026
 
 ## Resume here
+Dec 17 update — See [GP-011](PRODUCTION_ISSUE_LOG.md#2026-12-17--gp-011--weather-provider-single-point-of-failure). Weather now falls back from Open-Meteo to NWS and cannot alone abort production; report records the selected provider or unavailability. 53 tests passed offline; verify the next live production run and public feed.
+
 Dec 15 update — See [GP-010](PRODUCTION_ISSUE_LOG.md#2026-12-15--gp-010--short-script-recovery) for the recovery fix and offline verification. Check the next naturally occurring short draft. The December 6 release notes below are historical.
 
 Read the ongoing [production issue log](PRODUCTION_ISSUE_LOG.md) for dated incident records, verification status, and deferred work. Append new production or material editorial/audio issues there and update status only when verified. The Dec 7 incident and successful recovery are recorded there.

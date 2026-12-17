@@ -18,6 +18,7 @@ Persistent incident and improvement register. All times Central (America/Chicago
 | GP-008 | Dec 4 | Podcast duration missing until playback | Previously addressed; monitor retained feed metadata |
 | GP-009 | Dec 7 | Confirmed wrong college football bowl matchup in published episode | Open; factual validation defect |
 | GP-010 | Dec 15 | Short-script recovery crashed while selecting an extra story | Fixed and tested offline. Live use pending |
+| GP-011 | Dec 17 | Open-Meteo rate limit aborted production before research | Fallback implemented; 53 offline tests passed; live verification pending |
 
 ## 2026-12-07 — Production incident and successful recovery
 
@@ -121,3 +122,12 @@ Steven inspected the original CBS Sports article and confirmed it correctly iden
 Removed the unused argument. Expand existing stories first and stop recovery at 2,700 words. If needed, accept up to two additional validated stories across attempts. The normal 3,200-word goal and publication requirements remain unchanged.
 
 The offline draft test reproduced the original TypeError before the change. All 47 tests passed afterward, including rejection of a short story, recovery from a saved draft, and enforcement of the two-story cap. Check the next naturally occurring short draft's `length_recovery` events for live verification.
+
+
+## 2026-12-17 — GP-011 — Weather provider single point of failure
+
+- [Watchdog run 94](https://github.com/alfduck77/GeminiPod/actions/runs/50107390291) found no December 17 entry in the public RSS feed at 10:57 a.m. Central and dispatched recovery attempt 1 of 3.
+- [Production run 81](https://github.com/alfduck77/GeminiPod/actions/runs/50107558823) passed all 47 preflight tests, then Open-Meteo returned HTTP 429 on three weather attempts from 11:00 to 11:01 a.m. Central. No stories, audio, or publication resulted. This was not a Gemini API or length-recovery failure. No scheduled primary run was visible in the checked workflow list (see GP-002).
+- Steven approved the fix: attempt Open-Meteo once, then the National Weather Service point forecast for Yorkville if the first provider errors or returns no usable data. If both fail, give a brief factual unavailability notice and continue news production. Forecast data is labeled as such, not presented as a current observation. Provider choice and failure reasons are saved in the draft report.
+- Offline regression: 53 tests passed, including simulated 429, fallback success, both providers failing, empty response, NWS point/forecast HTTP contract and production draft validation with both providers unavailable. No Gemini calls, audio generation, or live NWS request used for these tests. Existing quality gates, story counts and length limits unchanged.
+- Live verification pending: inspect next production run and its archived report to confirm actual weather provider and public feed/audio. A successful episode with Open-Meteo alone is not live proof of NWS fallback.

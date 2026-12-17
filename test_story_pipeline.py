@@ -130,7 +130,8 @@ class StoryPipelineTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory, \
              patch.dict(os.environ,MODEL_PROVIDER="gemini"), \
              patch.object(production,"RECORDS",Path(directory)), \
-             patch("generate_podcast.fetch_yorkville_weather",return_value="Sunny.\nClear."), \
+             patch("generate_podcast.fetch_yorkville_weather",side_effect=RuntimeError("HTTP 429")), \
+             patch("generate_podcast.fetch_nws_weather",side_effect=TimeoutError("NWS unavailable")), \
              patch.object(sp,"expand_story",return_value=None), \
              patch.object(sp,"collect_pools",return_value=(pools,[],None)), \
              patch.object(sp,"request_story",side_effect=[(dialogue(ref,100),{}),(dialogue(ref,300),{})]):
@@ -139,6 +140,8 @@ class StoryPipelineTests(unittest.TestCase):
             production.draft(slug)
             self.assertTrue(production.draft_valid(slug,Path(directory)))
             report=json.loads((Path(directory)/f"{slug}-report.json").read_text())
+            self.assertEqual(report["weather"]["status"],"unavailable")
+            self.assertIn("local weather forecast is unavailable",(Path(directory)/f"{slug}.txt").read_text())
             self.assertEqual(report["story_count"],13)
             self.assertEqual([a["status"] for a in report["attempts"]],["rejected","validated"])
             self.assertEqual(report["sections"]["business"][-1]["title"],"Bank merger")
