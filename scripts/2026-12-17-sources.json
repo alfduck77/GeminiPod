@@ -1,0 +1,603 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+      "publisher": "www.cnbc.com",
+      "published": "2026-12-17T16:18:27+00:00",
+      "age_hours": 1.56,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.nytimes.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "f8725545a4b99e9bc5fbb0f78efd917b89f0ebd11b4f201875ecec65b4a2a7c3"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+      "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+      "publisher": "www.cnbc.com",
+      "published": "2026-12-17T17:13:25+00:00",
+      "age_hours": 0.65,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "289157be5935e1ef79bdda8acdd0bc0168b66d5843b3b67d86638a08cf48ed89"
+    },
+    {
+      "id": "S101",
+      "category": "business",
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-17T15:34:08+00:00",
+      "age_hours": 2.3,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "96f470f018870e909570ee9efc212adbdc0f76b446933e0d1af17ead45469900"
+    },
+    {
+      "id": "S151",
+      "category": "business",
+      "title": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
+      "url": "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html",
+      "publisher": "www.cnbc.com",
+      "published": "2026-12-17T14:46:22+00:00",
+      "age_hours": 3.1,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "bb53e5f50ff3d42736c3f500bcea33c832b1b649265f7747bac2e5322beb0364"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "House overrides Trump's veto of Epstein transparency bill, setting up Senate vote",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+      "publisher": "www.npr.org",
+      "published": "2026-12-17T05:26:09+00:00",
+      "age_hours": 12.44,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "thehill.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "61ef8c74bd48dc1263402f07ff8e5b5571fec07ed329be47d25b3acd71792865"
+    },
+    {
+      "id": "S202",
+      "category": "politics",
+      "title": "House overrides Trump's veto of bill to release more Epstein files",
+      "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-17T17:49:48+00:00",
+      "age_hours": 0.04,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "Politico"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "fd454a49668c84998fd52685a4a3468cab0811725f9dea9ede5b55d082d70745"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "Supreme Court to review DOJ appeal of Trump's E. Jean Carroll case",
+      "url": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-16T23:27:39+00:00",
+      "age_hours": 18.41,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.npr.org",
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "b858be5c284a524ac90c4f06b4599c7df507433d51573a6c9b46fe255b3a335e"
+    },
+    {
+      "id": "S252",
+      "category": "politics",
+      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+      "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+      "publisher": "www.npr.org",
+      "published": "2026-12-17T12:13:24+00:00",
+      "age_hours": 5.65,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.cbsnews.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "ef48258c7e3c2702b23a100d649e394007e85c5844207e5dcc2d41e79f88699d"
+    },
+    {
+      "id": "S301",
+      "category": "politics",
+      "title": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
+      "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-17T17:33:10+00:00",
+      "age_hours": 0.32,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "16ea6c4981aa7cc56493059bdd533adc351a12785cd0a3bf1db0de5aeddf75c7"
+    },
+    {
+      "id": "S351",
+      "category": "nfl",
+      "title": "NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-17T00:37:41+00:00",
+      "age_hours": 17.24,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "06d9beb607e455f6afc865b61e7a431835f94e0995ca9056229c46a9badbe817"
+    },
+    {
+      "id": "S401",
+      "category": "nfl",
+      "title": "Why there's growing belief that Shedeur Sanders can 'absolutely' be the Browns' answer at QB",
+      "url": "https://www.cbssports.com/nfl/news/shedeur-sanders-can-absolutely-be-browns-qb-2026-nfl",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-17T16:22:43+00:00",
+      "age_hours": 1.49,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "035de24345f8f84c63ce1d673684f4a417aac757fdd919a4b8b437346f5245de"
+    },
+    {
+      "id": "S451",
+      "category": "mlb",
+      "title": "Best 5 Draft picks in Royals history",
+      "url": "https://www.mlb.com/royals/news/royals-best-homegrown-draft-picks",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-17T17:32:00+00:00",
+      "age_hours": 0.34,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "b6ba56dc2f74c201b6239ccfeddc10e230a766cce6a28e784384617e08a261aa"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "Batting Around: What was your favorite move before the lockout? Least favorite?",
+      "url": "https://www.cbssports.com/mlb/news/batting-around-lockout-favorite-least-favorite-moves",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-17T15:10:29+00:00",
+      "age_hours": 2.7,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "09c8fa092d6d0214a04a1fe2c3473bdbf1905c292b8b296cbdd3eb7dedf62b85"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "Ranking the College Football Playoff's most explosive offenses from 1-12",
+      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-explosive-offenses-ranking",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-17T17:01:07+00:00",
+      "age_hours": 0.85,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "6ecda12e7f2b82e37f611e00cbdd9cee088b2e12e0c90233098e944699e8e80c"
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 8
+    },
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 2
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 2
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 18
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 22,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 15
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "ok",
+      "entries": 28,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 2
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "ok",
+      "entries": 21,
+      "eligible": 15
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 98,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 96,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 19,
+      "eligible": 5
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 52,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 17
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 6
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "ok",
+      "entries": 22,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 44,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 9,
+      "body_words": 5683,
+      "extraction_status": {
+        "extracted": 9,
+        "summary_only": 13
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 6,
+      "body_words": 6895,
+      "extraction_status": {
+        "extracted": 6,
+        "summary_only": 20,
+        "error": 9,
+        "empty_article": 7
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 13,
+      "body_words": 11632,
+      "extraction_status": {
+        "extracted": 13,
+        "summary_only": 22,
+        "empty_article": 9
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 11,
+      "body_words": 12623,
+      "extraction_status": {
+        "extracted": 11,
+        "summary_only": 22,
+        "empty_article": 11
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 7,
+      "body_words": 6322,
+      "extraction_status": {
+        "extracted": 7,
+        "empty_article": 15,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "source_count": 1,
+      "article_words": 790,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+      "source_count": 1,
+      "article_words": 1671,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "source_count": 1,
+      "article_words": 750,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
+      "source_count": 1,
+      "article_words": 881,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "House overrides Trump's veto of bill to release more Epstein files",
+      "source_count": 2,
+      "article_words": 2596,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+      "source_count": 2,
+      "article_words": 1232,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
+      "source_count": 1,
+      "article_words": 2666,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs",
+      "source_count": 1,
+      "article_words": 1660,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Why there's growing belief that Shedeur Sanders can 'absolutely' be the Browns' answer at QB",
+      "source_count": 1,
+      "article_words": 950,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Best 5 Draft picks in Royals history",
+      "source_count": 1,
+      "article_words": 1066,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Batting Around: What was your favorite move before the lockout? Least favorite?",
+      "source_count": 1,
+      "article_words": 707,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "Ranking the College Football Playoff's most explosive offenses from 1-12",
+      "source_count": 1,
+      "article_words": 1221,
+      "status": "ready"
+    }
+  ]
+}

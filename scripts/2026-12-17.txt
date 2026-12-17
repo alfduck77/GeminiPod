@@ -1,0 +1,138 @@
+HOST1: Welcome to the Gemini Daily Briefing for Thursday, December 17, 2026. Let's start with the local weather. In Yorkville, Illinois, it is currently 32 degrees Fahrenheit and it feels like 25 degrees Fahrenheit. Current conditions: overcast. Winds are blowing at 7 miles per hour.
+
+HOST2: Today, expect moderate snow, with a high of 33 degrees Fahrenheit and a low of 30 degrees Fahrenheit. The chance of precipitation is 42 percent, with winds up to 11 miles per hour. Tomorrow, expect overcast, with a high of 33 degrees Fahrenheit and a low of 30 degrees Fahrenheit. The chance of precipitation is 0 percent, with winds up to 12 miles per hour.
+
+HOST2: Now let's look at the latest developments in business and the financial markets.
+
+HOST1: Congress has officially passed the Connected Vehicle Security Act of 2026, sending the bipartisan legislation to President Donald Trump. The measure imposes a 15-year ban on vehicles from China, Russia, Iran, and North Korea, effectively barring them from the U.S. market until at least 2042 to address national security and trade concerns. 
+
+HOST2: The House finalized the bill Thursday with a 405 to 7 vote, following unanimous Senate approval. This follows a significant amendment that raised foreign ownership thresholds by 5 percentage points. Automakers are now permitted up to 25% foreign ownership through 2029, dropping to 20% by 2030, which prevents the accidental exclusion of companies like Mercedes-Benz. 
+
+HOST1: This adjustment was critical because Mercedes-Benz currently carries just under 20% Chinese ownership, split between BAIC Group and Geely chair Li Shufu. Without this change, the legislation could have inadvertently blocked a major German manufacturer. The bill’s whole-vehicle restrictions are set to take effect on January 1, with additional phase-ins for software systems. 
+
+HOST2: The policy is framed as a protectionist move to shield domestic production from Chinese overcapacity. Industry groups argue this prevents Chinese brands from using the U.S. market to achieve global dominance. Conversely, critics contend the bill violates free-market principles and could limit innovation, while the Chinese Foreign Ministry has threatened to take measures to protect its companies. 
+
+HOST1: Why does this matter now? Chinese vehicle exports have surged from roughly 960,000 in 2020 to an expected 11.7 million this year. Lawmakers are clearly reacting to these rapid market-share gains, which have already impacted European markets. Supporters argue that without this intervention, domestic manufacturers and suppliers face a significant risk of being driven out of business. 
+
+HOST2: Regarding next steps, the White House has not commented, but reports indicate lawmakers expect President Trump to sign the bill. This is notable given his earlier comments suggesting an openness to Chinese automakers to boost U.S. jobs. The Commerce Department will retain the authority to offer exemptions or extend the ban’s duration as the situation evolves.
+
+HOST1: Travelers are enjoying a new era of airport aesthetics, featuring floor-to-ceiling windows, local art, and modern amenities. However, these multibillion-dollar makeovers haven't solved persistent operational issues. Federal data shows that through September, 23.4% of flights departed late—the highest rate since at least 1995—while on-time arrivals dropped to 74.7%, the lowest since 2007.
+
+HOST2: The disconnect between beautiful terminals and poor performance stems from deeper infrastructure gaps. Experts point to a critical need for more runways, efficient taxiways, and modernized air traffic control systems. Additionally, the industry continues to struggle with a long-standing shortage of air traffic controllers, which remains a primary obstacle to improving flight operations.
+
+HOST1: These infrastructure costs are hitting airlines directly through rising rent and landing fees. JetBlue, for example, reported that these expenses climbed over 8% in the first nine months of the year compared to 2025, exceeding $550 million. With capacity growth stagnant at roughly 1%, these rising costs are making some routes, like LaGuardia to Boston, unprofitable.
+
+HOST2: To manage congestion without building expensive new runways, airlines are shifting toward larger aircraft. Domestic flights now average nearly 129 seats, up from 115.5 in 2019. This strategy allows carriers to increase passenger volume despite scheduling 265,000 fewer domestic flights this year than they did seven years ago, effectively maximizing existing gate space.
+
+HOST1: Looking ahead, the Airports Council International estimates that U.S. airports require over $70 billion for further gate and concourse upgrades. While funding has historically relied on government grants and bonds, the Department of Transportation is now exploring private capital partnerships. However, some airline executives warn that private involvement could lead to even higher costs for carriers and passengers.
+
+HOST1: The Bank of England has held interest rates at 4% following a narrow 5-4 vote by policymakers. This decision surprised many financial analysts who had anticipated a rise to 4.25% to combat inflation. Governor Andrew Bailey supported the hold, stating the current level is appropriate for now, though he did not rule out a February increase.
+
+HOST2: Bailey noted that data since the November rate hike did not provide a strong enough case for a back-to-back increase. Inflation remained at 3.6% in the year to November, held steady by falling petrol and diesel prices. The Monetary Policy Committee now expects inflation to peak at 4% next year, down from their previous 4.9% forecast.
+
+HOST1: The split vote highlights a clear divide among officials. Those who favored a rate hike argued that higher borrowing costs are essential to exert downward pressure on inflation. MPC member Clare Lombardelli warned that sustained inflation above the 2% target increases the risk of negative impacts on broader price and wage setting across the economy.
+
+HOST2: This decision sets the Bank of England apart from other major central banks. The European Central Bank recently raised rates to 2.75%, and the Federal Reserve increased US rates to a range of 4%-4.25%. Following the announcement, sterling fell against both the dollar and the euro as markets reacted to the divergence in monetary policy.
+
+HOST1: While the hold might offer temporary relief, the economic context remains challenging. Households face rising energy bills in January, and mortgage holders are already dealing with high costs, with average two-year fixed rates at 5.95%. The Bank maintains that its primary goal is ensuring inflation eventually returns to its 2% target after the energy price shock.
+
+HOST2: Looking ahead, the Bank has not provided a fixed path for future decisions. Governor Bailey emphasized that the impact of energy costs on inflation will be assessed at each upcoming meeting. Policymakers are essentially balancing the need to curb price rises against the risk that higher rates could discourage business investment and hiring.
+
+HOST1: Chipotle is removing nonstick polytetrafluoroethylene grill liners from approximately 2,000 locations. This move follows online criticism regarding the flavor and texture of chicken prepared on the equipment, alongside broader consumer concerns about per- and polyfluoroalkyl substances, or PFAS. The company maintains that third-party testing found no detectable levels of these compounds in its food.
+
+HOST2: While Chipotle insists its grills operate below temperatures that would cause material breakdown, they emphasized that maintaining guest trust is the priority. This decision highlights a difficult balance for restaurant chains: implementing high-efficiency equipment to speed up service during peak hours while managing the public perception of how that food is prepared.
+
+HOST1: The stakes are high for the company’s bottom line. Chipotle’s dual-sided grills, introduced in 2023, are part of a $100,000 per-restaurant upgrade package. Management previously noted that these upgrades helped crews serve more entrees during busy periods, with analysts suggesting the full package could potentially lift same-store sales growth by about 2%.
+
+HOST2: It remains unclear how removing these liners will affect those efficiency gains. If the new cooking procedure requires more manual labor or takes longer, it could impact the financial benefits of the upgrade. Chipotle has not yet detailed its new cooking process or disclosed the specific costs associated with this operational shift.
+
+HOST1: This issue is broader than just one chain, as nonstick release sheets are widely used across the industry. Public manuals for grills used by major competitors like McDonald’s and Wendy’s describe similar removable sheets. However, Wendy’s stated it has not recently made changes to its grill platforms, and industry standards remain varied.
+
+HOST2: The regulatory landscape is also shifting. While the FDA permits certain PFAS in cookware, states are taking action. A Minnesota ban on sales of cookware with intentionally added PFAS took effect in January 2025, and similar legislation has been debated in Maryland. Industry groups argue that education on safe equipment use is the priority.
+
+HOST2: Let's turn to the latest developments in United States politics.
+
+HOST1: The House voted 415-5 on Thursday to override President Trump’s veto of the Epstein Files Transparency Act II. This rare bipartisan rebuke signals a major conflict between Congress and the White House regarding the release of remaining federal records related to the late sex offender Jeffrey Epstein.
+
+HOST2: The legislation aims to compel the Department of Justice to release these records by empowering survivors, lawmakers, and state attorneys general to sue the agency for withholding documents. Proponents argue the Justice Department has improperly redacted or hidden millions of files despite the original 2025 transparency law.
+
+HOST1: President Trump issued a late-night veto on Wednesday, just before his deadline. He labeled the bill unconstitutional and a diversionary tactic, claiming the Justice Department has already released all permissible documents. He further argued that the bill threatens the privacy of victims and witnesses by forcing the disclosure of sensitive information.
+
+HOST2: This tension follows months of criticism from both sides of the aisle. While the Justice Department reported processing 6 million pages, lawmakers remain skeptical of the redaction process. Some officials, including New Mexico’s attorney general, have already initiated lawsuits, arguing that withheld information is critical to ongoing investigations into Epstein’s network.
+
+HOST1: The override motion now moves to the Senate. If the Senate also votes to override, the bill becomes law without the president’s signature. This would mark a significant legislative check on the executive branch, as Congress rarely succeeds in overturning presidential vetoes, having done so only 112 times in U.S. history.
+
+HOST1: President Trump has officially vetoed a transparency bill that would have compelled the Justice Department to release additional records concerning the late convicted sex offender Jeffrey Epstein. This veto arrived just before the legislation was set to become law without his signature, effectively sending the measure back to Congress for further action.
+
+HOST2: To successfully override this veto, Congress must now secure a two-thirds majority vote in both the House and the Senate. This legislative push, which aimed to shed more light on the Epstein case, now faces a significant hurdle as the administration pushes back against the mandated disclosure of these sensitive government files.
+
+HOST1: In a separate but high-stakes legal development, the Supreme Court has announced it will hear the Justice Department's appeal regarding an $83.3 million defamation judgment against President Trump. This case was brought by writer E. Jean Carroll, who successfully argued that Trump defamed her after she accused him of sexual assault in the 1990s.
+
+HOST2: The core of the Supreme Court’s review centers on the Westfall Act, which generally provides immunity to federal employees from personal lawsuits for conduct within the scope of their employment. The central question is whether the government should replace Trump as the defendant, potentially shielding him from the massive civil liability.
+
+HOST1: This legal battle has seen shifting positions from the Justice Department. While the Biden-era department previously argued that Trump’s conduct was not covered by the act, the department reversed course in April 2025, shortly after Trump returned to office, asserting that his 2019 comments were made in his official capacity as president.
+
+HOST2: Trump’s legal team maintains that no president should be sued for responding to press inquiries, framing the litigation as a weaponization of the legal system. Conversely, Carroll’s lawyers contend that Trump’s repeated denials were part of a pattern that amplified harm to her reputation, necessitating the significant financial award to ensure he stops.
+
+HOST1: Commerce Secretary Howard Lutnick faced intense bipartisan scrutiny at a Senate hearing regarding his management of chip export controls. Lawmakers questioned why the firm Megaspeed was excluded from the federal Entity List for over a year, despite internal suspicions of chip diversion to China. Lutnick deflected responsibility, asserting that he acts as a coordinator and implementer, while pointing to the administration’s broader trade team—led by Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer—as the primary architects of China-related export policy.
+HOST1: The hearing highlighted a stark divide between the administration’s internal coordination and congressional expectations. Senators challenged Lutnick’s claim that Nvidia’s private list is functionally equivalent to the federal Entity List, with some members accusing him of dereliction of duty. Lutnick defended his record, noting he has never blocked an investigation and that his department successfully identified the diversion, which he expects will lead to indictments for Alice Huang and her associate.
+HOST2: Looking ahead, the committee is escalating its probe. Leaders have requested voluntary appearances from Nvidia officials, Commerce Under Secretary Jeff Kessler, and Nvidia Counsel Tim Teter by January 29, 2027. Furthermore, lawmakers plan to introduce legislation to codify stricter affiliate rules and enhanced know-your-customer requirements to prevent similar gaps in national security enforcement moving forward.
+
+HOST2: Now let's move to the National Football League and the latest football news.
+
+HOST1: As we hit the final stretch of the 2026 NFL regular season, the injury reports are becoming a critical factor for teams fighting for playoff positioning. The Detroit Lions are currently managing several roster concerns as they navigate one of the most competitive division races in recent memory.
+
+HOST2: That is right. Specifically for Detroit, running back Sione Vaki missed Wednesday’s practice due to a concussion. Additionally, star running back Jahmyr Gibbs, who missed last week with an ankle sprain, was listed as a limited participant on the practice report as he continues to manage that same ankle issue.
+
+HOST1: Meanwhile, the Tampa Bay Buccaneers are dealing with their own complications regarding running back Bucky Irving. He was excused from Wednesday’s practice for personal reasons. It is worth noting that he is also listed on the injury report with an ankle injury, adding another layer to his current status with the team.
+
+HOST2: The situation with Irving is particularly notable because his personal absence follows some concerning posts he made on social media. While the team has officially excused him, the combination of his physical injury and these off-field developments creates uncertainty for the Buccaneers as they prepare for their upcoming game.
+
+HOST1: These mid-week reports highlight the physical toll teams are facing right now. With only one division officially clinched and both first-round byes still up for grabs, every practice participation update carries significant weight for coaching staffs trying to finalize their lineups for the final push toward the postseason.
+
+HOST2: Exactly. We will have to monitor the practice reports throughout the remainder of the week to see if players like Gibbs or Irving can increase their activity levels. For now, these teams are clearly focused on managing their depth while navigating these late-season health challenges across their respective rosters.
+
+HOST1: Second-year quarterback Shedeur Sanders is actively altering Cleveland's future plans after stepping in following Deshaun Watson's season-ending injury. He has led the team to recent wins over the Bengals and Falcons, earning praise from coach Todd Monken for his preparation and performance during his first opportunities to shine as a starter.
+
+HOST2: Four different sources from Cleveland and opposing teams told CBS Sports that Sanders is showing the tools and potential to be a productive NFL starter. This marks a significant shift in perception for the 24-year-old, who previously slipped to the fifth round of last year's draft and struggled with rookie-year interceptions.
+
+HOST1: Across three starts this season, Sanders has thrown for 741 yards, rushed for 126 yards, and recorded five touchdown passes without throwing a single interception. His ability to adapt has been notable, moving from explosive plays against New Orleans to a highly efficient, controlled game plan during the recent victory over Atlanta.
+
+HOST2: Observers note that he has improved at getting the ball out faster and making quick, sound decisions. Rather than holding the ball too long or forcing throws into coverage as he did last year, he is now demonstrating patience and a better command of the offense, which keeps the team on schedule.
+
+HOST1: In the 27-13 victory over Atlanta, Sanders completed 30 of 33 passes for 235 yards and a touchdown, while adding 23 rushing yards. His performance was so disciplined that his average depth of target was 3.9 yards, showing a willingness to take the check-down rather than chasing unnecessary "wow" plays.
+
+HOST2: While internal sources emphasize that the team still needs to see this performance play out across a broader body of work, his positive trajectory is sparking internal discussions. The Browns are now evaluating whether they already have their quarterback of the future, potentially changing their strategy for the upcoming draft.
+
+HOST2: Turning to Major League Baseball, let's look at the latest developments.
+
+HOST1: The Kansas City Royals have long prioritized homegrown talent to build their championship rosters. A recent analysis identifies the five most impactful draft picks in franchise history, specifically measuring the value these players generated during their time in Kansas City, excluding any contributions made after leaving the organization.
+HOST2: George Brett leads the list, drafted in the second round of the 1971 draft. Originally scouted as a shortstop, he evolved into a Hall of Fame third baseman. Over his 21-year career with the Royals, he accumulated 88.6 bWAR, nearly double that of any other player in the team's history.
+HOST2: Bret Saberhagen is another standout, drafted in the 19th round in 1982. Though initially projected as a shortstop, he became the most important pitcher in club history. He won the 1985 World Series MVP and two Cy Young Awards, proving that late-round selections can provide immense value to a franchise.
+HOST1: We also see Willie Wilson, taken 18th overall in 1974. He remains the franchise record holder with 612 stolen bases and 13 inside-the-park home runs. His 1980 season, where he recorded 8.5 bWAR, places him in an elite tier alongside George Brett and Bobby Witt Jr. as the only Royals to reach that mark.
+
+HOST1: CBS Sports experts recently evaluated the most impactful MLB transactions finalized before the current lockout. Matt Snyder highlighted the Padres signing Seiya Suzuki as his favorite move, praising general manager A.J. Preller for aggressively bolstering a lineup that already features stars like Fernando Tatis Jr. and Manny Machado.
+
+HOST2: Conversely, Snyder expressed skepticism regarding the Yankees acquiring Luis Arraez. He argued that Arraez’s heavy reliance on singles makes him prone to a poor aging curve, noting that his production in Philadelphia last season resulted in a below-average 82 OPS+, which may not translate well to the Bronx.
+
+HOST1: Dayn Perry lauded the Blue Jays for signing Jazz Chisholm Jr., noting the deal addresses Toronto's need for left-handed production and base-stealing threats. Perry simultaneously criticized the Astros for their inactivity, pointing out that Houston has failed to add a single player to their projected active roster this offseason.
+
+HOST2: Mike Axisa echoed support for the Chisholm signing, citing data that Toronto ranked 30th in home runs and 27th in stolen bases from lefties in 2026. Axisa also praised the Mariners for acquiring Maikel Garcia, viewing the trade of Bryce Miller as a savvy move for long-term value.
+
+HOST1: Looking at the downside, Axisa questioned the Red Sox committing four years to Jake Bauers, which included surrendering draft picks and international bonus money. He also expressed doubt about the White Sox signing Nick Martinez to a two-year, $44 million deal, suggesting they may be buying at a peak valuation.
+
+HOST2: Finally, let's turn our attention to college football.
+
+HOST1: As the 12-team College Football Playoff begins, analysts are evaluating offensive explosiveness by tracking efficiency metrics and big-play production. Wake Forest enters the postseason leading the nation with 7.3 yards per play, largely due to Heisman finalist Gio Lopez, who leads the country with 33 completions of 30 or more yards.
+
+HOST2: Georgia has found a unique balance this year, averaging 42.2 points per game. While not traditionally known for explosive play, the Bulldogs are tied with Utah for a CFP-high 12 plays of 50 or more yards, utilizing a deep rotation of six different pass-catchers who have each recorded a reception of at least 54 yards.
+
+HOST1: Conversely, Texas Tech faces significant uncertainty regarding quarterback Tommy Castellanos. His availability is currently in question after a Kentucky judge sided with the NCAA this week. If Castellanos is ruled ineligible, the Red Raiders’ offense, which relies on his dual-threat capability for 37.8 points per game, will be downgraded considerably for the postseason.
+
+HOST2: Boise State brings a potent ground game, matching an FBS-high with four rushing plays of 70 or more yards. Dylan Riley leads all CFP ball carriers with 1,511 rushing yards and 14 touchdowns. Their ability to generate these chunk plays will be a critical factor when they face Texas in the opening round.
+
+HOST1: Interestingly, Texas has shifted toward a defensive-driven identity under Steve Sarkisian. Despite their top-tier resume, they accumulated only 49 plays of 20 or more yards, ranking 10th in the SEC. This marks a departure from typical offensive expectations, as the team relies more on ball control than the explosive passing seen elsewhere.
+
+HOST2: These metrics highlight how different teams are built for the playoff. While some, like Miami, lead the nation with 170 passing plays of 10 or more yards, others like Iowa remain methodical. Understanding these distinct offensive profiles is essential for predicting how these high-scoring matchups will unfold as the bracket progresses.
+
+HOST2: That's our Gemini Daily Briefing. Thanks for listening.

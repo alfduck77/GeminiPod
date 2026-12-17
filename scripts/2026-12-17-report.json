@@ -1,0 +1,1603 @@
+{
+  "date": "2026-12-17",
+  "pipeline_version": "story-v1",
+  "provider": "gemini",
+  "sections": {
+    "business": [
+      {
+        "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+        "words": 330,
+        "restored": false,
+        "research_body_words": 790,
+        "source_ids": [
+          "S001"
+        ]
+      },
+      {
+        "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+        "words": 277,
+        "restored": false,
+        "research_body_words": 1671,
+        "source_ids": [
+          "S051"
+        ]
+      },
+      {
+        "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+        "words": 337,
+        "restored": false,
+        "research_body_words": 750,
+        "source_ids": [
+          "S101"
+        ]
+      },
+      {
+        "title": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
+        "words": 322,
+        "restored": false,
+        "research_body_words": 881,
+        "source_ids": [
+          "S151"
+        ]
+      }
+    ],
+    "politics": [
+      {
+        "title": "House overrides Trump's veto of bill to release more Epstein files",
+        "words": 252,
+        "restored": false,
+        "research_body_words": 2596,
+        "source_ids": [
+          "S201",
+          "S202"
+        ]
+      },
+      {
+        "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+        "words": 320,
+        "restored": false,
+        "research_body_words": 1232,
+        "source_ids": [
+          "S251",
+          "S252"
+        ]
+      },
+      {
+        "title": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
+        "words": 211,
+        "restored": false,
+        "research_body_words": 2666,
+        "source_ids": [
+          "S301"
+        ]
+      }
+    ],
+    "nfl": [
+      {
+        "title": "NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs",
+        "words": 302,
+        "restored": false,
+        "research_body_words": 1660,
+        "source_ids": [
+          "S351"
+        ]
+      },
+      {
+        "title": "Why there's growing belief that Shedeur Sanders can 'absolutely' be the Browns' answer at QB",
+        "words": 312,
+        "restored": false,
+        "research_body_words": 950,
+        "source_ids": [
+          "S401"
+        ]
+      }
+    ],
+    "mlb": [
+      {
+        "title": "Best 5 Draft picks in Royals history",
+        "words": 206,
+        "restored": false,
+        "research_body_words": 1066,
+        "source_ids": [
+          "S451"
+        ]
+      },
+      {
+        "title": "Batting Around: What was your favorite move before the lockout? Least favorite?",
+        "words": 248,
+        "restored": false,
+        "research_body_words": 707,
+        "source_ids": [
+          "S501"
+        ]
+      }
+    ],
+    "college": [
+      {
+        "title": "Ranking the College Football Playoff's most explosive offenses from 1-12",
+        "words": 321,
+        "restored": false,
+        "research_body_words": 1221,
+        "source_ids": [
+          "S551"
+        ]
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "category": "business",
+      "story": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1476,
+      "output_tokens": 305,
+      "thinking_tokens": null,
+      "total_tokens": 1781,
+      "rejected_turns": [],
+      "words": 181,
+      "errors": [
+        "Word count 181; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 8.29
+    },
+    {
+      "category": "business",
+      "story": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1795,
+      "output_tokens": 506,
+      "thinking_tokens": null,
+      "total_tokens": 2301,
+      "words": 330,
+      "errors": [],
+      "status": "validated",
+      "seconds": 3.32
+    },
+    {
+      "category": "business",
+      "story": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2566,
+      "output_tokens": 408,
+      "thinking_tokens": null,
+      "total_tokens": 2974,
+      "words": 259,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.08
+    },
+    {
+      "category": "business",
+      "story": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2989,
+      "output_tokens": 427,
+      "thinking_tokens": null,
+      "total_tokens": 3416,
+      "words": 277,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.92
+    },
+    {
+      "category": "business",
+      "story": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+      "model": "gemini-3.6-flash",
+      "target": 300,
+      "minimum": 230,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 62.02
+    },
+    {
+      "category": "business",
+      "story": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3008,
+      "output_tokens": 354,
+      "thinking_tokens": null,
+      "total_tokens": 3362,
+      "words": 234,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.53
+    },
+    {
+      "category": "business",
+      "story": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1358,
+      "output_tokens": 369,
+      "thinking_tokens": null,
+      "total_tokens": 1727,
+      "words": 248,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.68
+    },
+    {
+      "category": "business",
+      "story": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1742,
+      "output_tokens": 459,
+      "thinking_tokens": null,
+      "total_tokens": 2201,
+      "words": 337,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.89
+    },
+    {
+      "category": "business",
+      "story": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1539,
+      "output_tokens": 277,
+      "thinking_tokens": null,
+      "total_tokens": 1816,
+      "rejected_turns": [],
+      "words": 190,
+      "errors": [
+        "Word count 190; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 8.17
+    },
+    {
+      "category": "business",
+      "story": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1826,
+      "output_tokens": 450,
+      "thinking_tokens": null,
+      "total_tokens": 2276,
+      "words": 322,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.68
+    },
+    {
+      "category": "politics",
+      "story": "House overrides Trump's veto of bill to release more Epstein files",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3804,
+      "output_tokens": 234,
+      "thinking_tokens": null,
+      "total_tokens": 4038,
+      "rejected_turns": [],
+      "words": 134,
+      "errors": [
+        "Word count 134; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 1.76
+    },
+    {
+      "category": "politics",
+      "story": "House overrides Trump's veto of bill to release more Epstein files",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4052,
+      "output_tokens": 376,
+      "thinking_tokens": null,
+      "total_tokens": 4428,
+      "words": 252,
+      "errors": [],
+      "status": "validated",
+      "seconds": 3.76
+    },
+    {
+      "category": "politics",
+      "story": "House overrides Trump's veto of bill to release more Epstein files",
+      "model": "gemini-3.6-flash",
+      "target": 267,
+      "minimum": 205,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 62.03
+    },
+    {
+      "category": "politics",
+      "story": "House overrides Trump's veto of bill to release more Epstein files",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4195,
+      "output_tokens": 292,
+      "thinking_tokens": null,
+      "total_tokens": 4487,
+      "rejected_turns": [],
+      "words": 174,
+      "errors": [
+        "Word count 174; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 8.12
+    },
+    {
+      "category": "politics",
+      "story": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2127,
+      "output_tokens": 296,
+      "thinking_tokens": null,
+      "total_tokens": 2423,
+      "rejected_turns": [],
+      "words": 195,
+      "errors": [
+        "Word count 195; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 2.21
+    },
+    {
+      "category": "politics",
+      "story": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2432,
+      "output_tokens": 439,
+      "thinking_tokens": null,
+      "total_tokens": 2871,
+      "words": 320,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.02
+    },
+    {
+      "category": "politics",
+      "story": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3935,
+      "output_tokens": 247,
+      "thinking_tokens": null,
+      "total_tokens": 4182,
+      "rejected_turns": [],
+      "words": 149,
+      "errors": [
+        "Word count 149; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 7.49
+    },
+    {
+      "category": "politics",
+      "story": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4196,
+      "output_tokens": 416,
+      "thinking_tokens": null,
+      "total_tokens": 4612,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['date:09-09', 'date:2026-09-09']",
+          "rejected_turn": "HOST2: The delay carries significant weight, as $2,000,000,000 worth of equipment was sold to Megaspeed through various suppliers while it remained off the public blacklist. While Nvidia maintained a private no-sell list, senators emphasized that the federal Entity List is a critical, public enforcement tool that binds all U.S. suppliers. Lutnick maintained that the first formal agency recommendation to blacklist Megaspeed did not arrive until September 9, 2026, arguing he was not the cause of the delay [S301].",
+          "cited_sources": [
+            {
+              "id": "S301",
+              "title": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
+              "normalized_numbers": [
+                "date:01-29",
+                "date:2027-01-29",
+                "literal:00",
+                "money:USD:2000000000",
+                "num:0",
+                "num:1",
+                "num:100",
+                "num:127000",
+                "num:13",
+                "num:18",
+                "num:2",
+                "num:2025",
+                "num:2026",
+                "num:9",
+                "pct:25",
+                "pct:50"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "date:09-09",
+            "date:2026-09-09"
+          ]
+        }
+      ],
+      "words": 211,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.67
+    },
+    {
+      "category": "politics",
+      "story": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
+      "model": "gemini-3.6-flash",
+      "target": 267,
+      "minimum": 205,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 62.05
+    },
+    {
+      "category": "politics",
+      "story": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4245,
+      "output_tokens": 322,
+      "thinking_tokens": null,
+      "total_tokens": 4567,
+      "words": 211,
+      "errors": [],
+      "status": "validated",
+      "seconds": 10.13
+    },
+    {
+      "category": "nfl",
+      "story": "NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2865,
+      "output_tokens": 190,
+      "thinking_tokens": null,
+      "total_tokens": 3055,
+      "rejected_turns": [],
+      "words": 130,
+      "errors": [
+        "Word count 130; required 190-320"
+      ],
+      "status": "rejected",
+      "seconds": 1.29
+    },
+    {
+      "category": "nfl",
+      "story": "NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3069,
+      "output_tokens": 397,
+      "thinking_tokens": null,
+      "total_tokens": 3466,
+      "words": 302,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.27
+    },
+    {
+      "category": "nfl",
+      "story": "Why there's growing belief that Shedeur Sanders can 'absolutely' be the Browns' answer at QB",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1645,
+      "output_tokens": 311,
+      "thinking_tokens": null,
+      "total_tokens": 1956,
+      "words": 204,
+      "errors": [],
+      "status": "validated",
+      "seconds": 5.91
+    },
+    {
+      "category": "nfl",
+      "story": "Why there's growing belief that Shedeur Sanders can 'absolutely' be the Browns' answer at QB",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1971,
+      "output_tokens": 437,
+      "thinking_tokens": null,
+      "total_tokens": 2408,
+      "words": 312,
+      "errors": [],
+      "status": "validated",
+      "seconds": 4.69
+    },
+    {
+      "category": "mlb",
+      "story": "Best 5 Draft picks in Royals history",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2098,
+      "output_tokens": 393,
+      "thinking_tokens": null,
+      "total_tokens": 2491,
+      "rejected_turns": [
+        {
+          "line": 3,
+          "reason": "numeric literals absent from cited evidence: ['num:1993']",
+          "rejected_turn": "HOST1: Right-hander Kevin Appier also stands out as the franchise's all-time strikeout leader with 1,458. Drafted ninth overall in 1987 out of Antelope Valley College, Appier accumulated 47 bWAR over 13 years with Kansas City, featuring a stellar 1993 season where he led the AL with a 2.56 ERA [S451].",
+          "cited_sources": [
+            {
+              "id": "S451",
+              "title": "Best 5 Draft picks in Royals history",
+              "normalized_numbers": [
+                "date:02-03",
+                "date:08-27",
+                "date:1988-08-27",
+                "literal:1",
+                "literal:10",
+                "literal:18",
+                "literal:19",
+                "literal:25",
+                "literal:3",
+                "literal:313",
+                "literal:383",
+                "literal:521",
+                "num:1",
+                "num:1057",
+                "num:1060",
+                "num:12",
+                "num:13",
+                "num:130",
+                "num:132",
+                "num:1366",
+                "num:137",
+                "num:14",
+                "num:1458",
+                "num:15",
+                "num:166",
+                "num:17",
+                "num:18",
+                "num:185",
+                "num:1968",
+                "num:1971",
+                "num:1973",
+                "num:1974",
+                "num:1978",
+                "num:1980",
+                "num:1981",
+                "num:1982",
+                "num:1984",
+                "num:1985",
+                "num:1987",
+                "num:1990",
+                "num:1991",
+                "num:1992",
+                "num:1999",
+                "num:2",
+                "num:2.16",
+                "num:2.52",
+                "num:2.56",
+                "num:2.7",
+                "num:2.76",
+                "num:2.87",
+                "num:20",
+                "num:2003",
+                "num:2005",
+                "num:201",
+                "num:2024",
+                "num:21",
+                "num:22",
+                "num:22.9",
+                "num:2218",
+                "num:23",
+                "num:23.3",
+                "num:2554",
+                "num:270",
+                "num:3",
+                "num:3.21",
+                "num:3.48",
+                "num:3.49",
+                "num:3.91",
+                "num:3154",
+                "num:317",
+                "num:38",
+                "num:384",
+                "num:4",
+                "num:40.7",
+                "num:42.4",
+                "num:429",
+                "num:447",
+                "num:46.5",
+                "num:47",
+                "num:5",
+                "num:6",
+                "num:612",
+                "num:665",
+                "num:7",
+                "num:74",
+                "num:76",
+                "num:79",
+                "num:8",
+                "num:8.5",
+                "num:80",
+                "num:85",
+                "num:88",
+                "num:88.6",
+                "num:89",
+                "num:9.6",
+                "num:90",
+                "num:93",
+                "num:95",
+                "num:97"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:1993"
+          ]
+        },
+        {
+          "line": 4,
+          "reason": "numeric literals absent from cited evidence: ['num:1989']",
+          "rejected_turn": "HOST2: Another massive contributor was Bret Saberhagen, who was selected in the 19th round of the 1982 draft initially with higher projections at shortstop. Saberhagen quickly proved himself on the mound, winning the 1985 World Series MVP and capturing AL Cy Young Awards in both 1985 and 1989 [S451].",
+          "cited_sources": [
+            {
+              "id": "S451",
+              "title": "Best 5 Draft picks in Royals history",
+              "normalized_numbers": [
+                "date:02-03",
+                "date:08-27",
+                "date:1988-08-27",
+                "literal:1",
+                "literal:10",
+                "literal:18",
+                "literal:19",
+                "literal:25",
+                "literal:3",
+                "literal:313",
+                "literal:383",
+                "literal:521",
+                "num:1",
+                "num:1057",
+                "num:1060",
+                "num:12",
+                "num:13",
+                "num:130",
+                "num:132",
+                "num:1366",
+                "num:137",
+                "num:14",
+                "num:1458",
+                "num:15",
+                "num:166",
+                "num:17",
+                "num:18",
+                "num:185",
+                "num:1968",
+                "num:1971",
+                "num:1973",
+                "num:1974",
+                "num:1978",
+                "num:1980",
+                "num:1981",
+                "num:1982",
+                "num:1984",
+                "num:1985",
+                "num:1987",
+                "num:1990",
+                "num:1991",
+                "num:1992",
+                "num:1999",
+                "num:2",
+                "num:2.16",
+                "num:2.52",
+                "num:2.56",
+                "num:2.7",
+                "num:2.76",
+                "num:2.87",
+                "num:20",
+                "num:2003",
+                "num:2005",
+                "num:201",
+                "num:2024",
+                "num:21",
+                "num:22",
+                "num:22.9",
+                "num:2218",
+                "num:23",
+                "num:23.3",
+                "num:2554",
+                "num:270",
+                "num:3",
+                "num:3.21",
+                "num:3.48",
+                "num:3.49",
+                "num:3.91",
+                "num:3154",
+                "num:317",
+                "num:38",
+                "num:384",
+                "num:4",
+                "num:40.7",
+                "num:42.4",
+                "num:429",
+                "num:447",
+                "num:46.5",
+                "num:47",
+                "num:5",
+                "num:6",
+                "num:612",
+                "num:665",
+                "num:7",
+                "num:74",
+                "num:76",
+                "num:79",
+                "num:8",
+                "num:8.5",
+                "num:80",
+                "num:85",
+                "num:88",
+                "num:88.6",
+                "num:89",
+                "num:9.6",
+                "num:90",
+                "num:93",
+                "num:95",
+                "num:97"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:1989"
+          ]
+        }
+      ],
+      "words": 132,
+      "errors": [
+        "Word count 132; required 150-270"
+      ],
+      "status": "rejected",
+      "seconds": 9.04
+    },
+    {
+      "category": "mlb",
+      "story": "Best 5 Draft picks in Royals history",
+      "model": "gemini-3.1-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2330,
+      "output_tokens": 498,
+      "thinking_tokens": null,
+      "total_tokens": 2828,
+      "rejected_turns": [
+        {
+          "line": 3,
+          "reason": "numeric literals absent from cited evidence: ['literal:1990']",
+          "rejected_turn": "HOST1: The rotation of top picks also features Kevin Appier, the franchise’s all-time strikeout leader with 1,458. Drafted ninth overall in 1987, Appier was a cornerstone of the pitching staff for 13 years. His unconventional delivery helped him post a 3.49 ERA, anchoring the team's rotation throughout the 1990s [S451].",
+          "cited_sources": [
+            {
+              "id": "S451",
+              "title": "Best 5 Draft picks in Royals history",
+              "normalized_numbers": [
+                "date:02-03",
+                "date:08-27",
+                "date:1988-08-27",
+                "literal:1",
+                "literal:10",
+                "literal:18",
+                "literal:19",
+                "literal:25",
+                "literal:3",
+                "literal:313",
+                "literal:383",
+                "literal:521",
+                "num:1",
+                "num:1057",
+                "num:1060",
+                "num:12",
+                "num:13",
+                "num:130",
+                "num:132",
+                "num:1366",
+                "num:137",
+                "num:14",
+                "num:1458",
+                "num:15",
+                "num:166",
+                "num:17",
+                "num:18",
+                "num:185",
+                "num:1968",
+                "num:1971",
+                "num:1973",
+                "num:1974",
+                "num:1978",
+                "num:1980",
+                "num:1981",
+                "num:1982",
+                "num:1984",
+                "num:1985",
+                "num:1987",
+                "num:1990",
+                "num:1991",
+                "num:1992",
+                "num:1999",
+                "num:2",
+                "num:2.16",
+                "num:2.52",
+                "num:2.56",
+                "num:2.7",
+                "num:2.76",
+                "num:2.87",
+                "num:20",
+                "num:2003",
+                "num:2005",
+                "num:201",
+                "num:2024",
+                "num:21",
+                "num:22",
+                "num:22.9",
+                "num:2218",
+                "num:23",
+                "num:23.3",
+                "num:2554",
+                "num:270",
+                "num:3",
+                "num:3.21",
+                "num:3.48",
+                "num:3.49",
+                "num:3.91",
+                "num:3154",
+                "num:317",
+                "num:38",
+                "num:384",
+                "num:4",
+                "num:40.7",
+                "num:42.4",
+                "num:429",
+                "num:447",
+                "num:46.5",
+                "num:47",
+                "num:5",
+                "num:6",
+                "num:612",
+                "num:665",
+                "num:7",
+                "num:74",
+                "num:76",
+                "num:79",
+                "num:8",
+                "num:8.5",
+                "num:80",
+                "num:85",
+                "num:88",
+                "num:88.6",
+                "num:89",
+                "num:9.6",
+                "num:90",
+                "num:93",
+                "num:95",
+                "num:97"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "literal:1990"
+          ]
+        },
+        {
+          "line": 6,
+          "reason": "numeric literals absent from cited evidence: ['num:1988']",
+          "rejected_turn": "HOST2: Finally, Mark Gubicza rounds out the top five. A second-round pick in 1981, he spent 13 seasons with the club, ranking second in franchise history with 2,218 and two-thirds innings pitched. His development into a 20-game winner by 1988 solidified his status as a vital homegrown anchor for the Royals [S451].",
+          "cited_sources": [
+            {
+              "id": "S451",
+              "title": "Best 5 Draft picks in Royals history",
+              "normalized_numbers": [
+                "date:02-03",
+                "date:08-27",
+                "date:1988-08-27",
+                "literal:1",
+                "literal:10",
+                "literal:18",
+                "literal:19",
+                "literal:25",
+                "literal:3",
+                "literal:313",
+                "literal:383",
+                "literal:521",
+                "num:1",
+                "num:1057",
+                "num:1060",
+                "num:12",
+                "num:13",
+                "num:130",
+                "num:132",
+                "num:1366",
+                "num:137",
+                "num:14",
+                "num:1458",
+                "num:15",
+                "num:166",
+                "num:17",
+                "num:18",
+                "num:185",
+                "num:1968",
+                "num:1971",
+                "num:1973",
+                "num:1974",
+                "num:1978",
+                "num:1980",
+                "num:1981",
+                "num:1982",
+                "num:1984",
+                "num:1985",
+                "num:1987",
+                "num:1990",
+                "num:1991",
+                "num:1992",
+                "num:1999",
+                "num:2",
+                "num:2.16",
+                "num:2.52",
+                "num:2.56",
+                "num:2.7",
+                "num:2.76",
+                "num:2.87",
+                "num:20",
+                "num:2003",
+                "num:2005",
+                "num:201",
+                "num:2024",
+                "num:21",
+                "num:22",
+                "num:22.9",
+                "num:2218",
+                "num:23",
+                "num:23.3",
+                "num:2554",
+                "num:270",
+                "num:3",
+                "num:3.21",
+                "num:3.48",
+                "num:3.49",
+                "num:3.91",
+                "num:3154",
+                "num:317",
+                "num:38",
+                "num:384",
+                "num:4",
+                "num:40.7",
+                "num:42.4",
+                "num:429",
+                "num:447",
+                "num:46.5",
+                "num:47",
+                "num:5",
+                "num:6",
+                "num:612",
+                "num:665",
+                "num:7",
+                "num:74",
+                "num:76",
+                "num:79",
+                "num:8",
+                "num:8.5",
+                "num:80",
+                "num:85",
+                "num:88",
+                "num:88.6",
+                "num:89",
+                "num:9.6",
+                "num:90",
+                "num:93",
+                "num:95",
+                "num:97"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:1988"
+          ]
+        }
+      ],
+      "words": 206,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.99
+    },
+    {
+      "category": "mlb",
+      "story": "Batting Around: What was your favorite move before the lockout? Least favorite?",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1451,
+      "output_tokens": 191,
+      "thinking_tokens": null,
+      "total_tokens": 1642,
+      "rejected_turns": [],
+      "words": 124,
+      "errors": [
+        "Word count 124; required 150-270"
+      ],
+      "status": "rejected",
+      "seconds": 8.22
+    },
+    {
+      "category": "mlb",
+      "story": "Batting Around: What was your favorite move before the lockout? Least favorite?",
+      "model": "gemini-3.1-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1656,
+      "output_tokens": 359,
+      "thinking_tokens": null,
+      "total_tokens": 2015,
+      "words": 248,
+      "errors": [],
+      "status": "validated",
+      "seconds": 4.48
+    },
+    {
+      "category": "college",
+      "story": "Ranking the College Football Playoff's most explosive offenses from 1-12",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2130,
+      "output_tokens": 333,
+      "thinking_tokens": null,
+      "total_tokens": 2463,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['literal:3']",
+          "rejected_turn": "HOST2: Miami also generated massive numbers, leading college football with 170 passing plays of 10 or more yards and ranking 3rd nationally by averaging 41.9 points per game [S551]. Meanwhile, Utah produced a top-five offense in program history with 4,096 total yards from Heisman runner-up Devon Dampier [S551].",
+          "cited_sources": [
+            {
+              "id": "S551",
+              "title": "Ranking the College Football Playoff's most explosive offenses from 1-12",
+              "normalized_numbers": [
+                "date:11-07",
+                "literal:10",
+                "num:1",
+                "num:10",
+                "num:1000",
+                "num:12",
+                "num:13",
+                "num:1347",
+                "num:14",
+                "num:15.9",
+                "num:1511",
+                "num:16",
+                "num:17.5",
+                "num:170",
+                "num:1700",
+                "num:19.3",
+                "num:2",
+                "num:20",
+                "num:20.1",
+                "num:22",
+                "num:25",
+                "num:3",
+                "num:30",
+                "num:33",
+                "num:37.8",
+                "num:4",
+                "num:4096",
+                "num:41",
+                "num:41.9",
+                "num:42.2",
+                "num:426",
+                "num:43",
+                "num:47",
+                "num:48",
+                "num:49",
+                "num:5",
+                "num:50",
+                "num:54",
+                "num:569",
+                "num:6",
+                "num:6.8",
+                "num:62",
+                "num:7",
+                "num:7.3",
+                "num:70",
+                "num:700",
+                "num:711",
+                "num:86",
+                "num:86.5",
+                "num:87",
+                "num:88",
+                "num:89",
+                "num:9",
+                "pct:53.2"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "literal:3"
+          ]
+        }
+      ],
+      "words": 155,
+      "errors": [
+        "Word count 155; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 2.77
+    },
+    {
+      "category": "college",
+      "story": "Ranking the College Football Playoff's most explosive offenses from 1-12",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2392,
+      "output_tokens": 472,
+      "thinking_tokens": null,
+      "total_tokens": 2864,
+      "words": 321,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.38
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 8
+    },
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 2
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 2
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 18
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 22,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 15
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "ok",
+      "entries": 28,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 2
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "ok",
+      "entries": 21,
+      "eligible": 15
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 98,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 96,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 19,
+      "eligible": 5
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 52,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 17
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 6
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "ok",
+      "entries": 22,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 44,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 9,
+      "body_words": 5683,
+      "extraction_status": {
+        "extracted": 9,
+        "summary_only": 13
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 6,
+      "body_words": 6895,
+      "extraction_status": {
+        "extracted": 6,
+        "summary_only": 20,
+        "error": 9,
+        "empty_article": 7
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 13,
+      "body_words": 11632,
+      "extraction_status": {
+        "extracted": 13,
+        "summary_only": 22,
+        "empty_article": 9
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 11,
+      "body_words": 12623,
+      "extraction_status": {
+        "extracted": 11,
+        "summary_only": 22,
+        "empty_article": 11
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 7,
+      "body_words": 6322,
+      "extraction_status": {
+        "extracted": 7,
+        "empty_article": 15,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "source_count": 1,
+      "article_words": 790,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+      "source_count": 1,
+      "article_words": 1671,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "source_count": 1,
+      "article_words": 750,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
+      "source_count": 1,
+      "article_words": 881,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "House overrides Trump's veto of bill to release more Epstein files",
+      "source_count": 2,
+      "article_words": 2596,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+      "source_count": 2,
+      "article_words": 1232,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
+      "source_count": 1,
+      "article_words": 2666,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs",
+      "source_count": 1,
+      "article_words": 1660,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Why there's growing belief that Shedeur Sanders can 'absolutely' be the Browns' answer at QB",
+      "source_count": 1,
+      "article_words": 950,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Best 5 Draft picks in Royals history",
+      "source_count": 1,
+      "article_words": 1066,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Batting Around: What was your favorite move before the lockout? Least favorite?",
+      "source_count": 1,
+      "article_words": 707,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "Ranking the College Football Playoff's most explosive offenses from 1-12",
+      "source_count": 1,
+      "article_words": 1221,
+      "status": "ready"
+    }
+  ],
+  "draft_validated": true,
+  "weather": {
+    "status": "available",
+    "source": "Open-Meteo",
+    "failures": []
+  },
+  "length_recovery": [],
+  "spoken_words": 3552,
+  "story_count": 12,
+  "target_words": [
+    3100,
+    3500
+  ],
+  "target_center": 3200,
+  "target_met": false,
+  "script_sha256": "850885b8b96afefad960ca2f81a70ac21152f6a072f68f55f810bfb21db2c349",
+  "draft_seconds": 309.69,
+  "audio_seconds": 1598.05,
+  "audio_bytes": 25570220,
+  "audio_sha256": "0e895c2cf31d61a87243f0dfe462de3fa05354978bc73fdbfed721517f69d50d",
+  "render_seconds": 591.37,
+  "audio_validated": true
+}
