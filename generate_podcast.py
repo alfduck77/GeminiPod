@@ -33,6 +33,32 @@ def fetch_yorkville_weather() -> str:
     return weather_sentences(data)
 
 
+def fetch_nws_weather() -> str:
+    """Use NWS forecast periods, never presenting forecast values as observations."""
+    import requests
+    headers = {
+        "User-Agent": "GeminiPod/1.0 (+https://github.com/alfduck77/GeminiPod)",
+        "Accept": "application/geo+json",
+    }
+    point = requests.get("https://api.weather.gov/points/41.6411,-88.4473",
+                         headers=headers, timeout=15)
+    point.raise_for_status()
+    forecast_url = point.json()["properties"]["forecast"]
+    forecast = requests.get(forecast_url, headers=headers, timeout=15)
+    forecast.raise_for_status()
+    periods = forecast.json()["properties"]["periods"][:3]
+    if not periods:
+        raise ValueError("NWS returned no forecast periods")
+    lines = []
+    for period in periods:
+        name = period["name"].strip()
+        detail = " ".join(period["detailedForecast"].split())
+        if not name or not detail:
+            raise ValueError("NWS returned an incomplete forecast period")
+        lines.append(f"{name}: {detail}")
+    return "The National Weather Service forecast for Yorkville, Illinois: " + "\n".join(lines)
+
+
 def weather_sentences(data):
     cur=data['current']
     daily=data['daily']
