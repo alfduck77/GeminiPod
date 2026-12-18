@@ -1,0 +1,569 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-18T16:25:48+00:00",
+      "age_hours": 0.58,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "a917f0ed9f54dce8a48740795dcd59119f1b6ff97a45ed7e324d38039dd04a67"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+      "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+      "publisher": "www.cnbc.com",
+      "published": "2026-12-18T15:57:44+00:00",
+      "age_hours": 1.04,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "9bab039a9f7b0df1e0d04b583a4e07dc1e128ade1614ddce19e66047fd9764fd"
+    },
+    {
+      "id": "S101",
+      "category": "business",
+      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+      "publisher": "www.npr.org",
+      "published": "2026-12-18T15:52:14+00:00",
+      "age_hours": 1.13,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "6785a6caf36a08428137f5a666f62bcd99178cf5757db6700ae329b645121f60"
+    },
+    {
+      "id": "S151",
+      "category": "business",
+      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "publisher": "www.cnbc.com",
+      "published": "2026-12-18T15:21:21+00:00",
+      "age_hours": 1.65,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "06fdb93ef1beb9591d3caad5782e7f3fbb583a47ce6206c7e4d746399af7af05"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+      "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+      "publisher": "www.npr.org",
+      "published": "2026-12-18T12:24:39+00:00",
+      "age_hours": 4.59,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.bbc.co.uk"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "ae0351800ff55fd5e5fbf644fbc8ea150d735dd1d84d789bc1cea9b33bacbdf0"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+      "publisher": "www.npr.org",
+      "published": "2026-12-17T19:04:18+00:00",
+      "age_hours": 21.93,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "BBC"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "b5fd049f8e8c195ccb4ddc06c446475218be5e3dbab43549c81d7e808787f40e"
+    },
+    {
+      "id": "S301",
+      "category": "politics",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-18T16:43:38+00:00",
+      "age_hours": 0.28,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "575a3e7d57bed067c6ec495fa0c0074a0998ecf130e544fa22a074496198326d"
+    },
+    {
+      "id": "S351",
+      "category": "nfl",
+      "title": "Kansas City Chiefs Reveal Santa Claus's Biggest Holiday Secret in New Musical Holiday Campaign, \"Santa Confessions'",
+      "url": "https://www.chiefs.com/news/kansas-city-chiefs-reveal-santa-claus-s-biggest-holiday-secret-in-new-musical-holiday-campaign-santa-confessions",
+      "publisher": "News",
+      "published": "2026-12-17T21:00:00+00:00",
+      "age_hours": 20.01,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "Kansas City Chiefs"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "43b0c23b7d66e9469cd98cd37e95cd550cbbda57471ef60572fd7efd3ddb08d1"
+    },
+    {
+      "id": "S401",
+      "category": "nfl",
+      "title": "Chiefs Announce 2026 Inspire Change Changemaker Celebrating Local Community Impact",
+      "url": "https://www.chiefs.com/news/chiefs-announce-2026-inspire-change-changemaker-celebrating-local-community-impact",
+      "publisher": "News",
+      "published": "2026-12-17T18:45:03+00:00",
+      "age_hours": 22.25,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "Kansas City Chiefs"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "9ffd40670cbc21ae402d018d0228c10901671ff1fe5f0eaebe9f085d1d8a7a15"
+    },
+    {
+      "id": "S451",
+      "category": "mlb",
+      "title": "Opening Night at Royals Stadium and its lasting legacy",
+      "url": "https://www.mlb.com/royals/news/kauffman-stadium-s-first-game-in-1973",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-18T14:52:13+00:00",
+      "age_hours": 2.13,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "MLB.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "b7c260823fc100d3329da57e869d8f5c5aaad2ba195ae794c3e6768f0f4b4a25"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "Best 5 Draft picks in Royals history",
+      "url": "https://www.mlb.com/royals/news/royals-best-homegrown-draft-picks",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-17T17:32:00+00:00",
+      "age_hours": 23.47,
+      "previously_covered": true,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "b6ba56dc2f74c201b6239ccfeddc10e230a766cce6a28e784384617e08a261aa"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "College Football Playoff picks: Predictions against the spread, odds, betting lines for first round games",
+      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-predictions-spread-odds-betting-lines-first-round-2026",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-18T15:17:42+00:00",
+      "age_hours": 1.71,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "d395ce9d5b1301917b8ab6b250fa0a809ea1c57be6cdb49f7746f5314db6a221"
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 3
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 3
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 18
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 49,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 49,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 14
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 3
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 82,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 5
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 47,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 18
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 31,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 8
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 5,
+      "body_words": 4272,
+      "extraction_status": {
+        "extracted": 5,
+        "error": 1,
+        "summary_only": 16
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 8,
+      "body_words": 6815,
+      "extraction_status": {
+        "extracted": 9,
+        "summary_only": 20,
+        "empty_article": 3,
+        "error": 10
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 21,
+      "body_words": 20452,
+      "extraction_status": {
+        "extracted": 21,
+        "summary_only": 22,
+        "empty_article": 1
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 27366,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 15752,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "We have never seen this many cyber-attacks. This is why they're happening",
+      "source_count": 1,
+      "article_words": 1102,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+      "source_count": 1,
+      "article_words": 516,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+      "source_count": 1,
+      "article_words": 832,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "source_count": 1,
+      "article_words": 1581,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+      "source_count": 1,
+      "article_words": 858,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+      "source_count": 1,
+      "article_words": 962,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "source_count": 1,
+      "article_words": 1074,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Kansas City Chiefs Reveal Santa Claus's Biggest Holiday Secret in New Musical Holiday Campaign, \"Santa Confessions'",
+      "source_count": 1,
+      "article_words": 519,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Chiefs Announce 2026 Inspire Change Changemaker Celebrating Local Community Impact",
+      "source_count": 1,
+      "article_words": 368,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Opening Night at Royals Stadium and its lasting legacy",
+      "source_count": 1,
+      "article_words": 758,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Best 5 Draft picks in Royals history",
+      "source_count": 1,
+      "article_words": 1066,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "College Football Playoff picks: Predictions against the spread, odds, betting lines for first round games",
+      "source_count": 1,
+      "article_words": 868,
+      "status": "ready"
+    }
+  ]
+}

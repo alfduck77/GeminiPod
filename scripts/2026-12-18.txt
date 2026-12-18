@@ -1,0 +1,124 @@
+HOST1: Welcome to the Gemini Daily Briefing for Friday, December 18, 2026. Let's start with the local weather. In Yorkville, Illinois, it is currently 33 degrees Fahrenheit and it feels like 25 degrees Fahrenheit. Current conditions: overcast. Winds are blowing at 8 miles per hour.
+
+HOST2: Today, expect overcast, with a high of 34 degrees Fahrenheit and a low of 27 degrees Fahrenheit. The chance of precipitation is 0 percent, with winds up to 8 miles per hour. Tomorrow, expect overcast, with a high of 42 degrees Fahrenheit and a low of 27 degrees Fahrenheit. The chance of precipitation is 6 percent, with winds up to 16 miles per hour.
+
+HOST2: Now let's look at the latest developments in business and the financial markets.
+
+HOST1: We are currently witnessing an unprecedented global surge in cyber-attacks, impacting everything from government services like the UK’s Department for Work and Pensions to major travel and financial firms. The Information Commission's Office reported 3,270 incidents by September 2026, putting the year on track to surpass the 2023 record high.
+
+HOST2: Experts are describing this as a unique moment in digital security. Patrick Gray, a veteran reporter with 25 years of experience, noted he has never seen a period where the sheer volume of attacks made it impossible to keep up. This escalation is fundamentally changing how organizations must approach their own cyber resilience.
+
+HOST1: A primary driver is the emergence of Agentic Offensive Frameworks, specifically a tool called Artex. Released in July 2026, it was intended for security research but was quickly adopted by criminals. While the original developer has since restricted access, copycat versions remain freely available, allowing low-skilled users to launch automated, persistent attacks.
+
+HOST2: The potency of these frameworks lies in speed rather than sophisticated hacking techniques. Horizon3 CEO Snehal Antani notes that tasks previously requiring weeks of manual labor now occur in hours. One analyzed chat log revealed a single criminal using just 166 instructions to direct AI agents in performing over 120,000 separate actions.
+
+HOST1: While not every recent breach is directly tied to these specific AI frameworks, the technology is accelerating the discovery of vulnerabilities in widely used software. Xbow founder Oege de Moor warns that we have entered a "chaos phase" where organizations simply cannot patch their systems as quickly as these automated tools can find weaknesses.
+
+HOST2: Looking ahead, the National Cyber Security Centre anticipates a "bumpy ride," though they remain optimistic that defensive AI will eventually catch up. For now, the public faces a heightened risk of fraud from the resulting tsunami of stolen data, while experts urge organizations to prioritize basic, rigorous security hygiene.
+
+HOST1: Darden Restaurants announced an exclusive delivery partnership with Uber alongside strong fiscal second-quarter financial results for the period ended November 29. Darden's net sales climbed 6% to $3.29 billion, while overall same-store sales increased 3% on a fiscal calendar basis. Quarterly net income reached $250.5 million, or $2.21 per share.
+
+HOST2: Olive Garden was a major driver of that quarterly beat, delivering 3.7% same-store sales growth against Wall Street projections of 2.7%. Executives credited the chain's traffic surge to the return of its popular Never Ending Pasta Bowl promotion. Chief Executive Rick Cardenas also highlighted a slight sales uptick from younger diners and lower-income consumers.
+
+HOST1: Beyond Olive Garden, Darden saw mixed results across its other restaurant segments. The fine-dining group, featuring Ruth's Chris and The Capital Grille, posted 2.2% same-store growth, beating 1.6% estimates after a record Thanksgiving holiday. However, LongHorn Steakhouse lagged with 1.9% growth versus expected 4.1%, while other brands like Yard House grew 3.1%.
+
+HOST2: The move into delivery marks a major shift for Darden, coming years after industry rivals embraced third-party platforms. Olive Garden will roll out on Uber Eats in early 2027 following an initial test with Uber Direct in late 2024. Customers can order via Uber Eats, Olive Garden's app, or website, and receive unique ride offers.
+
+HOST1: Why did Darden wait so long? CEO Rick Cardenas emphasized that Darden prioritized finding a partner that respects its full-service restaurant model. Darden notes delivery customers tend to skew younger and wealthier, offering an opportunity to expand its customer base and introduce new diners to dishes like Olive Garden's fettuccine alfredo.
+
+HOST2: Looking ahead, Darden updated its financial guidance for fiscal 2027. The company narrowed its expected net earnings per share from continuing operations to a range of $11.20 to $11.35, compared to its previous range of $11.10 to $11.35. It also set its revenue forecast at $13.75 billion, the top end of its prior target.
+
+HOST1: Both chambers of Congress have voted to pass the 2026 farm bill, sending the legislation to President Trump’s desk. A key business provision in the bill makes the year-round sale of E15 gasoline legal nationwide. E15 contains up to 15% ethanol derived from corn, and Consumer Reports notes most vehicles made since 2001 can run on it. 
+
+HOST2: This marks a permanent change to long-standing environmental regulations. E15 was historically prohibited during warmer summer months because higher volatility leads to health-damaging ozone and smog. But after the 2022 fuel price spike, federal regulators issued temporary summer waivers for four consecutive years. The new bill makes that year-round access permanent. 
+
+HOST1: Industry group Renewable Fuels Association reports E15 is about 10% cheaper on average than traditional 10% ethanol blends. However, analysts note drivers may see little actual relief. Only 5,500 of the nation’s 148,000 gas stations currently sell E15, mostly concentrated in the Midwest, because the fuel requires dedicated, labeled pumps. 
+
+HOST2: There is also an efficiency trade-off to consider. Because ethanol contains less energy than pure gasoline, using E15 causes a slight drop in fuel economy, which can offset its price advantage. Furthermore, since temporary summer waivers were already in effect for the last four years, codifying the policy won't cause a sudden drop in existing prices. 
+
+HOST1: The policy shift has drawn sharp reactions from contrasting interest groups. Agriculture advocates like the American Farm Bureau strongly support the change, as corn is the primary feedstock for ethanol, meaning increased demand directly boosts crop prices and farm profits. Meanwhile, the oil industry opposes E15 expansion because higher ethanol percentages displace traditional gasoline demand. 
+
+HOST2: Environmental groups also oppose widespread E15 adoption. Major green organizations cite research indicating that crop-based biofuels can produce higher emissions than fossil fuels. They also point to environmental harms from corn farming, including heavy water pollution, strain on local water supplies, and the conversion of millions of acres of wildlife habitat into cropland.
+
+HOST1: Major U.S. carriers are aggressively reconfiguring their aircraft, shrinking coach cabins to prioritize premium seating. United Airlines, for example, reduced its coach footprint from roughly 76.5% in 2022 to about 74% this year. Executives argue this shift is essential for achieving the steady, long-term profitability that has historically eluded the industry.
+
+HOST2: This strategy marks a departure from the industry’s decades-long focus on commoditization and packing planes to maximize volume. The pivot gained momentum as airlines realized travelers are increasingly willing to pay double or more for comfort. Today, 30% of American Airlines' seats now account for 50% of its total revenue.
+
+HOST1: The data supports this trend, with Delta reporting that premium tickets accounted for 44% of its passenger revenue in the first nine months of this year, up from 37% in 2022. Airlines are also investing heavily in infrastructure, such as massive new airport lounges, to cater to this high-spending demographic.
+
+HOST2: This shift is largely fueled by rising household net worth, which reached $154.1 trillion by the end of the third quarter, up from $116.8 trillion in 2022. Airlines are betting that this wealth, particularly among older households, ensures a sustained demand for luxury travel experiences that mirror the evolution seen in the hotel industry.
+
+HOST1: However, the industry faces significant headwinds. Through early December, U.S. airports saw 7.4 million fewer passengers compared to the same period in 2025, marking the first annual decline since the pandemic. Furthermore, the International Air Transport Association projects global airline net profits will drop to $13.9 billion in 2027 from $21.6 billion this year.
+
+HOST2: Analysts remain cautious about whether this premium-heavy model can withstand a potential deflation in asset prices. While executives maintain that premium travel is a permanent evolution of consumer behavior, critics warn that the industry has a history of expanding capacity just as economic conditions begin to shift, leaving the long-term sustainability of this bet uncertain.
+
+HOST2: Let's turn to the latest developments in United States politics.
+
+HOST1: In a rare legislative rebuke of President Donald Trump, the Republican-led House and Senate voted overwhelmingly yesterday to override his veto of the Epstein Files Transparency Act II. Co-sponsored by Senator Jeff Merkley, Representative Teresa Leger Fernandez, and Representative Thomas Massie, this law compels the Justice Department to release more files on late sex offender Jeffrey Epstein. 
+
+HOST2: This new measure strengthens the original Epstein transparency law by allowing survivors of Epstein's crimes to sue the Department of Justice if it fails to comply. However, Attorney General Todd Blanche told reporters that even with the congressional override, the administration intends to litigate the new transparency law in court. 
+
+HOST1: Turning to another federal court case, Luigi Mangione is scheduled to be sentenced today in federal court. Mangione admitted to stalking and killing UnitedHealthcare CEO Brian Thompson in 2024. Ahead of this sentencing hearing, the court received extensive written testimony detailing the profound impact of Thompson's death on his loved ones. 
+
+HOST2: Brian Thompson's family and friends submitted dozens of letters to Judge Margaret Garnett, expressing their deep sorrow, loss, and personal suffering resulting from the crime. These submissions detail the emotional toll on those close to the CEO as the court considers the appropriate length of Mangione's prison term. 
+
+HOST1: The sentencing phase sets up contrasting requests for Judge Garnett to weigh before delivering a final ruling. Thompson's family is actively seeking a life sentence for Mangione's actions. Meanwhile, Mangione's defense team is pushing for a lighter punishment, asking the judge to hand down a sentence of no more than 25 years.
+
+HOST1: Congress has officially overridden President Trump’s veto of the Epstein Files Transparency Act II. The House voted 415 to 5, and the Senate followed with a 98 to 1 vote. This decisive action easily cleared the two-thirds majority required to enact the legislation into law despite the president’s late-night attempt to block it. 
+HOST2: This bill aims to compel the Justice Department to release more documents regarding the late sex offender. It builds on a previous transparency law by creating a legal pathway for survivors, state attorneys, and lawmakers to sue the DOJ for withholding records. It also introduces penalties for officials who knowingly conceal files related to the case. 
+HOST1: The president had argued the bill was unconstitutional, claiming it would harm survivors by compromising privacy and expose federal officials to liability for routine work. He warned that the DOJ had already released all permissible documents. Attorney General Todd Blanche echoed these concerns, stating the administration intends to challenge parts of the new statute in court. 
+HOST2: Supporters, including Republican Representative Thomas Massie and Democratic Senator Jeff Merkley, framed the override as a necessary step toward justice for victims who have waited decades for answers. Representative Teresa Leger Fernández noted that the law specifically grants state and local prosecutors access to unredacted records, which could assist ongoing investigations like the one in New Mexico.
+
+HOST1: Congress has delivered a rare and decisive rebuke to the president, overriding his veto of the Epstein Files Transparency Act II. The House voted 415 to five to overturn the decision, while the Senate followed suit with a 98 to one vote, with only Alabama Republican Tommy Tuberville dissenting against the override.
+
+HOST2: The president had vetoed the bill just 20 minutes before a midnight deadline, arguing that it jeopardized victims' privacy and exposed officials to potential legal attacks. He maintained that his administration had already released millions of pages of documents and insisted that he has nothing to hide regarding the late sex offender.
+
+HOST1: This legislation is significant because it empowers victims, members of Congress, and individual states to sue the Department of Justice over documents they believe have been unlawfully withheld or redacted. It follows a 2025 law that mandated the initial release of millions of files, though many materials remained hidden from the public.
+
+HOST2: The political implications are notable, as the override suggests a disconnect between the president and his own party. Many Republicans viewed the vote as a necessary step to address voter frustration following last month’s midterm elections, with some lawmakers describing a failure to override as potential political malpractice.
+
+HOST1: Looking ahead, the legal landscape is already shifting. Attorney General Todd Blanche has signaled that the Justice Department may mount legal challenges to block parts of the new law. Meanwhile, survivors have filed lawsuits demanding further disclosures, and Representative Robert Garcia is pushing for a searchable file release by 24 December.
+
+HOST2: Now let's move to the National Football League and the latest football news.
+
+HOST1: The Kansas City Chiefs have launched a unique holiday campaign titled "Santa Confessions," a two-act comedic musical film. The story centers on a playful premise: Santa Claus, a self-proclaimed die-hard Chiefs fan, grew tired of working every Christmas Day and missing his favorite team’s games, so he personally intervened to reschedule their matchup.
+
+HOST2: Because the Chiefs played on Christmas for the past three seasons but lacked a Dec. 25 game this year, the narrative explains that Santa moved their game to Monday, Dec. 21. On that night, Kansas City will host the New England Patriots on Monday Night Football, allowing Santa to watch the game without being on the clock.
+
+HOST1: The two-minute film features two kid detectives interrogating Santa in a homemade "Christmas Investigation Bureau" using a polygraph test. When pressed on whether he plays favorites, Santa confesses his love for the Chiefs and reveals a reversible red suit with a bold Chiefs-gold lining, transitioning into a Rat Pack-inspired big-band musical number.
+
+HOST2: To achieve an authentic sound, the team recorded the original track in Budapest with the 63-piece Budapest Art Orchestra. Lauren Denowitz, Vice President of Brand Marketing and Football Development, stated that after previous holiday projects like a Hallmark movie and Elf on the Shelf, staging a full-scale musical felt like the natural next step.
+
+HOST1: Directed by Pete Marquis with creative agency fable.works, the film is currently streaming on Chiefs.com, YouTube, and Spotify. Beyond the digital release, the campaign will extend to the stadium experience, with an Arrowvision premiere scheduled during the Patriots matchup at Arrowhead Stadium, further integrating the team's "Kingdom Heard Round the World" identity into the holiday season.
+
+HOST1: The Kansas City Chiefs officially named Dr. Jennifer Collier as their 2026 Inspire Change Changemaker this past Thursday, December 17. This annual recognition is designed to spotlight local leaders who are actively working to break down systemic barriers, expand educational opportunities, and foster meaningful, lasting change within their specific communities.
+HOST2: Collier’s selection stems from her extensive work advancing educational equity and literacy across Kansas City Public Schools. As a 27-year veteran of the district, she transitioned from a classroom teacher to her current role as superintendent, where she now champions early reading proficiency and critical cross-sector partnerships to support student success.
+HOST1: It is clear the franchise views this as a significant milestone for their community outreach. The Chiefs plan to formally honor Dr. Collier during their designated Inspire Change game on Monday, December 21. As part of this recognition, the NFL Foundation will provide a $10,000 grant to a nonprofit organization of her choosing.
+HOST2: Chiefs Vice President of Community Impact and Civic Affairs, Anne Scharf, noted that Collier’s career-long dedication to building foundations for students perfectly aligns with the goals of this initiative. By highlighting local figures, the team aims to amplify the impact of those working directly to improve outcomes for young people regardless of their background.
+
+HOST2: Turning to Major League Baseball, let's look at the latest developments.
+
+HOST1: Before securing their iconic home, the Kansas City Royals spent their first four seasons at Municipal Stadium. To provide a dedicated venue for the expansion franchise, construction on what was then called Royals Stadium began on July 11, 1968, culminating in a grand opening on April 10, 1973.
+HOST2: That chilly 39-degree night introduced fans to a facility that redefined stadium standards. It featured the 12-story Crown Vision videoboard and a massive 300-foot water fountain system, the largest privately funded one in the world. Additionally, it debuted as the first American League ballpark with a fully synthetic playing surface.
+HOST1: The inaugural game was a resounding success for the home team. Future Hall of Famer Paul Splittorff threw the first pitch, retiring Dave Nelson on a groundout. John Mayberry drove in the first run and later hit the stadium's first home run, leading the Royals to a dominant 12-1 victory over the Texas Rangers.
+HOST1: The stadium's impact is clear, having hosted over 2,000 Royals wins since its inception. While the team now looks toward future stadium plans near downtown, the current venue’s ability to evolve while maintaining its signature features—like the fountains and Crown Vision—solidifies its status as one of Major League Baseball's most iconic ballparks.
+
+HOST1: The Royals have long prioritized homegrown talent to build their championship rosters. A recent analysis highlights the top five draft picks in franchise history, focusing exclusively on players selected in the First-Year Player Draft who delivered significant value specifically for Kansas City. George Brett leads the list, having spent his entire 21-year career there. 
+
+HOST2: It’s incredible that Brett, a Hall of Famer, was a second-round pick in 1971. He accumulated 88.6 bWAR, nearly double any other player in team history. The list also features pitching stalwarts like Kevin Appier, the club’s all-time strikeout leader, and Bret Saberhagen, who won two Cy Young Awards and a World Series MVP. 
+
+HOST1: Saberhagen’s story is unique because he was drafted in the 19th round in 1982 with higher projections as a shortstop. His transition to a dominant pitcher happened quickly after a standout performance in a state championship game. It’s a testament to the organization's scouting and development success during that era. 
+
+HOST2: Rounding out the top five are Willie Wilson and Mark Gubicza. Wilson holds the franchise record with 612 stolen bases and remains one of only three Royals to record an 8.0 bWAR season. Gubicza, a second-round pick in 1981, anchored the pitching staff for over a decade, ranking second in club history for innings pitched. 
+
+HOST1: These selections illustrate how the draft has shaped the franchise's identity. While players like Mike Sweeney and Paul Splittorff also provided immense value, the top five represent the highest tier of homegrown impact. This historical context underscores why the organization continues to emphasize internal development as a primary path to sustained success.
+
+HOST2: Finally, let's turn our attention to college football.
+
+HOST1: The College Football Playoff first round is finally here, but the buildup has been defined by legal battles and social media chaos rather than just the games. The most significant storyline involves Texas Tech quarterback Thomas Castellanos, whose eligibility remains in question following a court ruling in Kentucky earlier this week. 
+HOST2: It is a massive distraction. Texas Tech booster Cody Campbell has vowed Castellanos will play against Miami on Saturday, even if the NCAA maintains he is ineligible. Analysts suggest that if he cannot suit up, the Red Raiders face a steep challenge against a high-powered Hurricanes offense led by Darian Mensah and Malachi Toney. 
+HOST1: Beyond the legal drama, the betting markets are reacting to the matchups. Friday night’s game between Indiana and BYU has seen the line shift significantly. Indiana opened as a slight favorite, but the market has flipped, making BYU a 1.5-point favorite. Experts are eyeing the under at 43.5, citing cold weather and strong defenses. 
+HOST1: Meanwhile, Texas enters its game against Boise State as a massive 18.5-point favorite. While the Longhorns are expected to dominate, some analysts are looking at the over of 51.5, anticipating that Texas will hit big plays while Boise State manages to move the ball enough to keep the total score high. 
+HOST2: These games represent the culmination of a season marked by committee controversies and intense fan debate. As we look toward the semifinals, the focus remains on whether these teams can overcome the off-field turmoil. We will see if the NCAA or Texas Tech blinks first regarding the quarterback eligibility status before kickoff.
+
+HOST2: That's our Gemini Daily Briefing. Thanks for listening.
