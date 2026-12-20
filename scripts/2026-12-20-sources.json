@@ -1,0 +1,579 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+      "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+      "publisher": "www.cnbc.com",
+      "published": "2026-12-20T13:07:07+00:00",
+      "age_hours": 3.9,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "5ccb583fe46b0b4e96fc510cf8561dd5376692fdd53e1524b8bacadbd1c79598"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "What to know about Trump Accounts — and its $1,000 gift",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+      "publisher": "www.npr.org",
+      "published": "2026-12-20T10:00:00+00:00",
+      "age_hours": 7.02,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "42b88ccde657c523b6d4006ae57bb29f6ca745a4ad25d03d40fa295b88aad08b"
+    },
+    {
+      "id": "S101",
+      "category": "business",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-20T00:40:33+00:00",
+      "age_hours": 16.34,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "452a68b6bc92cab09e82ef96204b57903c5419b4faff465522033ed36e3f6330"
+    },
+    {
+      "id": "S151",
+      "category": "business",
+      "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+      "publisher": "www.npr.org",
+      "published": "2026-12-20T00:38:41+00:00",
+      "age_hours": 16.37,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "9cdc0ff7554e372a57519662edfd51eeeecb03cd31dc95c5af77dd7027ef8e2c"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "Rubio says Somalis without permanent residence can be deported",
+      "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-20T16:48:38+00:00",
+      "age_hours": 0.21,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "595bef654dd21caac82e8482f81ccd606a1ce5b19ca6b80db73aa73417ccbb17"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "4 million Americans have no vote in Congress. Who represents them?",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+      "publisher": "www.npr.org",
+      "published": "2026-12-20T10:00:00+00:00",
+      "age_hours": 7.02,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "NPR"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "bf15c2be8b3421a3ba7a847eb109d1dad000fcd9aaf1b378dd6157cf1cfa2268"
+    },
+    {
+      "id": "S301",
+      "category": "politics",
+      "title": "Republicans divided on Vance at Turning Point USA's AmericaFest",
+      "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-19T22:19:15+00:00",
+      "age_hours": 18.7,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "f50f2000dd310c92f4e9a52305ba01a750e926c6e666b00ed5f88d7d3a547920"
+    },
+    {
+      "id": "S351",
+      "category": "nfl",
+      "title": "Five Things to Watch on Monday | Patriots vs. Chiefs",
+      "url": "https://www.chiefs.com/news/five-things-to-watch-on-monday-patriots-vs-chiefs",
+      "publisher": "News",
+      "published": "2026-12-19T22:15:40+00:00",
+      "age_hours": 18.76,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "Kansas City Chiefs"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "dd07005a5b47245c6f8aad3f31d5c524d42ee25763c55cef9e9d5a9e6a801617"
+    },
+    {
+      "id": "S401",
+      "category": "nfl",
+      "title": "Use FanDuel promo code to get $150 bonus bets for NFL Week 15, Browns-Giants, Packers-Dolphins, Lions-Vikings",
+      "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-nfl-week-15-browns-giants-packers-dolphins-lions-vikings",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-20T16:54:12+00:00",
+      "age_hours": 0.12,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "b18c31f0a627292f1779bb30b7175fc17166f47b3f75f2e060d0bf9e4dc94ca8"
+    },
+    {
+      "id": "S451",
+      "category": "mlb",
+      "title": "The best moments of Hall candidate Wright's career",
+      "url": "https://www.mlb.com/news/david-wright-top-moments",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-20T04:17:00+00:00",
+      "age_hours": 12.74,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "5d579491eb21b431ae10b1cc3bbf8c5f38b535c932e0bf2567f047993d3541d7"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "This is the story of Wrigley Field ... in California?",
+      "url": "https://www.mlb.com/news/history-of-wrigley-field-in-los-angeles",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-20T04:16:00+00:00",
+      "age_hours": 12.75,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "268ae989ce3233e8e2337dfd5f2423dc52bd483760a8af50123cd51dadd3ec81"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "College Football Playoff quarterfinals odds: Notre Dame, Georgia open as big favorites in CFP second round",
+      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-odds-2026-quarterfinals-bowl-games",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-20T16:02:13+00:00",
+      "age_hours": 0.98,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "6ecb300f17b0d985e9041f3d1925a937d43729692a4709253a101453c06f2063"
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 1
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 2
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 9
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 49,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 49,
+      "eligible": 14
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 18
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 5
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 11
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 27,
+      "eligible": 19
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 28,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "ok",
+      "entries": 16,
+      "eligible": 14
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 7
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 37,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 21,
+      "eligible": 3
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 19
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 5
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "ok",
+      "entries": 18,
+      "eligible": 18
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 7,
+      "body_words": 7844,
+      "extraction_status": {
+        "extracted": 8,
+        "summary_only": 12,
+        "error": 2
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 8,
+      "body_words": 6554,
+      "extraction_status": {
+        "extracted": 8,
+        "empty_article": 5,
+        "error": 9,
+        "summary_only": 20
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 41,
+      "full_article_candidates": 8,
+      "body_words": 6075,
+      "extraction_status": {
+        "extracted": 8,
+        "summary_only": 19,
+        "empty_article": 14
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 12,
+      "body_words": 12899,
+      "extraction_status": {
+        "extracted": 12,
+        "summary_only": 20,
+        "empty_article": 10
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 8,
+      "body_words": 7261,
+      "extraction_status": {
+        "extracted": 8,
+        "empty_article": 14,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Can the government, and billions of dollars, make flying safer and more efficient?",
+      "source_count": 1,
+      "article_words": 934,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "What to know about Trump Accounts — and its $1,000 gift",
+      "source_count": 1,
+      "article_words": 1472,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "I asked an AI bot to make my phone calls. Here's what happened",
+      "source_count": 1,
+      "article_words": 1141,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+      "source_count": 1,
+      "article_words": 611,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Rubio says Somalis without permanent residence can be deported",
+      "source_count": 1,
+      "article_words": 720,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "4 million Americans have no vote in Congress. Who represents them?",
+      "source_count": 1,
+      "article_words": 1624,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Republicans divided on Vance at Turning Point USA's AmericaFest",
+      "source_count": 1,
+      "article_words": 1389,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Five Things to Watch on Monday | Patriots vs. Chiefs",
+      "source_count": 1,
+      "article_words": 909,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "How to Watch and Listen | Week 15: Patriots vs. Chiefs",
+      "source_count": 1,
+      "article_words": 169,
+      "status": "insufficient"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Use FanDuel promo code to get $150 bonus bets for NFL Week 15, Browns-Giants, Packers-Dolphins, Lions-Vikings",
+      "source_count": 1,
+      "article_words": 662,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "The best moments of Hall candidate Wright's career",
+      "source_count": 1,
+      "article_words": 937,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "This is the story of Wrigley Field ... in California?",
+      "source_count": 1,
+      "article_words": 708,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "College Football Playoff quarterfinals odds: Notre Dame, Georgia open as big favorites in CFP second round",
+      "source_count": 1,
+      "article_words": 715,
+      "status": "ready"
+    }
+  ]
+}
