@@ -1,0 +1,519 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-21T15:54:41+00:00",
+      "age_hours": 1.1,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "0b463ecc990c6f715e2f6678862eb1bf3032d82834c116b96b816ba3c7452254"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-21T14:53:39+00:00",
+      "age_hours": 2.12,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "ec830071644599457227935fdeb6c66fd334929f6537ed1559b44dd536fa8a37"
+    },
+    {
+      "id": "S101",
+      "category": "business",
+      "title": "Millions face holiday travel chaos as snow storms, hail and tornadoes sweep through the U.S.",
+      "url": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-chaos-powerful-snow-storms-hail-tornadoes-rcna615751",
+      "publisher": "www.nbcnews.com",
+      "published": "2026-12-21T11:40:06+00:00",
+      "age_hours": 5.34,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "8058204b45e8fc2f9feb3139427773a25f31b724e935dd43e15c6ba5fe14e7a3"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "Four Seasons frontman Frankie Valli dies aged 92",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-21T13:26:08+00:00",
+      "age_hours": 4.57,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "7975f0d91ed20ab7af42d25e0d7501c0d176a9680b45e7ead51aacabe78950a0"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-21T16:45:04+00:00",
+      "age_hours": 0.26,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "48853934b41966f3c7f67077394ab63623989a194d4a01c7d76a119225e5d919"
+    },
+    {
+      "id": "S301",
+      "category": "politics",
+      "title": "Diplomats sounded alarms before firm added to chip smuggling blacklist",
+      "url": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-21T16:14:20+00:00",
+      "age_hours": 0.77,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "104341a83f103c5b12f10e3c399f564a58683bd804b683f0fa140b7622b4acf6"
+    },
+    {
+      "id": "S351",
+      "category": "nfl",
+      "title": "Chiefs-Patriots: Can Mahomes, Walker III bounce back against frisky, injured Patriots team?",
+      "url": "https://www.cbssports.com/nfl/news/chiefs-patriots-preview-prediction-how-to-watch-odds",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-21T13:11:52+00:00",
+      "age_hours": 4.81,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "8c0356a5795831b1f9b29e260cde07bd135dcc39cea035f705638d963da867d2"
+    },
+    {
+      "id": "S401",
+      "category": "nfl",
+      "title": "Use DraftKings promo code to get $150 bonus bets for Chiefs-Patriots, Monday Night Football, NFL betting",
+      "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-chiefs-patriots-monday-night-football-nfl-betting",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-21T15:02:55+00:00",
+      "age_hours": 1.96,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "6efb0e9c716860764c4c89527e67ea495d022386a48aa8c668202c1c07979965"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "The best second baseman in every team's history",
+      "url": "https://www.mlb.com/news/best-all-time-second-baseman-for-every-mlb-team",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-21T15:51:00+00:00",
+      "age_hours": 1.16,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "0d0ee0247d92a311ca25b29bc50c9754cfac57d76aaeb8a7c17a9af74ad06920"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "Reseeding the College Football Playoff bracket: Miami unseats Texas as No. 5 seed entering quarterfinals",
+      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-reseeding-2026-field-quarterfinals",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-21T15:23:23+00:00",
+      "age_hours": 3.63,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "9ee1eb16dd9a24c2020c0fb73392cf468411c3ee52255ea12fe3d5ae46661903"
+    },
+    {
+      "id": "S601",
+      "category": "politics",
+      "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-21T15:23:05+00:00",
+      "age_hours": 1.63,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "67ec3bd909e0417ee304187ac500f86da70f37aad893de0b4a6e1f63aeb4058b"
+    },
+    {
+      "id": "S651",
+      "category": "nfl",
+      "title": "Will Tommy DeVito play vs. the Chiefs? Patriots QB listed as questionable ahead of 'MNF' matchup",
+      "url": "https://www.cbssports.com/nfl/news/will-tommy-devito-play-vs-chiefs-patriots-monday-night-football",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-21T15:49:02+00:00",
+      "age_hours": 1.19,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "984a2618899e25b1b769b444e1e1a8bcdc7a8a4ea1ff4361ebdeb9ebc8b40893"
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "empty_or_stale",
+      "entries": 20,
+      "eligible": 0
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 2
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 6
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 16
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 49,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "ok",
+      "entries": 17,
+      "eligible": 15
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 5
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 49,
+      "eligible": 9
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 24,
+      "eligible": 4
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 16
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 4
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "ok",
+      "entries": 24,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 4
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 51,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 35,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 4,
+      "body_words": 2271,
+      "extraction_status": {
+        "extracted": 4,
+        "error": 2,
+        "summary_only": 16
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 9,
+      "body_words": 11325,
+      "extraction_status": {
+        "extracted": 9,
+        "summary_only": 22,
+        "empty_article": 13
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 6,
+      "body_words": 5407,
+      "extraction_status": {
+        "extracted": 6,
+        "empty_article": 16,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Capital One to buy Cars.com for about $993 million",
+      "source_count": 1,
+      "article_words": 151,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "A.I. Is Slowing the Hiring of Young Workers",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Imperial Brands Turns Down Altria, Japan Tobacco’s Sweetened $37 Billion Bid",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "David Ellison’s Scorched-Earth Campaign to Forge a Media Empire",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "How to Keep Holiday Debt From Snowballing",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "How Toys ‘R’ Us Rose From the Ashes of the Zombie Retailers",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "The Morning Risk Report: Nvidia’s China Boom Relied on Compliance Shortcuts, Lax Oversight",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "The Neighborhood Supermarket Is Missing Your Once-Frequent Trips",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "AI, M&A, the Economy: What More Than 400 CEOs Expect in 2027",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Nvidia Supercharged Southeast Asia Sales Through Firms Tied to China",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "The top 5 second basemen in Royals history",
+      "source_count": 1,
+      "article_words": 974,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "Reseeding the College Football Playoff bracket: Miami unseats Texas as No. 5 seed entering quarterfinals",
+      "source_count": 1,
+      "article_words": 1071,
+      "status": "ready"
+    }
+  ]
+}
