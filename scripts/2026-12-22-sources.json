@@ -1,0 +1,582 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "New export controls put global AI chip industry on edge, rattling markets",
+      "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947",
+      "publisher": "www.nbcnews.com",
+      "published": "2026-12-22T16:17:24+00:00",
+      "age_hours": 0.72,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "55ec21cc8352a13cfdb61057f77a3b0704908f224b2b151852e9081b0d6de48b"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "Festive 1p supermarket veg sale causes farmer fury",
+      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-22T15:02:11+00:00",
+      "age_hours": 1.97,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "2dde95ca61c43ed7a896a94818c602dab4cab33437d5d318be8113c645b6b480"
+    },
+    {
+      "id": "S101",
+      "category": "business",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-22T14:38:28+00:00",
+      "age_hours": 2.37,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "c44bf482ef34dc053833bcf05610c4c68f8f8151cecb77bd2efd6fb97053c771"
+    },
+    {
+      "id": "S151",
+      "category": "business",
+      "title": "Roblox sued for 'empty promises' over child safety",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-22T11:56:42+00:00",
+      "age_hours": 5.06,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "70687478fc04d030c635e382b159bce186ed5e790546dafb6827a1e758c8babd"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+      "publisher": "www.npr.org",
+      "published": "2026-12-21T22:29:58+00:00",
+      "age_hours": 18.51,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "NPR"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "f3782625a1c4e12728a4c8c60ab0467ae07a2fb8864d5e8b831054b134cfb929"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "Man who shot dead 10 black people at Buffalo supermarket convicted of hate crimes",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrrdenepp5o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-21T21:30:34+00:00",
+      "age_hours": 19.5,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "1649ab0d691da5867dc946166d4f139604bdc67ceb75ab311936fac07dd83524"
+    },
+    {
+      "id": "S301",
+      "category": "politics",
+      "title": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-22T16:56:57+00:00",
+      "age_hours": 0.06,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "53820d99722ede420acf32d50622e202a2ab28f68228cfb8af577e0be58cf787"
+    },
+    {
+      "id": "S351",
+      "category": "nfl",
+      "title": "Week 15 Inactive Players | Patriots vs. Chiefs",
+      "url": "https://www.chiefs.com/news/week-15-inactive-players-patriots-vs-chiefs",
+      "publisher": "News",
+      "published": "2026-12-21T23:53:00+00:00",
+      "age_hours": 17.12,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "Kansas City Chiefs"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "45232a3c586093d0187ec46e458ba642cd8691f8d1e635c4505c3cb0f291cb59"
+    },
+    {
+      "id": "S352",
+      "category": "nfl",
+      "title": "Week 15 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Patriots-Chiefs",
+      "url": "https://www.cbssports.com/betting/news/week-15-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-patriots-chiefs",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-21T21:50:13+00:00",
+      "age_hours": 19.17,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "acae2dbfda905847664b46ca79a65873f06124e82293d2a5a7eb5d5f1c9304ed"
+    },
+    {
+      "id": "S401",
+      "category": "nfl",
+      "title": "How Patriots stunned Chiefs to regain playoff position; Michigan QB Bryce Underwood to enter transfer portal",
+      "url": "https://www.cbssports.com/nfl/news/how-patriots-stunned-chiefs-to-regain-playoff-position-michigan-qb-bryce-underwood-to-enter-transfer-portal",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-22T13:58:15+00:00",
+      "age_hours": 3.04,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "802e6261cc0e693403853d3e0581825a739c1f802680e38ca3fc59ebe173b18a"
+    },
+    {
+      "id": "S451",
+      "category": "mlb",
+      "title": "Ranking the most successful MLB free-agent contracts of the century: Adrián Beltré, Jon Lester, a clear No. 1",
+      "url": "https://www.cbssports.com/mlb/news/most-successful-mlb-free-agent-contracts-of-the-century",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-22T14:00:54+00:00",
+      "age_hours": 2.99,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "a43f24c0688b1bb6e03c953d2143310d1574e5e69136e5348517632e7e41b584"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "The top 5 second basemen in Royals history",
+      "url": "https://www.mlb.com/royals/news/royals-second-basemen-all-time-ranking",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-21T16:41:00+00:00",
+      "age_hours": 24.32,
+      "previously_covered": true,
+      "corroborating_publishers": [
+        "BVM Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "32259c2de9b411158c1b22c3ac53ee46f14bfe89a50ef3c1346d1680f8e2d643"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "Ranking every College Football Playoff first-round game as the 12-team era comes to a close",
+      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-rankings-first-round-games-12-team-era",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-22T15:13:27+00:00",
+      "age_hours": 1.78,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "50081bf99fa8dda4ef143f4e4329a26a64792187f59240b1729c6eb1365c33ea"
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 17
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 1
+    },
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 1
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 7
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 18
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 6
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 49,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 21,
+      "eligible": 17
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 11
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 91,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 6
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 76,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 19
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 44,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 41,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 5
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 5
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 6,
+      "body_words": 3824,
+      "extraction_status": {
+        "extracted": 6,
+        "summary_only": 14,
+        "error": 2
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 7,
+      "body_words": 4230,
+      "extraction_status": {
+        "extracted": 7,
+        "error": 12,
+        "summary_only": 20,
+        "empty_article": 3
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 24033,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 19413,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 16043,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "New export controls put global AI chip industry on edge, rattling markets",
+      "source_count": 1,
+      "article_words": 782,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Festive 1p supermarket veg sale causes farmer fury",
+      "source_count": 1,
+      "article_words": 833,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "China and EU criticise US move to restrict AI chip exports",
+      "source_count": 1,
+      "article_words": 1130,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Roblox sued for 'empty promises' over child safety",
+      "source_count": 1,
+      "article_words": 527,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+      "source_count": 1,
+      "article_words": 1004,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Man who shot dead 10 black people at Buffalo supermarket convicted of hate crimes",
+      "source_count": 1,
+      "article_words": 409,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
+      "source_count": 1,
+      "article_words": 613,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Week 15 Inactive Players | Patriots vs. Chiefs",
+      "source_count": 2,
+      "article_words": 2706,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "How Patriots stunned Chiefs to regain playoff position; Michigan QB Bryce Underwood to enter transfer portal",
+      "source_count": 1,
+      "article_words": 567,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Ranking the most successful MLB free-agent contracts of the century: Adrián Beltré, Jon Lester, a clear No. 1",
+      "source_count": 1,
+      "article_words": 1617,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Top 5 Second Basemen in Kansas City Royals History, Ranked - BVM Sports",
+      "source_count": 1,
+      "article_words": 974,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "Ranking every College Football Playoff first-round game as the 12-team era comes to a close",
+      "source_count": 1,
+      "article_words": 1246,
+      "status": "ready"
+    }
+  ]
+}
