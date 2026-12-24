@@ -1,0 +1,620 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-24T14:25:11+00:00",
+      "age_hours": 2.58,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.npr.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "35ae5010aba06bb3c69dc9d6bbb60600e2919ebf1a61615fd3de8759965ca91f"
+    },
+    {
+      "id": "S002",
+      "category": "business",
+      "title": "U.S. and China agree to extend their trade truce for 6 months",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+      "publisher": "www.npr.org",
+      "published": "2026-12-24T06:33:05+00:00",
+      "age_hours": 10.45,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.bbc.co.uk",
+        "www.nbcnews.com",
+        "www.nytimes.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "46c048a575127c3b28b6166908c04e03a5b3d1939a47294b5a68800961cf2e4a"
+    },
+    {
+      "id": "S003",
+      "category": "business",
+      "title": "U.S. and China extend trade truce by 6 months in surprise announcement",
+      "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
+      "publisher": "www.nbcnews.com",
+      "published": "2026-12-23T21:03:54+00:00",
+      "age_hours": 19.94,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.npr.org",
+        "www.nytimes.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "4ca98403d166d07198ad28e298b4fd66de213be58ed2299c028682b34a74fceb"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "Megaspeed is facing criminal charges in Singapore",
+      "url": "https://www.nbcnews.com/business/corporations/megaspeed-facing-criminal-charges-singapore-rcna616278",
+      "publisher": "www.nbcnews.com",
+      "published": "2026-12-24T12:40:02+00:00",
+      "age_hours": 4.34,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.nytimes.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "a621819e69dc7d69453f66300a9977c73d9f26436f63dc4b80345bf0af3c4ef3"
+    },
+    {
+      "id": "S101",
+      "category": "business",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-24T16:40:54+00:00",
+      "age_hours": 0.32,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "cb9c8dda626abae5af0aeeb739e7bd5eb2757112d24d228c8735f7442605bd62"
+    },
+    {
+      "id": "S151",
+      "category": "business",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-24T15:28:06+00:00",
+      "age_hours": 1.53,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "dbff2ed025de9328617c60db4f5cc4b41b11bcb0883d846b255331b970c43ea0"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "Judge pauses Trump administration's plan to deport Somali refugees",
+      "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-23T19:52:00+00:00",
+      "age_hours": 21.14,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "e1bebcd88b03337b8a368b22124f49d2a71fb3707d95b1252d2d2f3ccc6db825"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-24T14:53:43+00:00",
+      "age_hours": 2.11,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "0f8ce53a3d7d16959484ea50cf47993c556f8c848f50d8b4f0a48c857bb914cc"
+    },
+    {
+      "id": "S301",
+      "category": "politics",
+      "title": "U.S. and China agree to extend their trade truce for 6 months",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+      "publisher": "www.npr.org",
+      "published": "2026-12-24T06:33:05+00:00",
+      "age_hours": 10.45,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "46c048a575127c3b28b6166908c04e03a5b3d1939a47294b5a68800961cf2e4a"
+    },
+    {
+      "id": "S302",
+      "category": "politics",
+      "title": "Trump says U.S., China agreed to 6-month extension of trade truce",
+      "url": "https://www.cbsnews.com/news/trump-u-s-china-trade-truce-6-month-extension",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-23T22:02:00+00:00",
+      "age_hours": 18.97,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "fc92ea7f78e2ef9eaea9f09f48d3023c88813f0c89de7d97956123072ddbe6bd"
+    },
+    {
+      "id": "S351",
+      "category": "nfl",
+      "title": "Patrick Mahomes vs. Brock Purdy: 10 storylines to watch as Chiefs host 49ers in battle of stars",
+      "url": "https://www.cbssports.com/nfl/news/chiefs-49ers-10-storylines-to-watch-patrick-mahomes-brock-purdy",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-24T15:26:49+00:00",
+      "age_hours": 1.56,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "f94a580e7355db7932d026cd4d2d3ba90c4a0e9484e9a82a6667d31e23f1e5f6"
+    },
+    {
+      "id": "S401",
+      "category": "nfl",
+      "title": "NFL expert picks for 49ers-Chiefs, loaded Week 16; Christmas wish lists for NBA, MLB teams",
+      "url": "https://www.cbssports.com/nfl/news/nfl-expert-picks-for-49ers-chiefs-loaded-week-16-christmas-wish-lists-for-nba-mlb-teams",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-24T14:13:22+00:00",
+      "age_hours": 2.78,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "fe097eab15ba294a5d8ee87ed969436d7f69c925e36cc74af7fdc3d87aeeb580"
+    },
+    {
+      "id": "S451",
+      "category": "mlb",
+      "title": "Royals no-hitter history",
+      "url": "https://www.mlb.com/royals/news/royals-no-hitters",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-24T14:35:00+00:00",
+      "age_hours": 2.42,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "1781b5bd1d6c2e219cf7341569d5f4eabab50909cbc1e333ba068eafb2f4dbf0"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "A holiday gift idea for every MLB team: Breakout seasons, better health, new ownership and more",
+      "url": "https://www.cbssports.com/mlb/news/mlb-christmas-wish-list-2026",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-24T13:20:47+00:00",
+      "age_hours": 3.66,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "4a23b77fb7bd42234676df3273adc5bcd10644afa4649fcdc50b244d1b270021"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "College Football Playoff Christmas wish list: What all eight teams need most to win a national title",
+      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-teams-christmas-wish-list",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-24T14:23:01+00:00",
+      "age_hours": 2.62,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "3fea5a7eff1915e1cccf583dbbc2bf3d904fa5194db06ea7fb3a9ca5a060b33d"
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 1
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 8
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "empty_or_stale",
+      "entries": 25,
+      "eligible": 0
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 3
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 12
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 24,
+      "eligible": 17
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 75,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 6
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 86,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 3
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 9
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 19
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 59,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 34,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 7,
+      "body_words": 4077,
+      "extraction_status": {
+        "extracted": 7,
+        "summary_only": 13,
+        "error": 2
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 5,
+      "body_words": 3116,
+      "extraction_status": {
+        "extracted": 5,
+        "empty_article": 4,
+        "error": 13,
+        "summary_only": 20
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 21,
+      "body_words": 21978,
+      "extraction_status": {
+        "extracted": 21,
+        "summary_only": 22,
+        "empty_article": 1
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 28760,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 13480,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "US and China agree to extend trade truce by six months",
+      "source_count": 3,
+      "article_words": 1969,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Megaspeed is facing criminal charges in Singapore",
+      "source_count": 1,
+      "article_words": 487,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Sale of Meta smart glasses banned in Netherlands",
+      "source_count": 1,
+      "article_words": 601,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "source_count": 1,
+      "article_words": 570,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Judge pauses Trump administration's plan to deport Somali refugees",
+      "source_count": 1,
+      "article_words": 503,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "source_count": 1,
+      "article_words": 832,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Trump says U.S., China agreed to 6-month extension of trade truce",
+      "source_count": 2,
+      "article_words": 980,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Patrick Mahomes vs. Brock Purdy: 10 storylines to watch as Chiefs host 49ers in battle of stars",
+      "source_count": 1,
+      "article_words": 2863,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "NFL expert picks for 49ers-Chiefs, loaded Week 16; Christmas wish lists for NBA, MLB teams",
+      "source_count": 1,
+      "article_words": 729,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Royals no-hitter history",
+      "source_count": 1,
+      "article_words": 971,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "A holiday gift idea for every MLB team: Breakout seasons, better health, new ownership and more",
+      "source_count": 1,
+      "article_words": 2896,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "College Football Playoff Christmas wish list: What all eight teams need most to win a national title",
+      "source_count": 1,
+      "article_words": 832,
+      "status": "ready"
+    }
+  ]
+}
