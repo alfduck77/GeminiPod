@@ -1,0 +1,2219 @@
+{
+  "date": "2026-12-25",
+  "pipeline_version": "story-v1",
+  "provider": "gemini",
+  "sections": {
+    "business": [
+      {
+        "title": "Demand for cash jumps in Canada after cyber-attack warning",
+        "words": 321,
+        "restored": false,
+        "research_body_words": 737,
+        "source_ids": [
+          "S001"
+        ]
+      },
+      {
+        "title": "Trump will sign sweeping export controls bill despite reservations",
+        "words": 318,
+        "restored": false,
+        "research_body_words": 726,
+        "source_ids": [
+          "S051"
+        ]
+      },
+      {
+        "title": "U.S. and China Extend Trade Truce to July",
+        "words": 279,
+        "restored": false,
+        "research_body_words": 801,
+        "source_ids": [
+          "S101"
+        ]
+      },
+      {
+        "title": "Diesel Prices Dip Below $5 for First Time in Months",
+        "words": 307,
+        "restored": false,
+        "research_body_words": 636,
+        "source_ids": [
+          "S151"
+        ]
+      }
+    ],
+    "politics": [
+      {
+        "title": "Judge rules ICE agents who arrested man at airport violated his rights",
+        "words": 319,
+        "restored": false,
+        "research_body_words": 689,
+        "source_ids": [
+          "S201"
+        ]
+      },
+      {
+        "title": "Why are tensions high between the US and Cuba right now?",
+        "words": 301,
+        "restored": false,
+        "research_body_words": 1465,
+        "source_ids": [
+          "S251"
+        ]
+      },
+      {
+        "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+        "words": 223,
+        "restored": false,
+        "research_body_words": 418,
+        "source_ids": [
+          "S301"
+        ]
+      }
+    ],
+    "nfl": [
+      {
+        "title": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East?",
+        "words": 253,
+        "restored": false,
+        "research_body_words": 2407,
+        "source_ids": [
+          "S351",
+          "S352"
+        ]
+      },
+      {
+        "title": "Important Fan Information for Sunday's Game vs the San Francisco 49ers at Arrowhead Stadium",
+        "words": 280,
+        "restored": false,
+        "research_body_words": 1615,
+        "source_ids": [
+          "S401"
+        ]
+      }
+    ],
+    "mlb": [
+      {
+        "title": "Rickey: The ultimate Christmas gift",
+        "words": 156,
+        "restored": false,
+        "research_body_words": 1108,
+        "source_ids": [
+          "S451"
+        ]
+      },
+      {
+        "title": "Best gift each team has ever received",
+        "words": 167,
+        "restored": false,
+        "research_body_words": 2812,
+        "source_ids": [
+          "S501"
+        ]
+      }
+    ],
+    "college": [
+      {
+        "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Packers-Bears, Bills-Broncos, NFL Christmas Day",
+        "words": 319,
+        "restored": false,
+        "research_body_words": 735,
+        "source_ids": [
+          "S551"
+        ]
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "category": "business",
+      "story": "Demand for cash jumps in Canada after cyber-attack warning",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1337,
+      "output_tokens": 244,
+      "thinking_tokens": null,
+      "total_tokens": 1581,
+      "rejected_turns": [],
+      "words": 175,
+      "errors": [
+        "Word count 175; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 1.79
+    },
+    {
+      "category": "business",
+      "story": "Demand for cash jumps in Canada after cyber-attack warning",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1595,
+      "output_tokens": 410,
+      "thinking_tokens": null,
+      "total_tokens": 2005,
+      "words": 321,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.56
+    },
+    {
+      "category": "business",
+      "story": "Trump will sign sweeping export controls bill despite reservations",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1334,
+      "output_tokens": 388,
+      "thinking_tokens": null,
+      "total_tokens": 1722,
+      "words": 270,
+      "errors": [],
+      "status": "validated",
+      "seconds": 4.52
+    },
+    {
+      "category": "business",
+      "story": "Trump will sign sweeping export controls bill despite reservations",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1737,
+      "output_tokens": 432,
+      "thinking_tokens": null,
+      "total_tokens": 2169,
+      "words": 318,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.49
+    },
+    {
+      "category": "business",
+      "story": "U.S. and China Extend Trade Truce to July",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1359,
+      "output_tokens": 340,
+      "thinking_tokens": null,
+      "total_tokens": 1699,
+      "rejected_turns": [
+        {
+          "line": 1,
+          "reason": "numeric literals absent from cited evidence: ['date:01-10', 'date:07-10']",
+          "rejected_turn": "HOST1: Washington and Beijing have agreed to extend their current trade truce by six months, pushing the expiration date from January 10th to July 10th [S101]. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the deal, stating it avoids unnecessary economic disruption while intensifying efforts to restore critical industries [S101].",
+          "cited_sources": [
+            {
+              "id": "S101",
+              "title": "US and China agree to extend trade truce by six months",
+              "normalized_numbers": [
+                "literal:200",
+                "num:1",
+                "num:10",
+                "num:2",
+                "num:2018",
+                "num:2025",
+                "num:4",
+                "num:6",
+                "pct:90"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "date:01-10",
+            "date:07-10"
+          ]
+        }
+      ],
+      "words": 190,
+      "errors": [
+        "Word count 190; required 230-380"
+      ],
+      "status": "rejected",
+      "seconds": 4.26
+    },
+    {
+      "category": "business",
+      "story": "U.S. and China Extend Trade Truce to July",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1634,
+      "output_tokens": 425,
+      "thinking_tokens": null,
+      "total_tokens": 2059,
+      "rejected_turns": [
+        {
+          "line": 1,
+          "reason": "numeric literals absent from cited evidence: ['date:07-10']",
+          "rejected_turn": "HOST1: The United States and China have officially extended their trade truce for another six months, pushing the expiration date to July 10. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the deal, stating it aims to avoid economic disruption while the administration intensifies efforts to restore critical domestic industries [S101].",
+          "cited_sources": [
+            {
+              "id": "S101",
+              "title": "US and China agree to extend trade truce by six months",
+              "normalized_numbers": [
+                "literal:200",
+                "num:1",
+                "num:10",
+                "num:2",
+                "num:2018",
+                "num:2025",
+                "num:4",
+                "num:6",
+                "pct:90"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "date:07-10"
+          ]
+        }
+      ],
+      "words": 279,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.77
+    },
+    {
+      "category": "business",
+      "story": "U.S. and China Extend Trade Truce to July",
+      "model": "gemini-3.6-flash",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1730,
+      "output_tokens": 417,
+      "thinking_tokens": 2455,
+      "total_tokens": 4602,
+      "rejected_turns": [
+        {
+          "line": 1,
+          "reason": "numeric literals absent from cited evidence: ['date:01-10', 'date:07-10']",
+          "rejected_turn": "HOST1: Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced Wednesday that the United States and China have agreed to extend their trade truce by 6 months. The agreement pushes the expiration date from January 10 to July 10, avoiding immediate economic disruptions while both nations continue negotiations [S101].",
+          "cited_sources": [
+            {
+              "id": "S101",
+              "title": "US and China agree to extend trade truce by six months",
+              "normalized_numbers": [
+                "literal:200",
+                "num:1",
+                "num:10",
+                "num:2",
+                "num:2018",
+                "num:2025",
+                "num:4",
+                "num:6",
+                "pct:90"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "date:01-10",
+            "date:07-10"
+          ]
+        }
+      ],
+      "words": 262,
+      "errors": [],
+      "status": "validated",
+      "seconds": 48.98
+    },
+    {
+      "category": "business",
+      "story": "U.S. and China Extend Trade Truce to July",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1724,
+      "output_tokens": 461,
+      "thinking_tokens": null,
+      "total_tokens": 2185,
+      "rejected_turns": [
+        {
+          "line": 1,
+          "reason": "numeric literals absent from cited evidence: ['date:01-10', 'date:07-10']",
+          "rejected_turn": "HOST1: Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced that the United States and China have agreed to extend their current trade truce by 6 months, pushing the deadline from January 10 to at least July 10 [S101]. Officials stated the move avoids unnecessary economic disruption while intensifying efforts to restore critical industries [S101].",
+          "cited_sources": [
+            {
+              "id": "S101",
+              "title": "US and China agree to extend trade truce by six months",
+              "normalized_numbers": [
+                "literal:200",
+                "num:1",
+                "num:10",
+                "num:2",
+                "num:2018",
+                "num:2025",
+                "num:4",
+                "num:6",
+                "pct:90"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "date:01-10",
+            "date:07-10"
+          ]
+        }
+      ],
+      "words": 267,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.22
+    },
+    {
+      "category": "business",
+      "story": "Diesel Prices Dip Below $5 for First Time in Months",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1280,
+      "output_tokens": 413,
+      "thinking_tokens": null,
+      "total_tokens": 1693,
+      "words": 283,
+      "errors": [],
+      "status": "validated",
+      "seconds": 3.88
+    },
+    {
+      "category": "business",
+      "story": "Diesel Prices Dip Below $5 for First Time in Months",
+      "model": "gemini-3.1-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1708,
+      "output_tokens": 477,
+      "thinking_tokens": null,
+      "total_tokens": 2185,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['num:2026']",
+          "rejected_turn": "HOST2: While this is a positive shift, the current price remains elevated compared to historical standards. For context, a gallon of diesel cost $3.58 at this time last year. The price had previously climbed to a peak of $6.52 per gallon back in September, reflecting the intense volatility seen throughout 2026 [S151]. [S151]",
+          "cited_sources": [
+            {
+              "id": "S151",
+              "title": "Diesel falls below $5 a gallon for the first time in months",
+              "normalized_numbers": [
+                "date:09-11",
+                "date:2026-09-11",
+                "money:USD:3.58",
+                "money:USD:4.98",
+                "money:USD:5",
+                "money:USD:6.52",
+                "num:1",
+                "num:20",
+                "num:2027",
+                "pct:50"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2026"
+          ]
+        }
+      ],
+      "words": 262,
+      "errors": [],
+      "status": "validated",
+      "seconds": 6.43
+    },
+    {
+      "category": "business",
+      "story": "Diesel Prices Dip Below $5 for First Time in Months",
+      "model": "gemini-3.6-flash",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1689,
+      "output_tokens": 449,
+      "thinking_tokens": 3148,
+      "total_tokens": 5286,
+      "words": 307,
+      "errors": [],
+      "status": "validated",
+      "seconds": 23.73
+    },
+    {
+      "category": "politics",
+      "story": "Judge rules ICE agents who arrested man at airport violated his rights",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1356,
+      "output_tokens": 359,
+      "thinking_tokens": null,
+      "total_tokens": 1715,
+      "words": 240,
+      "errors": [],
+      "status": "validated",
+      "seconds": 4.41
+    },
+    {
+      "category": "politics",
+      "story": "Judge rules ICE agents who arrested man at airport violated his rights",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1730,
+      "output_tokens": 446,
+      "thinking_tokens": null,
+      "total_tokens": 2176,
+      "words": 319,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.71
+    },
+    {
+      "category": "politics",
+      "story": "Why are tensions high between the US and Cuba right now?",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2244,
+      "output_tokens": 183,
+      "thinking_tokens": null,
+      "total_tokens": 2427,
+      "rejected_turns": [],
+      "words": 125,
+      "errors": [
+        "Word count 125; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 4.48
+    },
+    {
+      "category": "politics",
+      "story": "Why are tensions high between the US and Cuba right now?",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2441,
+      "output_tokens": 397,
+      "thinking_tokens": null,
+      "total_tokens": 2838,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['date:12-22']",
+          "rejected_turn": "HOST2: The rhetoric from the White House has become increasingly aggressive. President Trump has publicly floated the possibility of a \"takeover\" of the island, though he noted on December 22 that no immediate situation necessitates military action. Meanwhile, the Department of Justice escalated legal pressure in May by charging former Cuban leader Raúl Castro with murder, a move some analysts view as potential groundwork for future law enforcement operations [S251].",
+          "cited_sources": [
+            {
+              "id": "S251",
+              "title": "Why are tensions high between the US and Cuba right now?",
+              "normalized_numbers": [
+                "num:1",
+                "num:13",
+                "num:18",
+                "num:1903",
+                "num:1996",
+                "num:2",
+                "num:20",
+                "num:2026",
+                "num:22",
+                "num:24",
+                "num:70"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "date:12-22"
+          ]
+        }
+      ],
+      "words": 230,
+      "errors": [],
+      "status": "validated",
+      "seconds": 2.0
+    },
+    {
+      "category": "politics",
+      "story": "Why are tensions high between the US and Cuba right now?",
+      "model": "gemini-3.6-flash",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2568,
+      "output_tokens": 408,
+      "thinking_tokens": 3709,
+      "total_tokens": 6685,
+      "words": 301,
+      "errors": [],
+      "status": "validated",
+      "seconds": 38.93
+    },
+    {
+      "category": "politics",
+      "story": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1026,
+      "output_tokens": 339,
+      "thinking_tokens": null,
+      "total_tokens": 1365,
+      "rejected_turns": [
+        {
+          "line": 3,
+          "reason": "numeric literals absent from cited evidence: ['date:12-21']",
+          "rejected_turn": "HOST1: Aviation has seen significant disruptions during what the Federal Aviation Administration noted was projected to be the busiest holiday season for US airlines in 20 years, with over 305,000 flights expected between December 21 and 27 [S301]. [S301]",
+          "cited_sources": [
+            {
+              "id": "S301",
+              "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+              "normalized_numbers": [
+                "literal:80",
+                "num:0",
+                "num:1",
+                "num:11",
+                "num:110000",
+                "num:12000",
+                "num:121000000",
+                "num:15",
+                "num:1500",
+                "num:16",
+                "num:190",
+                "num:20",
+                "num:200000",
+                "num:21",
+                "num:215000",
+                "num:24000",
+                "num:27",
+                "num:305000",
+                "num:350",
+                "num:50",
+                "num:7",
+                "num:800"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "date:12-21"
+          ]
+        }
+      ],
+      "words": 158,
+      "errors": [
+        "Word count 158; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 3.54
+    },
+    {
+      "category": "politics",
+      "story": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "model": "gemini-3.1-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1313,
+      "output_tokens": 382,
+      "thinking_tokens": null,
+      "total_tokens": 1695,
+      "rejected_turns": [
+        {
+          "line": 3,
+          "reason": "numeric literals absent from cited evidence: ['num:2']",
+          "rejected_turn": "HOST1: Travel plans have been thrown into chaos during what the FAA projected to be the busiest holiday season for airlines in two decades. FlightAware data shows nearly 350 cancellations and 1,500 delays by Friday morning. This follows nearly 800 cancellations on Christmas Eve, compounded by a Delta Air Lines plane sliding off a taxiway in Minneapolis [S301].",
+          "cited_sources": [
+            {
+              "id": "S301",
+              "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+              "normalized_numbers": [
+                "literal:80",
+                "num:0",
+                "num:1",
+                "num:11",
+                "num:110000",
+                "num:12000",
+                "num:121000000",
+                "num:15",
+                "num:1500",
+                "num:16",
+                "num:190",
+                "num:20",
+                "num:200000",
+                "num:21",
+                "num:215000",
+                "num:24000",
+                "num:27",
+                "num:305000",
+                "num:350",
+                "num:50",
+                "num:7",
+                "num:800"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2"
+          ]
+        }
+      ],
+      "words": 223,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.51
+    },
+    {
+      "category": "politics",
+      "story": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "model": "gemini-3.6-flash",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1341,
+      "output_tokens": 425,
+      "thinking_tokens": 3863,
+      "total_tokens": 5629,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['date:12-21', 'literal:27']",
+          "rejected_turn": "HOST2: The severe weather is hitting during a massive travel period. The Federal Aviation Administration expected more than 305,000 flights between December 21st and 27th, marking the busiest holiday airline season in 20 years. FlightAware recorded nearly 1,500 delayed flights and almost 350 cancellations by Friday morning, following nearly 800 cancellations on Christmas Eve. [S301]",
+          "cited_sources": [
+            {
+              "id": "S301",
+              "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+              "normalized_numbers": [
+                "literal:80",
+                "num:0",
+                "num:1",
+                "num:11",
+                "num:110000",
+                "num:12000",
+                "num:121000000",
+                "num:15",
+                "num:1500",
+                "num:16",
+                "num:190",
+                "num:20",
+                "num:200000",
+                "num:21",
+                "num:215000",
+                "num:24000",
+                "num:27",
+                "num:305000",
+                "num:350",
+                "num:50",
+                "num:7",
+                "num:800"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "date:12-21",
+            "literal:27"
+          ]
+        }
+      ],
+      "words": 218,
+      "errors": [],
+      "status": "validated",
+      "seconds": 44.54
+    },
+    {
+      "category": "politics",
+      "story": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "model": "gemini-3.5-flash-lite",
+      "target": 267,
+      "minimum": 205,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1371,
+      "output_tokens": 371,
+      "thinking_tokens": null,
+      "total_tokens": 1742,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['date:12-21']",
+          "rejected_turn": "HOST2: Travel plans faced major obstacles during what the Federal Aviation Administration noted was set to be the busiest holiday season for US airlines in 20 years, with more than 305,000 flights expected between December 21 and 27. FlightAware data showed approximately 1,500 flights delayed and nearly 350 cancelled on Friday morning. [S301]",
+          "cited_sources": [
+            {
+              "id": "S301",
+              "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+              "normalized_numbers": [
+                "literal:80",
+                "num:0",
+                "num:1",
+                "num:11",
+                "num:110000",
+                "num:12000",
+                "num:121000000",
+                "num:15",
+                "num:1500",
+                "num:16",
+                "num:190",
+                "num:20",
+                "num:200000",
+                "num:21",
+                "num:215000",
+                "num:24000",
+                "num:27",
+                "num:305000",
+                "num:350",
+                "num:50",
+                "num:7",
+                "num:800"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "date:12-21"
+          ]
+        }
+      ],
+      "words": 185,
+      "errors": [
+        "Word count 185; required 205-340"
+      ],
+      "status": "rejected",
+      "seconds": 4.38
+    },
+    {
+      "category": "nfl",
+      "story": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East?",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3901,
+      "output_tokens": 201,
+      "thinking_tokens": null,
+      "total_tokens": 4102,
+      "rejected_turns": [],
+      "words": 118,
+      "errors": [
+        "Word count 118; required 190-320"
+      ],
+      "status": "rejected",
+      "seconds": 3.71
+    },
+    {
+      "category": "nfl",
+      "story": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East?",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4112,
+      "output_tokens": 358,
+      "thinking_tokens": null,
+      "total_tokens": 4470,
+      "words": 253,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.39
+    },
+    {
+      "category": "nfl",
+      "story": "Important Fan Information for Sunday's Game vs the San Francisco 49ers at Arrowhead Stadium",
+      "model": "gemini-3.5-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2794,
+      "output_tokens": 266,
+      "thinking_tokens": null,
+      "total_tokens": 3060,
+      "rejected_turns": [],
+      "words": 159,
+      "errors": [
+        "Word count 159; required 190-320"
+      ],
+      "status": "rejected",
+      "seconds": 2.36
+    },
+    {
+      "category": "nfl",
+      "story": "Important Fan Information for Sunday's Game vs the San Francisco 49ers at Arrowhead Stadium",
+      "model": "gemini-3.1-flash-lite",
+      "target": 250,
+      "minimum": 190,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 3069,
+      "output_tokens": 407,
+      "thinking_tokens": null,
+      "total_tokens": 3476,
+      "words": 280,
+      "errors": [],
+      "status": "validated",
+      "seconds": 17.53
+    },
+    {
+      "category": "mlb",
+      "story": "Rickey: The ultimate Christmas gift",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1897,
+      "output_tokens": 181,
+      "thinking_tokens": null,
+      "total_tokens": 2078,
+      "rejected_turns": [],
+      "words": 107,
+      "errors": [
+        "Word count 107; required 150-270"
+      ],
+      "status": "rejected",
+      "seconds": 1.06
+    },
+    {
+      "category": "mlb",
+      "story": "Rickey: The ultimate Christmas gift",
+      "model": "gemini-3.1-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2092,
+      "output_tokens": 408,
+      "thinking_tokens": null,
+      "total_tokens": 2500,
+      "rejected_turns": [
+        {
+          "line": 1,
+          "reason": "numeric literals absent from cited evidence: ['num:1406', 'num:2295']",
+          "rejected_turn": "HOST1: Baseball fans celebrate Rickey Henderson today, born on Christmas Day in 1958. Beyond his birthday, he remains the undisputed greatest leadoff hitter in history, holding major league records for 1,406 stolen bases, 2,295 runs scored, and 81 leadoff home runs, fundamentally changing how the game’s opening at-bat is approached [S451].",
+          "cited_sources": [
+            {
+              "id": "S451",
+              "title": "Rickey: The ultimate Christmas gift",
+              "normalized_numbers": [
+                "date:05-01",
+                "date:06-24",
+                "date:08-29",
+                "date:1979-06-24",
+                "date:2003-08-29",
+                "literal:1980",
+                "literal:400",
+                "literal:401",
+                "literal:609",
+                "literal:939",
+                "money:USD:1000000",
+                "num:1",
+                "num:10",
+                "num:100",
+                "num:12",
+                "num:130",
+                "num:14",
+                "num:1404",
+                "num:1958",
+                "num:1976",
+                "num:1982",
+                "num:1986",
+                "num:1987",
+                "num:1989",
+                "num:1990",
+                "num:1991",
+                "num:1993",
+                "num:1999",
+                "num:2",
+                "num:2000",
+                "num:2006",
+                "num:2129",
+                "num:2190",
+                "num:23",
+                "num:24",
+                "num:28",
+                "num:297",
+                "num:3",
+                "num:4",
+                "num:468",
+                "num:5",
+                "num:6",
+                "num:60",
+                "num:8",
+                "num:81",
+                "num:95"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:1406",
+            "num:2295"
+          ]
+        },
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['num:1979', 'num:2003']",
+          "rejected_turn": "HOST2: His career spanned 24 seasons, starting with his first stolen base in 1979 and ending in 2003. He led the American League in steals 12 times, including a record 130 in 1982. Analysts suggest his unique power-speed combination allowed him to dominate games, famously drawing 2,190 career walks, a record held until 2006 [S451].",
+          "cited_sources": [
+            {
+              "id": "S451",
+              "title": "Rickey: The ultimate Christmas gift",
+              "normalized_numbers": [
+                "date:05-01",
+                "date:06-24",
+                "date:08-29",
+                "date:1979-06-24",
+                "date:2003-08-29",
+                "literal:1980",
+                "literal:400",
+                "literal:401",
+                "literal:609",
+                "literal:939",
+                "money:USD:1000000",
+                "num:1",
+                "num:10",
+                "num:100",
+                "num:12",
+                "num:130",
+                "num:14",
+                "num:1404",
+                "num:1958",
+                "num:1976",
+                "num:1982",
+                "num:1986",
+                "num:1987",
+                "num:1989",
+                "num:1990",
+                "num:1991",
+                "num:1993",
+                "num:1999",
+                "num:2",
+                "num:2000",
+                "num:2006",
+                "num:2129",
+                "num:2190",
+                "num:23",
+                "num:24",
+                "num:28",
+                "num:297",
+                "num:3",
+                "num:4",
+                "num:468",
+                "num:5",
+                "num:6",
+                "num:60",
+                "num:8",
+                "num:81",
+                "num:95"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:1979",
+            "num:2003"
+          ]
+        }
+      ],
+      "words": 156,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.8
+    },
+    {
+      "category": "mlb",
+      "story": "Rickey: The ultimate Christmas gift",
+      "model": "gemini-3.6-flash",
+      "target": 200,
+      "minimum": 150,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 3.26
+    },
+    {
+      "category": "mlb",
+      "story": "Rickey: The ultimate Christmas gift",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 2132,
+      "output_tokens": 134,
+      "thinking_tokens": null,
+      "total_tokens": 2266,
+      "rejected_turns": [
+        {
+          "line": 2,
+          "reason": "numeric literals absent from cited evidence: ['num:2297']",
+          "rejected_turn": "HOST2: His illustrious career spanned a quarter of a century, highlighted by unmatched records including 1,404 stolen bases, 2,297 runs scored, and a record 81 leadoff home runs [S451].",
+          "cited_sources": [
+            {
+              "id": "S451",
+              "title": "Rickey: The ultimate Christmas gift",
+              "normalized_numbers": [
+                "date:05-01",
+                "date:06-24",
+                "date:08-29",
+                "date:1979-06-24",
+                "date:2003-08-29",
+                "literal:1980",
+                "literal:400",
+                "literal:401",
+                "literal:609",
+                "literal:939",
+                "money:USD:1000000",
+                "num:1",
+                "num:10",
+                "num:100",
+                "num:12",
+                "num:130",
+                "num:14",
+                "num:1404",
+                "num:1958",
+                "num:1976",
+                "num:1982",
+                "num:1986",
+                "num:1987",
+                "num:1989",
+                "num:1990",
+                "num:1991",
+                "num:1993",
+                "num:1999",
+                "num:2",
+                "num:2000",
+                "num:2006",
+                "num:2129",
+                "num:2190",
+                "num:23",
+                "num:24",
+                "num:28",
+                "num:297",
+                "num:3",
+                "num:4",
+                "num:468",
+                "num:5",
+                "num:6",
+                "num:60",
+                "num:8",
+                "num:81",
+                "num:95"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:2297"
+          ]
+        }
+      ],
+      "words": 57,
+      "errors": [
+        "Word count 57; required 150-270",
+        "Both hosts must participate"
+      ],
+      "status": "rejected",
+      "seconds": 1.41
+    },
+    {
+      "category": "mlb",
+      "story": "Best gift each team has ever received",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4253,
+      "output_tokens": 289,
+      "thinking_tokens": null,
+      "total_tokens": 4542,
+      "rejected_turns": [
+        {
+          "line": 1,
+          "reason": "numeric literals absent from cited evidence: ['num:1250000']",
+          "rejected_turn": "HOST1: The Twins releasing David Ortiz on December 16, 2002, completely altered Red Sox history [S501]. Boston signed him for 1.25 million over one season, and he spent his final 14 years there [S501].",
+          "cited_sources": [
+            {
+              "id": "S501",
+              "title": "Best gift each team has ever received",
+              "normalized_numbers": [
+                "date:01-03",
+                "date:06-21",
+                "date:07-03",
+                "date:08-31",
+                "date:11-18",
+                "date:12-16",
+                "date:1920-01-03",
+                "date:1989-06-21",
+                "date:1990-08-31",
+                "date:1999-07-03",
+                "date:1999-11-18",
+                "date:2002-12-16",
+                "literal:13",
+                "literal:1990",
+                "literal:23",
+                "literal:38",
+                "literal:474",
+                "literal:62",
+                "literal:931",
+                "literal:956",
+                "money:USD:125000",
+                "money:USD:1250000",
+                "money:USD:140000000",
+                "money:USD:300000",
+                "money:USD:50000",
+                "num:-0.3",
+                "num:0",
+                "num:1",
+                "num:1000",
+                "num:1008",
+                "num:11",
+                "num:119",
+                "num:13",
+                "num:14",
+                "num:15",
+                "num:1529",
+                "num:16",
+                "num:161",
+                "num:1699",
+                "num:17",
+                "num:19",
+                "num:1918",
+                "num:1923",
+                "num:1925",
+                "num:1927",
+                "num:1965",
+                "num:1980",
+                "num:1985",
+                "num:1988",
+                "num:1989",
+                "num:1990",
+                "num:1991",
+                "num:1992",
+                "num:1995",
+                "num:1998",
+                "num:1999",
+                "num:2",
+                "num:20",
+                "num:200",
+                "num:2000",
+                "num:2001",
+                "num:2002",
+                "num:2003",
+                "num:2004",
+                "num:2005",
+                "num:2006",
+                "num:2008",
+                "num:2010",
+                "num:2011",
+                "num:2017",
+                "num:2018",
+                "num:21",
+                "num:2314",
+                "num:27",
+                "num:3",
+                "num:3.43",
+                "num:30",
+                "num:337",
+                "num:39",
+                "num:4",
+                "num:449",
+                "num:5",
+                "num:5.58",
+                "num:51",
+                "num:511",
+                "num:52",
+                "num:54",
+                "num:541",
+                "num:56",
+                "num:6",
+                "num:60",
+                "num:612",
+                "num:632",
+                "num:66",
+                "num:7",
+                "num:72.9",
+                "num:8",
+                "num:81",
+                "num:840",
+                "num:88"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:1250000"
+          ]
+        },
+        {
+          "line": 4,
+          "reason": "numeric literals absent from cited evidence: ['num:1966']",
+          "rejected_turn": "HOST2: Over in Baltimore, acquiring Frank Robinson from the Reds at the 1965 Winter Meetings proved equally transformative [S501]. Robinson won the Triple Crown and the 1966 MVP award while leading the Orioles to a World Series title [S501].",
+          "cited_sources": [
+            {
+              "id": "S501",
+              "title": "Best gift each team has ever received",
+              "normalized_numbers": [
+                "date:01-03",
+                "date:06-21",
+                "date:07-03",
+                "date:08-31",
+                "date:11-18",
+                "date:12-16",
+                "date:1920-01-03",
+                "date:1989-06-21",
+                "date:1990-08-31",
+                "date:1999-07-03",
+                "date:1999-11-18",
+                "date:2002-12-16",
+                "literal:13",
+                "literal:1990",
+                "literal:23",
+                "literal:38",
+                "literal:474",
+                "literal:62",
+                "literal:931",
+                "literal:956",
+                "money:USD:125000",
+                "money:USD:1250000",
+                "money:USD:140000000",
+                "money:USD:300000",
+                "money:USD:50000",
+                "num:-0.3",
+                "num:0",
+                "num:1",
+                "num:1000",
+                "num:1008",
+                "num:11",
+                "num:119",
+                "num:13",
+                "num:14",
+                "num:15",
+                "num:1529",
+                "num:16",
+                "num:161",
+                "num:1699",
+                "num:17",
+                "num:19",
+                "num:1918",
+                "num:1923",
+                "num:1925",
+                "num:1927",
+                "num:1965",
+                "num:1980",
+                "num:1985",
+                "num:1988",
+                "num:1989",
+                "num:1990",
+                "num:1991",
+                "num:1992",
+                "num:1995",
+                "num:1998",
+                "num:1999",
+                "num:2",
+                "num:20",
+                "num:200",
+                "num:2000",
+                "num:2001",
+                "num:2002",
+                "num:2003",
+                "num:2004",
+                "num:2005",
+                "num:2006",
+                "num:2008",
+                "num:2010",
+                "num:2011",
+                "num:2017",
+                "num:2018",
+                "num:21",
+                "num:2314",
+                "num:27",
+                "num:3",
+                "num:3.43",
+                "num:30",
+                "num:337",
+                "num:39",
+                "num:4",
+                "num:449",
+                "num:5",
+                "num:5.58",
+                "num:51",
+                "num:511",
+                "num:52",
+                "num:54",
+                "num:541",
+                "num:56",
+                "num:6",
+                "num:60",
+                "num:612",
+                "num:632",
+                "num:66",
+                "num:7",
+                "num:72.9",
+                "num:8",
+                "num:81",
+                "num:840",
+                "num:88"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:1966"
+          ]
+        }
+      ],
+      "words": 87,
+      "errors": [
+        "Word count 87; required 150-270"
+      ],
+      "status": "rejected",
+      "seconds": 1.52
+    },
+    {
+      "category": "mlb",
+      "story": "Best gift each team has ever received",
+      "model": "gemini-3.1-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4432,
+      "output_tokens": 407,
+      "thinking_tokens": null,
+      "total_tokens": 4839,
+      "rejected_turns": [
+        {
+          "line": 1,
+          "reason": "numeric literals absent from cited evidence: ['num:1966']",
+          "rejected_turn": "HOST1: Major League Baseball history is defined by pivotal moments where front-office decisions or unexpected breaks altered franchise trajectories. For the Orioles, the 1965 acquisition of Frank Robinson from the Reds remains a defining gift. Robinson, already an MVP, arrived at age 30 and immediately secured the Triple Crown, leading Baltimore to their first World Series title in 1966 [S501].",
+          "cited_sources": [
+            {
+              "id": "S501",
+              "title": "Best gift each team has ever received",
+              "normalized_numbers": [
+                "date:01-03",
+                "date:06-21",
+                "date:07-03",
+                "date:08-31",
+                "date:11-18",
+                "date:12-16",
+                "date:1920-01-03",
+                "date:1989-06-21",
+                "date:1990-08-31",
+                "date:1999-07-03",
+                "date:1999-11-18",
+                "date:2002-12-16",
+                "literal:13",
+                "literal:1990",
+                "literal:23",
+                "literal:38",
+                "literal:474",
+                "literal:62",
+                "literal:931",
+                "literal:956",
+                "money:USD:125000",
+                "money:USD:1250000",
+                "money:USD:140000000",
+                "money:USD:300000",
+                "money:USD:50000",
+                "num:-0.3",
+                "num:0",
+                "num:1",
+                "num:1000",
+                "num:1008",
+                "num:11",
+                "num:119",
+                "num:13",
+                "num:14",
+                "num:15",
+                "num:1529",
+                "num:16",
+                "num:161",
+                "num:1699",
+                "num:17",
+                "num:19",
+                "num:1918",
+                "num:1923",
+                "num:1925",
+                "num:1927",
+                "num:1965",
+                "num:1980",
+                "num:1985",
+                "num:1988",
+                "num:1989",
+                "num:1990",
+                "num:1991",
+                "num:1992",
+                "num:1995",
+                "num:1998",
+                "num:1999",
+                "num:2",
+                "num:20",
+                "num:200",
+                "num:2000",
+                "num:2001",
+                "num:2002",
+                "num:2003",
+                "num:2004",
+                "num:2005",
+                "num:2006",
+                "num:2008",
+                "num:2010",
+                "num:2011",
+                "num:2017",
+                "num:2018",
+                "num:21",
+                "num:2314",
+                "num:27",
+                "num:3",
+                "num:3.43",
+                "num:30",
+                "num:337",
+                "num:39",
+                "num:4",
+                "num:449",
+                "num:5",
+                "num:5.58",
+                "num:51",
+                "num:511",
+                "num:52",
+                "num:54",
+                "num:541",
+                "num:56",
+                "num:6",
+                "num:60",
+                "num:612",
+                "num:632",
+                "num:66",
+                "num:7",
+                "num:72.9",
+                "num:8",
+                "num:81",
+                "num:840",
+                "num:88"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:1966"
+          ]
+        },
+        {
+          "line": 3,
+          "reason": "numeric literals absent from cited evidence: ['num:1987']",
+          "rejected_turn": "HOST1: Sometimes, the best gifts come from draft-day luck or front-office defiance. The Mariners famously ignored owner George Argyros’ preference for pitcher Mike Harkey in 1987, choosing Ken Griffey Jr. instead. While Harkey had a replacement-level career, Griffey became a first-ballot Hall of Famer and a face of the sport, helping save baseball in Seattle [S501].",
+          "cited_sources": [
+            {
+              "id": "S501",
+              "title": "Best gift each team has ever received",
+              "normalized_numbers": [
+                "date:01-03",
+                "date:06-21",
+                "date:07-03",
+                "date:08-31",
+                "date:11-18",
+                "date:12-16",
+                "date:1920-01-03",
+                "date:1989-06-21",
+                "date:1990-08-31",
+                "date:1999-07-03",
+                "date:1999-11-18",
+                "date:2002-12-16",
+                "literal:13",
+                "literal:1990",
+                "literal:23",
+                "literal:38",
+                "literal:474",
+                "literal:62",
+                "literal:931",
+                "literal:956",
+                "money:USD:125000",
+                "money:USD:1250000",
+                "money:USD:140000000",
+                "money:USD:300000",
+                "money:USD:50000",
+                "num:-0.3",
+                "num:0",
+                "num:1",
+                "num:1000",
+                "num:1008",
+                "num:11",
+                "num:119",
+                "num:13",
+                "num:14",
+                "num:15",
+                "num:1529",
+                "num:16",
+                "num:161",
+                "num:1699",
+                "num:17",
+                "num:19",
+                "num:1918",
+                "num:1923",
+                "num:1925",
+                "num:1927",
+                "num:1965",
+                "num:1980",
+                "num:1985",
+                "num:1988",
+                "num:1989",
+                "num:1990",
+                "num:1991",
+                "num:1992",
+                "num:1995",
+                "num:1998",
+                "num:1999",
+                "num:2",
+                "num:20",
+                "num:200",
+                "num:2000",
+                "num:2001",
+                "num:2002",
+                "num:2003",
+                "num:2004",
+                "num:2005",
+                "num:2006",
+                "num:2008",
+                "num:2010",
+                "num:2011",
+                "num:2017",
+                "num:2018",
+                "num:21",
+                "num:2314",
+                "num:27",
+                "num:3",
+                "num:3.43",
+                "num:30",
+                "num:337",
+                "num:39",
+                "num:4",
+                "num:449",
+                "num:5",
+                "num:5.58",
+                "num:51",
+                "num:511",
+                "num:52",
+                "num:54",
+                "num:541",
+                "num:56",
+                "num:6",
+                "num:60",
+                "num:612",
+                "num:632",
+                "num:66",
+                "num:7",
+                "num:72.9",
+                "num:8",
+                "num:81",
+                "num:840",
+                "num:88"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:1987"
+          ]
+        }
+      ],
+      "words": 167,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.92
+    },
+    {
+      "category": "mlb",
+      "story": "Best gift each team has ever received",
+      "model": "gemini-3.6-flash",
+      "target": 200,
+      "minimum": 150,
+      "status": "api_error",
+      "error_type": "ServerError",
+      "seconds": 3.33
+    },
+    {
+      "category": "mlb",
+      "story": "Best gift each team has ever received",
+      "model": "gemini-3.5-flash-lite",
+      "target": 200,
+      "minimum": 150,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 4499,
+      "output_tokens": 258,
+      "thinking_tokens": null,
+      "total_tokens": 4757,
+      "rejected_turns": [
+        {
+          "line": 1,
+          "reason": "numeric literals absent from cited evidence: ['num:1987']",
+          "rejected_turn": "HOST1: Major League Baseball teams often trace their most impactful moments to pivotal transactions and draft choices. For the Seattle Mariners, a defining moment occurred when executives bypassed owner George Argyros’ preference for pitcher Mike Harkey in the 1987 draft, selecting Ken Griffey Jr. first overall instead [S501].",
+          "cited_sources": [
+            {
+              "id": "S501",
+              "title": "Best gift each team has ever received",
+              "normalized_numbers": [
+                "date:01-03",
+                "date:06-21",
+                "date:07-03",
+                "date:08-31",
+                "date:11-18",
+                "date:12-16",
+                "date:1920-01-03",
+                "date:1989-06-21",
+                "date:1990-08-31",
+                "date:1999-07-03",
+                "date:1999-11-18",
+                "date:2002-12-16",
+                "literal:13",
+                "literal:1990",
+                "literal:23",
+                "literal:38",
+                "literal:474",
+                "literal:62",
+                "literal:931",
+                "literal:956",
+                "money:USD:125000",
+                "money:USD:1250000",
+                "money:USD:140000000",
+                "money:USD:300000",
+                "money:USD:50000",
+                "num:-0.3",
+                "num:0",
+                "num:1",
+                "num:1000",
+                "num:1008",
+                "num:11",
+                "num:119",
+                "num:13",
+                "num:14",
+                "num:15",
+                "num:1529",
+                "num:16",
+                "num:161",
+                "num:1699",
+                "num:17",
+                "num:19",
+                "num:1918",
+                "num:1923",
+                "num:1925",
+                "num:1927",
+                "num:1965",
+                "num:1980",
+                "num:1985",
+                "num:1988",
+                "num:1989",
+                "num:1990",
+                "num:1991",
+                "num:1992",
+                "num:1995",
+                "num:1998",
+                "num:1999",
+                "num:2",
+                "num:20",
+                "num:200",
+                "num:2000",
+                "num:2001",
+                "num:2002",
+                "num:2003",
+                "num:2004",
+                "num:2005",
+                "num:2006",
+                "num:2008",
+                "num:2010",
+                "num:2011",
+                "num:2017",
+                "num:2018",
+                "num:21",
+                "num:2314",
+                "num:27",
+                "num:3",
+                "num:3.43",
+                "num:30",
+                "num:337",
+                "num:39",
+                "num:4",
+                "num:449",
+                "num:5",
+                "num:5.58",
+                "num:51",
+                "num:511",
+                "num:52",
+                "num:54",
+                "num:541",
+                "num:56",
+                "num:6",
+                "num:60",
+                "num:612",
+                "num:632",
+                "num:66",
+                "num:7",
+                "num:72.9",
+                "num:8",
+                "num:81",
+                "num:840",
+                "num:88"
+              ]
+            }
+          ],
+          "unknown_source_ids": [],
+          "unsupported_numbers": [
+            "num:1987"
+          ]
+        }
+      ],
+      "words": 112,
+      "errors": [
+        "Word count 112; required 150-270"
+      ],
+      "status": "rejected",
+      "seconds": 1.29
+    },
+    {
+      "category": "college",
+      "story": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Packers-Bears, Bills-Broncos, NFL Christmas Day",
+      "model": "gemini-3.5-flash-lite",
+      "target": 300,
+      "minimum": 230,
+      "finish_reason": "FinishReason.STOP",
+      "prompt_tokens": 1590,
+      "output_tokens": 546,
+      "thinking_tokens": null,
+      "total_tokens": 2136,
+      "words": 319,
+      "errors": [],
+      "status": "validated",
+      "seconds": 1.79
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "empty_or_stale",
+      "entries": 20,
+      "eligible": 0
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 14
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 11
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 6
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "empty_or_stale",
+      "entries": 25,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 26,
+      "eligible": 15
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 2
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 8
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 31,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 7
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 91,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 3
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 19
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 31,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 5
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 31,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 5,
+      "body_words": 3350,
+      "extraction_status": {
+        "extracted": 5,
+        "summary_only": 16,
+        "error": 1
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 3,
+      "body_words": 2572,
+      "extraction_status": {
+        "extracted": 3,
+        "summary_only": 20,
+        "empty_article": 5,
+        "error": 14
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 21,
+      "body_words": 15598,
+      "extraction_status": {
+        "extracted": 21,
+        "summary_only": 22,
+        "empty_article": 1
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 31080,
+      "extraction_status": {
+        "summary_only": 22,
+        "extracted": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 14865,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Demand for cash jumps in Canada after cyber-attack warning",
+      "source_count": 1,
+      "article_words": 737,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Trump will sign sweeping export controls bill despite reservations",
+      "source_count": 1,
+      "article_words": 726,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "U.S. and China Extend Trade Truce to July",
+      "source_count": 1,
+      "article_words": 801,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Diesel Prices Dip Below $5 for First Time in Months",
+      "source_count": 1,
+      "article_words": 636,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Judge rules ICE agents who arrested man at airport violated his rights",
+      "source_count": 1,
+      "article_words": 689,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Why are tensions high between the US and Cuba right now?",
+      "source_count": 1,
+      "article_words": 1465,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "source_count": 1,
+      "article_words": 418,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East?",
+      "source_count": 2,
+      "article_words": 2407,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Important Fan Information for Sunday's Game vs the San Francisco 49ers at Arrowhead Stadium",
+      "source_count": 1,
+      "article_words": 1615,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "How Royals might’ve made same ‘worst decision’ of 2026 as Boston Red Sox with Cole Ragans - Yahoo Sports",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Rickey: The ultimate Christmas gift",
+      "source_count": 1,
+      "article_words": 1108,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "How Royals might’ve made same ‘worst decision’ of 2026 as Boston Red Sox with Cole Ragans - Yahoo Sports",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Best gift each team has ever received",
+      "source_count": 1,
+      "article_words": 2812,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Packers-Bears, Bills-Broncos, NFL Christmas Day",
+      "source_count": 1,
+      "article_words": 735,
+      "status": "ready"
+    }
+  ],
+  "draft_validated": true,
+  "weather": {
+    "status": "available",
+    "source": "Open-Meteo",
+    "failures": []
+  },
+  "length_recovery": [],
+  "spoken_words": 3357,
+  "story_count": 12,
+  "target_words": [
+    3100,
+    3500
+  ],
+  "target_center": 3200,
+  "target_met": true,
+  "script_sha256": "4b29cfb45cd5d61ae27f61f572acddaa07691b733b7a2485a0d0e02fcd21856f",
+  "draft_seconds": 262.92,
+  "audio_seconds": 1519.5,
+  "audio_bytes": 24313388,
+  "audio_sha256": "e28716432168eaf23e8aa6c7f0d97b9b2baa383623c63b5da311232f2dfe4d88",
+  "render_seconds": 523.99,
+  "audio_validated": true
+}

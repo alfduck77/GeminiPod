@@ -1,0 +1,597 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-24T19:16:27+00:00",
+      "age_hours": 21.73,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "4bae203088e7ab2d968c9b39bd02416d8dcdfb5fcaa47478dfc9d4c93814d653"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "Trump will sign sweeping export controls bill despite reservations",
+      "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+      "publisher": "www.nbcnews.com",
+      "published": "2026-12-24T17:38:30+00:00",
+      "age_hours": 23.37,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "754f0b9045c76ade2da1054ef9a727e2eb49f4fcced3b4cee5fa41e8704b8980"
+    },
+    {
+      "id": "S101",
+      "category": "business",
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-24T14:25:11+00:00",
+      "age_hours": 26.59,
+      "previously_covered": true,
+      "corroborating_publishers": [
+        "www.npr.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "35ae5010aba06bb3c69dc9d6bbb60600e2919ebf1a61615fd3de8759965ca91f"
+    },
+    {
+      "id": "S151",
+      "category": "business",
+      "title": "Diesel falls below $5 a gallon for the first time in months",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+      "publisher": "www.npr.org",
+      "published": "2026-12-24T08:43:50+00:00",
+      "age_hours": 32.28,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.nytimes.com"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "7c6de26f6311986ccc782beaf2358e7139ebb4f4aea8d86bbe9282f84d11f580"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "Judge rules ICE agents who arrested man at airport violated his rights",
+      "url": "https://www.cbsnews.com/news/judge-rules-ice-arrest-man-seattle-airport-violated-rights",
+      "publisher": "www.cbsnews.com",
+      "published": "2026-12-25T04:37:02+00:00",
+      "age_hours": 12.39,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "www.pbs.org"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "c548817e143b4863e6124e93f636b98a82263945407ecfeefaa62c62b79a6a58"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-25T14:55:53+00:00",
+      "age_hours": 2.08,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "798214b45fa455afb8d370860f8461bbcd78c96bca116d03a1c347e47f9ced40"
+    },
+    {
+      "id": "S301",
+      "category": "politics",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-25T16:19:14+00:00",
+      "age_hours": 0.69,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "ef60f1226a4d1eb039187e67f62de18377773c8d96cff7ade9632a622b215888"
+    },
+    {
+      "id": "S351",
+      "category": "nfl",
+      "title": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East?",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-25T14:04:23+00:00",
+      "age_hours": 2.93,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "9dfb87643b04877846699a81ee39ef08601eabae5abb4acbd7292f8691353f9c"
+    },
+    {
+      "id": "S352",
+      "category": "nfl",
+      "title": "How to Watch and Listen | Week 16: 49ers vs. Chiefs",
+      "url": "https://www.chiefs.com/news/how-to-watch-and-listen-week-16-49ers-vs-chiefs",
+      "publisher": "News",
+      "published": "2026-12-24T18:34:30+00:00",
+      "age_hours": 22.43,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "Kansas City Chiefs"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "6cc72cbed80f599eabb2a5b2a61ff8de30a9f0e1d994d2610b952d9a87dc5508"
+    },
+    {
+      "id": "S401",
+      "category": "nfl",
+      "title": "Important Fan Information for Sunday's Game vs the San Francisco 49ers at Arrowhead Stadium",
+      "url": "https://www.chiefs.com/news/important-fan-information-for-sunday-s-game-vs-the-san-francisco-49ers-at-arrowhead-stadium",
+      "publisher": "News",
+      "published": "2026-12-24T20:18:15+00:00",
+      "age_hours": 20.7,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "Kansas City Chiefs"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "6bea0ae7eae5c0549798a1eb359b2e68caabb7b4c863deb160dcd6eaa5d4d858"
+    },
+    {
+      "id": "S451",
+      "category": "mlb",
+      "title": "Rickey: The ultimate Christmas gift",
+      "url": "https://www.mlb.com/news/rickey-henderson-ultimate-christmas-gift",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-25T16:26:00+00:00",
+      "age_hours": 0.57,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "ea3825ea9fdfcb62f8ef8de19918cc08cfc061ac0ba514549925cb252ac13ac2"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "Best gift each team has ever received",
+      "url": "https://www.mlb.com/royals/news/best-gift-for-every-mlb-team",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-25T15:00:00+00:00",
+      "age_hours": 2.01,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "5edde57d0f121fed895945886927e1b7c4ebd5d71d8bfc8e6846ee9b05274026"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Packers-Bears, Bills-Broncos, NFL Christmas Day",
+      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-packers-bears-bills-broncos-nfl-christmas-day",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-25T13:59:04+00:00",
+      "age_hours": 3.02,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "f8c5dd9afe07b449676c645ef36b1c960890d237bb9aeb460cf101706d10ba76"
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "empty_or_stale",
+      "entries": 20,
+      "eligible": 0
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 14
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 11
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 6
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "empty_or_stale",
+      "entries": 25,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 10
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 26,
+      "eligible": 15
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 2
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 8
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 31,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 7
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 91,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 3
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 19
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 31,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 5
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 31,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 5,
+      "body_words": 3350,
+      "extraction_status": {
+        "extracted": 5,
+        "summary_only": 16,
+        "error": 1
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 3,
+      "body_words": 2572,
+      "extraction_status": {
+        "extracted": 3,
+        "summary_only": 20,
+        "empty_article": 5,
+        "error": 14
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 21,
+      "body_words": 15598,
+      "extraction_status": {
+        "extracted": 21,
+        "summary_only": 22,
+        "empty_article": 1
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 31080,
+      "extraction_status": {
+        "summary_only": 22,
+        "extracted": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 20,
+      "body_words": 14865,
+      "extraction_status": {
+        "extracted": 20,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Demand for cash jumps in Canada after cyber-attack warning",
+      "source_count": 1,
+      "article_words": 737,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Trump will sign sweeping export controls bill despite reservations",
+      "source_count": 1,
+      "article_words": 726,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "U.S. and China Extend Trade Truce to July",
+      "source_count": 1,
+      "article_words": 801,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Diesel Prices Dip Below $5 for First Time in Months",
+      "source_count": 1,
+      "article_words": 636,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Judge rules ICE agents who arrested man at airport violated his rights",
+      "source_count": 1,
+      "article_words": 689,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Why are tensions high between the US and Cuba right now?",
+      "source_count": 1,
+      "article_words": 1465,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "source_count": 1,
+      "article_words": 418,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East?",
+      "source_count": 2,
+      "article_words": 2407,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Important Fan Information for Sunday's Game vs the San Francisco 49ers at Arrowhead Stadium",
+      "source_count": 1,
+      "article_words": 1615,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "How Royals might’ve made same ‘worst decision’ of 2026 as Boston Red Sox with Cole Ragans - Yahoo Sports",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Rickey: The ultimate Christmas gift",
+      "source_count": 1,
+      "article_words": 1108,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "How Royals might’ve made same ‘worst decision’ of 2026 as Boston Red Sox with Cole Ragans - Yahoo Sports",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Best gift each team has ever received",
+      "source_count": 1,
+      "article_words": 2812,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Packers-Bears, Bills-Broncos, NFL Christmas Day",
+      "source_count": 1,
+      "article_words": 735,
+      "status": "ready"
+    }
+  ]
+}
