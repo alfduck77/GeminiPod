@@ -1,0 +1,946 @@
+{
+  "pipeline_version": "story-v1",
+  "sources": [
+    {
+      "id": "S001",
+      "category": "business",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-26T09:50:53+00:00",
+      "age_hours": 7.16,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "fc5bbcdc3f1548e47f2452143c48ebf8b1059c9bbe66f8a28c495cc0f88f7a39"
+    },
+    {
+      "id": "S051",
+      "category": "business",
+      "title": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
+      "publisher": "www.npr.org",
+      "published": "2026-12-26T00:01:13+00:00",
+      "age_hours": 16.99,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "42468ef0541adbb25156060b26a184289ca087b7b5de54dc7447cd53a7d56e80"
+    },
+    {
+      "id": "S101",
+      "category": "business",
+      "title": "Boxing Day sales off to steady start, early data suggests",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-26T16:51:44+00:00",
+      "age_hours": 0.15,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "000bd12d2075c769d36d7f7a8f15238bf9d97a2746e34111c244433aa115a804"
+    },
+    {
+      "id": "S151",
+      "category": "business",
+      "title": "Hundreds of flights canceled and thousands without power as storm tears through U.S.",
+      "url": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400",
+      "publisher": "www.nbcnews.com",
+      "published": "2026-12-25T16:06:25+00:00",
+      "age_hours": 24.9,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "5674e25ccc136a984960126942d701d88d3cef80311daae27bf8a9b1eef1d852"
+    },
+    {
+      "id": "S201",
+      "category": "politics",
+      "title": "Ahead of 2028, Vance navigates the VP trap",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+      "publisher": "www.npr.org",
+      "published": "2026-12-26T10:00:00+00:00",
+      "age_hours": 7.01,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "abf8c76234f78374a12e761e1151ce23d8bfd2136ef0269cf573ad4c425156d0"
+    },
+    {
+      "id": "S251",
+      "category": "politics",
+      "title": "US storm continues to disrupt holiday travel",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "publisher": "www.bbc.co.uk",
+      "published": "2026-12-26T15:12:08+00:00",
+      "age_hours": 1.81,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "46b4964cca2142629fda32006e8848e4873019f9a2f27e4db9f6a94de26d2cb6"
+    },
+    {
+      "id": "S351",
+      "category": "nfl",
+      "title": "Five Things to Watch on Sunday | 49ers vs. Chiefs",
+      "url": "https://www.chiefs.com/news/five-things-to-watch-on-sunday-49ers-vs-chiefs",
+      "publisher": "News",
+      "published": "2026-12-26T03:38:18+00:00",
+      "age_hours": 13.37,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "Kansas City Chiefs"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "be2f84315192061b032d088ce0435aa79d802f158a0199c4477b2a664bcc6a63"
+    },
+    {
+      "id": "S401",
+      "category": "nfl",
+      "title": "NFL Week 16 last-minute picks, predictions, best bets: Chiefs continue to tumble, Browns pick up key victory",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-last-minute-picks-predictions-best-bets",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-26T15:05:27+00:00",
+      "age_hours": 1.92,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "4dc791f275db0a5898cc364235d949b96d39243041dbca27bb98c8889311538c"
+    },
+    {
+      "id": "S451",
+      "category": "mlb",
+      "title": "One cool stat for every player on HOF ballot",
+      "url": "https://www.mlb.com/news/hall-of-fame-nominees-fun-facts-and-statistics",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-26T05:00:00+00:00",
+      "age_hours": 12.01,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "b71c14ed65761e1a068527c0e59aa05933067b77189ad6e16c425da1aedf0906"
+    },
+    {
+      "id": "S501",
+      "category": "mlb",
+      "title": "Let the inspirational Jim Abbott explain 'what my little hand has taught me'",
+      "url": "https://www.mlb.com/news/jim-abbott-looks-back-at-inspirational-career",
+      "publisher": "www.mlb.com",
+      "published": "2026-12-26T05:00:00+00:00",
+      "age_hours": 12.01,
+      "previously_covered": false,
+      "corroborating_publishers": [],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "b4b32e65807eafd52e4e5582d7de6aa7566147078c7751fc704ef6ed040d359c"
+    },
+    {
+      "id": "S551",
+      "category": "college",
+      "title": "Steve Sarkisian annoyed by speculation on Arch Manning's future: 'It pisses me off'",
+      "url": "https://www.cbssports.com/college-football/news/steve-sarkisian-speculation-arch-manning-future",
+      "publisher": "www.cbssports.com",
+      "published": "2026-12-26T16:12:41+00:00",
+      "age_hours": 0.8,
+      "previously_covered": false,
+      "corroborating_publishers": [
+        "CBS Sports"
+      ],
+      "extraction": "extracted",
+      "used": true,
+      "evidence_sha256": "e2bfe59d87595317361c1e63daa3acf47a4dea122eaf223eb67d6ccce801fd0f"
+    }
+  ],
+  "research": [
+    {
+      "category": "business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 9
+    },
+    {
+      "category": "business",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "empty_or_stale",
+      "entries": 25,
+      "eligible": 0
+    },
+    {
+      "category": "business",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "empty_or_stale",
+      "entries": 20,
+      "eligible": 0
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 12
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 5
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "status": "ok",
+      "entries": 10,
+      "eligible": 8
+    },
+    {
+      "category": "politics",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "status": "ok",
+      "entries": 26,
+      "eligible": 9
+    },
+    {
+      "category": "business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "status": "ok",
+      "entries": 50,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147",
+      "status": "empty_or_stale",
+      "entries": 30,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/business",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 8
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.espn.com/espn/rss/nfl/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "politics",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "status": "ok",
+      "entries": 30,
+      "eligible": 20
+    },
+    {
+      "category": "politics",
+      "url": "https://news.google.com/rss/search?q=US+Congress+votes+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 55,
+      "eligible": 20
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.cbssports.com/rss/headlines/nfl/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "nfl",
+      "url": "https://www.chiefs.com/rss/news",
+      "status": "ok",
+      "entries": 20,
+      "eligible": 6
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=NFL+standings+injuries+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 85,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=MLB+transactions+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 17,
+      "eligible": 17
+    },
+    {
+      "category": "mlb",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Royals+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 34,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 18
+    },
+    {
+      "category": "nfl",
+      "url": "https://news.google.com/rss/search?q=Kansas+City+Chiefs+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.mlb.com/royals/feeds/news/rss.xml",
+      "status": "ok",
+      "entries": 25,
+      "eligible": 2
+    },
+    {
+      "category": "mlb",
+      "url": "https://www.cbssports.com/rss/headlines/mlb/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 4
+    },
+    {
+      "category": "college",
+      "url": "https://www.espn.com/espn/rss/ncf/news",
+      "status": "empty_or_stale",
+      "entries": 0,
+      "eligible": 0
+    },
+    {
+      "category": "college",
+      "url": "https://www.cbssports.com/rss/headlines/college-football/",
+      "status": "ok",
+      "entries": 36,
+      "eligible": 19
+    },
+    {
+      "category": "politics",
+      "url": "https://thehill.com/homenews/feed/",
+      "status": "ok",
+      "entries": 15,
+      "eligible": 15
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+news+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "college",
+      "url": "https://news.google.com/rss/search?q=college+football+playoff+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "entries": 100,
+      "eligible": 20
+    },
+    {
+      "category": "business",
+      "url": "https://www.theguardian.com/business/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/business/rss"
+    },
+    {
+      "category": "business",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+    },
+    {
+      "category": "politics",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "status": "error",
+      "entries": 0,
+      "eligible": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/us-news/rss"
+    },
+    {
+      "category": "business",
+      "stage": "initial_extraction",
+      "candidates": 22,
+      "full_article_candidates": 4,
+      "body_words": 4013,
+      "extraction_status": {
+        "extracted": 4,
+        "summary_only": 18
+      }
+    },
+    {
+      "category": "politics",
+      "stage": "initial_extraction",
+      "candidates": 42,
+      "full_article_candidates": 2,
+      "body_words": 1539,
+      "extraction_status": {
+        "extracted": 4,
+        "error": 15,
+        "empty_article": 3,
+        "summary_only": 20
+      }
+    },
+    {
+      "category": "nfl",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 21,
+      "body_words": 17224,
+      "extraction_status": {
+        "extracted": 21,
+        "summary_only": 22,
+        "empty_article": 1
+      }
+    },
+    {
+      "category": "mlb",
+      "stage": "initial_extraction",
+      "candidates": 44,
+      "full_article_candidates": 22,
+      "body_words": 30276,
+      "extraction_status": {
+        "extracted": 22,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "college",
+      "stage": "initial_extraction",
+      "candidates": 41,
+      "full_article_candidates": 19,
+      "body_words": 12062,
+      "extraction_status": {
+        "extracted": 19,
+        "summary_only": 22
+      }
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "source_count": 1,
+      "article_words": 490,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+      "source_count": 1,
+      "article_words": 2615,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Boxing Day sales off to steady start, early data suggests",
+      "source_count": 1,
+      "article_words": 386,
+      "status": "ready"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Do We Really Need All Those Pickleball Courts?",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Corporate America Keeps Raising Prices—and Customers Are Paying",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Silicon Valley’s ‘Willy Wonka’ Helps Rescue Tech Founders From AI Despair",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Winds and Rain Throw a Wrench in Holiday Travel",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "High Housing Costs Are Giving Rise to Multigenerational Living",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "These Companies Bet Everything on a Farm Bill Loophole. Then, It Vanished.",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "business",
+      "stage": "story_evidence",
+      "story": "Hundreds of flights canceled and thousands without power as storm tears through U.S.",
+      "source_count": 1,
+      "article_words": 522,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Ahead of 2028, Vance navigates the VP trap",
+      "source_count": 1,
+      "article_words": 1062,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "US storm continues to disrupt holiday travel",
+      "source_count": 1,
+      "article_words": 387,
+      "status": "ready"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Right and left should unite to defend Melania Trump against Massie's smear",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Trump enters lame-duck era with depleted ambassador corps",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Waltz says Cuba's regime is 'losing its footing, it's shaky'",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Gov. Sanders advocates for GOP to return to 'conservative roots' ahead of 2028",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "End the economic war on Iran too",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "U.S. Congress approves agricultural reform for biodiversity; E15 biofuels threaten grasslands and water quality - Noticias Ambientales",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Five States Could Make the National Popular Vote Decisive in 2027—Here’s How - The Fulcrum",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Commentary: The 2026 farm bill is a shot in the arm but not a miracle cure for rural America - Iowa Capital Dispatch",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "The taxman cometh: Democrats move to ensure free speech is not free",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Legal Expert Exposes Two Flaws in Trump's 'Incompetent Attempt to Derail a Bill' Over Epstein Files - International Business Times UK",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Today in History: December 26, Kwanzaa celebrated for the first time - Greeley Tribune",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Epstein files saga so far: Big promises, botched disclosures, shock veto & a revolt - The Times of India",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "From Chip Controls to Damage Control: TD Cowen Flags Trump’s Impeachment Tail Risk - The Dark Side Of The Boom",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Iran threatens to turn US's AI infrastructure 'into ashes' if more attacks are launched",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Chandigarh's split verdict: BJP wins the seats, Congress wins the vote share - The Federal",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Higher energy prices hinge on a Supreme Court case",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Live updates: Tension builds up in Congress over potential military action in Cuba",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Thomas Massie Says 'Only 5%' Cited Flawed Wording for Trump's Epstein Veto After 415-5 and 98-1 Override Votes - inkl",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "How They Voted: Colorado congressional votes for Dec. 18-24, 2026 - Daily Camera",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "The best gifts for the world's poorest children",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Chip Export Bill: Can the US Stop Other Countries from Selling to China? - Diplomacy and Law",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Congressional stockings filled at the expense of taxpayers | A LOOK BACK - Colorado Politics",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "US Congress excludes IVF coverage for military personnel for third time — Fortune - UA.NEWS",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Tracking the 2026 Early Vote: Midterm Election Results - NBC News",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "5 Republicans most likely to succeed Trump as president",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Trump and Federal Reserve set for confrontation in 2027",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Congress approves Maria Elvira Salazar's Pray Safe Act, helping bolster security at houses of worship - Florida Politics",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid - The New York Times",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Scott Franklin push for AI forecasting included in Weather Act passed by Congress - Florida Politics",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "Trump marks Christmas with holiday greetings and political grievances",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "politics",
+      "stage": "story_evidence",
+      "story": "How did the Watergate scandal lead to limits on presidential power? - Britannica",
+      "source_count": 0,
+      "article_words": 0,
+      "status": "insufficient"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "Five Things to Watch on Sunday | 49ers vs. Chiefs",
+      "source_count": 1,
+      "article_words": 1259,
+      "status": "ready"
+    },
+    {
+      "category": "nfl",
+      "stage": "story_evidence",
+      "story": "NFL Week 16 last-minute picks, predictions, best bets: Chiefs continue to tumble, Browns pick up key victory",
+      "source_count": 1,
+      "article_words": 1479,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "One cool stat for every player on HOF ballot",
+      "source_count": 1,
+      "article_words": 2388,
+      "status": "ready"
+    },
+    {
+      "category": "mlb",
+      "stage": "story_evidence",
+      "story": "Let the inspirational Jim Abbott explain 'what my little hand has taught me'",
+      "source_count": 1,
+      "article_words": 1084,
+      "status": "ready"
+    },
+    {
+      "category": "college",
+      "stage": "story_evidence",
+      "story": "Steve Sarkisian annoyed by speculation on Arch Manning's future: 'It pisses me off'",
+      "source_count": 1,
+      "article_words": 600,
+      "status": "ready"
+    }
+  ]
+}
